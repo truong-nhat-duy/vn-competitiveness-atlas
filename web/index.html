@@ -11,6 +11,7 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 </head>
 <body>
+  <div id="prog"></div>
   <header class="top">
     <div class="wrap">
       <nav>
@@ -32,9 +33,21 @@
   </header>
 
   <main class="wrap">
-    <h1 class="vi-only">Bản đồ Năng lực Cạnh tranh Việt Nam (2015–2024): Độ phức tạp Xuất khẩu, Nền tảng Doanh nghiệp và Nâng cấp Vùng</h1>
-    <h1 class="en-only">Vietnam Competitiveness Atlas (2015–2024): Export Complexity, Firm Foundations, and Regional Upgrading</h1>
-    <p class="sub">Trương Nhật Duy · Fulbright MPP 545 & UEH · <a href="https://github.com/truong-nhat-duy/vn-competitiveness-atlas" target="_blank" rel="noopener">GitHub Repository</a></p>
+    <section class="hero">
+      <div class="badges">
+        <span class="badge">Harvard Growth Lab HS4</span>
+        <span class="badge">VES Census 2018–2024</span>
+        <span class="badge">Vietfin Listed Firms</span>
+        <span class="badge">World Bank WDI/WGI</span>
+      </div>
+      <h1 class="vi-only">Bản đồ Năng lực Cạnh tranh Việt Nam (2015–2024): Độ phức tạp Xuất khẩu, Nền tảng Doanh nghiệp và Nâng cấp Vùng</h1>
+      <h1 class="en-only">Vietnam Competitiveness Atlas (2015–2024): Export Complexity, Firm Foundations, and Regional Upgrading</h1>
+      <p class="sub">Trương Nhật Duy · Fulbright MPP 545 &amp; UEH · <a href="https://github.com/truong-nhat-duy/vn-competitiveness-atlas" target="_blank" rel="noopener">GitHub Repository</a></p>
+      <div class="hero-actions">
+        <a href="paper.html" class="btn-primary">📄 <span class="vi-only">Đọc Toàn văn Bài báo</span><span class="en-only">Read Full Academic Paper</span></a>
+        <a href="#space" class="btn-secondary">📊 <span class="vi-only">Khám phá Ứng viên Nhóm C</span><span class="en-only">Explore Cluster C Targets</span></a>
+      </div>
+    </section>
 
     <div class="banner">
       <strong class="vi-only">Bản nghiên cứu đang hoàn thiện (Working Research Portal).</strong>
@@ -257,6 +270,9 @@
   <footer>
     <div class="wrap">Vietnam Competitiveness Atlas · Trương Nhật Duy · Fulbright MPP 545 &amp; UEH · GitHub Pages</div>
   </footer>
+
+  <button id="btt" type="button" aria-label="Back to top">↑</button>
+  <dialog id="img-dlg"><img id="dlg-img" alt="Zoomed visual"><form method="dialog" style="text-align:right;margin-top:8px"><button>Đóng / Close</button></form></dialog>
 
   <script src="app.js"></script>
 </body>

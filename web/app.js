@@ -18,6 +18,61 @@ bth?.addEventListener("click", () => {
   const next = cur === "dark" ? "light" : "dark";
   htmlEl.setAttribute("data-theme", next);
   try { localStorage.setItem("vca_theme", next); } catch {}
+  applyChartTheme();
+});
+
+function isDarkTheme() {
+  const t = htmlEl.getAttribute("data-theme");
+  if (t === "dark") return true;
+  if (t === "light") return false;
+  return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+}
+
+function applyChartTheme() {
+  const dark = isDarkTheme();
+  const fg = dark ? "#e2e8f0" : "#1e293b";
+  const line = dark ? "#334155" : "#e2e8f0";
+  Object.values(charts).forEach((ch) => {
+    if (!ch || typeof ch.setOption !== "function") return;
+    ch.setOption({
+      textStyle: { color: fg },
+      legend: { textStyle: { color: fg } },
+      xAxis: { axisLabel: { color: fg }, nameTextStyle: { color: fg }, splitLine: { lineStyle: { color: line } } },
+      yAxis: { axisLabel: { color: fg }, nameTextStyle: { color: fg }, splitLine: { lineStyle: { color: line } } },
+    });
+  });
+}
+
+// Reading Progress Bar, Scrollspy & Back-to-Top
+const progEl = document.getElementById("prog");
+const bttEl = document.getElementById("btt");
+const navLinks = [...document.querySelectorAll('header nav a[href^="#"]')];
+const sections = navLinks.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+
+window.addEventListener("scroll", () => {
+  const h = document.documentElement;
+  const max = h.scrollHeight - h.clientHeight;
+  if (progEl && max > 0) progEl.style.width = `${(h.scrollTop / max) * 100}%`;
+  if (bttEl) bttEl.classList.toggle("show", h.scrollTop > 360);
+
+  let current = "";
+  sections.forEach((sec) => {
+    if (window.scrollY >= sec.offsetTop - 120) current = `#${sec.id}`;
+  });
+  navLinks.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === current));
+});
+bttEl?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+// Image Lightbox
+const imgDlg = document.getElementById("img-dlg");
+const dlgImg = document.getElementById("dlg-img");
+document.querySelectorAll(".gallery-grid img").forEach((img) => {
+  img.addEventListener("click", () => {
+    if (imgDlg && dlgImg) {
+      dlgImg.src = img.src;
+      imgDlg.showModal();
+    }
+  });
 });
 
 try {
@@ -132,6 +187,7 @@ function initGISMaps(intlLatest) {
 }
 
 function initCharts() {
+  if (!document.getElementById("chart-shares")) return;
   charts.shares = echarts.init(document.getElementById("chart-shares"));
   charts.shares.setOption({
     tooltip: { trigger: "axis" },
@@ -323,9 +379,10 @@ function initCharts() {
 }
 
 function renderTable(filterText = "") {
+  const tbody = document.querySelector("#candidates-table tbody");
+  if (!tbody) return;
   const q = filterText.trim().toLowerCase();
   const list = q ? TOP_CANDIDATES.filter((c) => c.hs4.includes(q) || c.name.toLowerCase().includes(q)) : TOP_CANDIDATES;
-  const tbody = document.querySelector("#candidates-table tbody");
   tbody.innerHTML = list.map((c) => `
     <tr>
       <td><strong>${c.hs4}</strong></td>
@@ -345,3 +402,4 @@ window.addEventListener("resize", () => Object.values(charts).forEach((c) => c &
 
 initCharts();
 renderTable();
+setTimeout(applyChartTheme, 200);
