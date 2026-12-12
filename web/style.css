@@ -1,0 +1,41 @@
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --primary: #1e3a8a;
+  --accent: #0284c7;
+  --warn-bg: #fef3c7;
+  --warn-border: #d97706;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+header { background: var(--primary); color: #fff; padding: 20px 0 0; }
+header h1 { font-size: 1.5rem; font-weight: 700; }
+.subtitle { font-size: 0.9rem; color: #cbd5e1; margin: 4px 0 16px; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; }
+.tab-btn {
+  background: rgba(255,255,255,0.12); color: #e2e8f0; border: none;
+  padding: 10px 16px; cursor: pointer; font-size: 0.9rem; border-radius: 6px 6px 0 0;
+}
+.tab-btn.active { background: var(--bg); color: var(--primary); font-weight: 600; }
+main { padding: 24px 16px; }
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+h2 { font-size: 1.25rem; margin-bottom: 6px; color: var(--primary); }
+.desc { color: var(--muted); font-size: 0.92rem; margin-bottom: 18px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-bottom: 16px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px; }
+.card h3 { font-size: 1rem; margin-bottom: 12px; color: var(--text); }
+.full-width { margin-top: 16px; overflow-x: auto; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+.data-table th, .data-table td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+.data-table th { background: #f1f5f9; font-weight: 600; }
+.callout { background: var(--warn-bg); border-left: 4px solid var(--warn-border); padding: 12px 14px; border-radius: 4px; font-size: 0.92rem; }
+.policy-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.policy-box { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: 6px; padding: 16px; }
+.policy-box h4 { font-size: 0.95rem; margin-bottom: 8px; color: var(--primary); }
+.policy-box p { font-size: 0.88rem; color: var(--muted); }
+footer { border-top: 1px solid var(--border); padding: 16px 0; margin-top: 32px; font-size: 0.82rem; color: var(--muted); text-align: center; }

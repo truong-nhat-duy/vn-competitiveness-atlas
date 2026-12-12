@@ -1,0 +1,41 @@
+hs2,vsic2,sector_en,sector_vi,icb_sector_hint
+01,01,Live animals,Động vật sống,Consumer Staples
+02,10,Meat & edible meat offal,Thịt và phụ phẩm thịt,Consumer Staples
+03,03,Fish & crustaceans,Thủy sản,Consumer Staples
+04,10,Dairy & eggs,Sữa và sản phẩm từ sữa,Consumer Staples
+07,01,Edible vegetables,Rau củ quả,Consumer Staples
+08,01,Edible fruit & nuts,Trái cây và hạt,Consumer Staples
+09,01,Coffee tea & spices,Cà phê chè và gia vị,Consumer Staples
+10,01,Cereals,Ngũ cốc và gạo,Consumer Staples
+15,10,Animal/vegetable fats & oils,Dầu mỡ động thực vật,Consumer Staples
+16,10,Preparations of meat/fish,Chế biến thịt thủy sản,Consumer Staples
+19,10,Preparations of cereals,Bánh kẹo và ngũ cốc,Consumer Staples
+20,10,Preparations of vegetables/fruit,Chế biến rau quả,Consumer Staples
+22,11,Beverages spirits & vinegar,Đồ uống,Consumer Staples
+27,06,Mineral fuels & oils,Nhiên liệu khoáng sản dầu khí,Energy
+28,20,Inorganic chemicals,Hóa chất vô cơ,Basic Materials
+29,20,Organic chemicals,Hóa chất hữu cơ,Basic Materials
+31,20,Fertilizers,Phân bón,Basic Materials
+39,22,Plastics & articles thereof,Nhựa và sản phẩm nhựa,Basic Materials
+40,22,Rubber & articles thereof,Cao su và sản phẩm cao su,Basic Materials
+42,15,Articles of leather,Sản phẩm da túi xách,Consumer Discretionary
+44,16,Wood & articles of wood,Gỗ và sản phẩm gỗ,Basic Materials
+48,17,Paper & paperboard,Giấy và sản phẩm giấy,Basic Materials
+61,14,Apparel knitted or crocheted,Dệt may dệt kim,Consumer Discretionary
+62,14,Apparel not knitted,Dệt may không dệt kim,Consumer Discretionary
+63,13,Other made-up textile articles,Sản phẩm dệt khác,Consumer Discretionary
+64,15,Footwear & gaiters,Giày dép,Consumer Discretionary
+69,23,Ceramic products,Gốm sứ,Industrials
+70,23,Glass & glassware,Thủy tinh,Industrials
+72,24,Iron & steel,Sắt thép,Basic Materials
+73,25,Articles of iron or steel,Sản phẩm từ sắt thép,Industrials
+76,24,Aluminium & articles thereof,Nhôm và sản phẩm nhôm,Basic Materials
+82,25,Tools implements & cutlery,Dụng cụ kim loại,Industrials
+83,25,Miscellaneous articles of base metal,Sản phẩm kim loại khác,Industrials
+84,28,Machinery & mechanical appliances,Máy móc thiết bị cơ khí,Industrials
+85,26,Electrical machinery & electronics,Thiết bị điện và điện tử,Technology
+87,29,Vehicles other than railway,Ô tô và xe có động cơ,Consumer Discretionary
+89,30,Ships boats & floating structures,Tàu thủy và phương tiện nổi,Industrials
+90,26,Optical medical & precision instruments,Thiết bị quang học y tế đo lường,Health Care
+94,31,Furniture bedding & lamps,Đồ nội thất,Consumer Discretionary
+95,32,Toys games & sports requisites,Đồ chơi và dụng cụ thể thao,Consumer Discretionary

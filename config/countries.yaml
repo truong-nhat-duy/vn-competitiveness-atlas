@@ -1,0 +1,21 @@
+# Danh sách quốc gia đối chiếu (ISO-3166 numeric IDs dùng trên Harvard Atlas GraphQL)
+target:
+  - { id: 704, iso3: "VNM", name: "Việt Nam", group: "Target" }
+
+asean:
+  - { id: 764, iso3: "THA", name: "Thái Lan", group: "ASEAN" }
+  - { id: 458, iso3: "MYS", name: "Malaysia", group: "ASEAN" }
+  - { id: 360, iso3: "IDN", name: "Indonesia", group: "ASEAN" }
+  - { id: 608, iso3: "PHL", name: "Philippines", group: "ASEAN" }
+  - { id: 702, iso3: "SGP", name: "Singapore", group: "ASEAN" }
+
+asia:
+  - { id: 156, iso3: "CHN", name: "Trung Quốc", group: "Asia" }
+  - { id: 410, iso3: "KOR", name: "Hàn Quốc", group: "Asia" }
+  - { id: 392, iso3: "JPN", name: "Nhật Bản", group: "Asia" }
+  - { id: 356, iso3: "IND", name: "Ấn Độ", group: "Asia" }
+
+global_benchmark:
+  - { id: 840, iso3: "USA", name: "Hoa Kỳ", group: "Global" }
+  - { id: 276, iso3: "DEU", name: "Đức", group: "Global" }
+  - { id: 484, iso3: "MEX", name: "Mexico", group: "Global" }

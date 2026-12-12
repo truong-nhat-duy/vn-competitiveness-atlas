@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vietnam Competitiveness Atlas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Vietnam Competitiveness Atlas</h1>
+      <p class="subtitle">Định vị Năng lực Cạnh tranh Ngành, Sản phẩm & Cụm vùng Kinh tế Việt Nam (2015–2024)</p>
+      <nav>
+        <button class="tab-btn active" data-tab="tab-intl">1. So sánh Quốc tế & ASEAN</button>
+        <button class="tab-btn" data-tab="tab-space">2. Không gian Sản phẩm (Product Space)</button>
+        <button class="tab-btn" data-tab="tab-regional">3. Doanh nghiệp & Vùng (VES × Vietfin)</button>
+        <button class="tab-btn" data-tab="tab-policy">4. Khung Tư vấn Chính sách</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: Quốc tế & ASEAN -->
+    <section id="tab-intl" class="tab-content active">
+      <h2>1. Định vị Việt Nam so với Thế giới, Châu Á & ASEAN</h2>
+      <p class="desc">Phân tích chuyển dịch cơ cấu xuất khẩu 2015–2024 qua 4 nhóm năng lực từ Harvard Atlas (HS4).</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Chuyển dịch Tỷ trọng Xuất khẩu Việt Nam theo Nhóm (%)</h3>
+          <div id="chart-shares" style="height: 380px;"></div>
+        </div>
+        <div class="card">
+          <h3>Số lượng Sản phẩm HS4 theo Nhóm</h3>
+          <div id="chart-counts" style="height: 380px;"></div>
+        </div>
+      </div>
+      <div class="card full-width">
+        <h3>Bảng Tổng hợp 4 Nhóm Năng lực Cạnh tranh Việt Nam (2024)</h3>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Nhóm năng lực</th>
+              <th>Số sản phẩm HS4</th>
+              <th>Tỷ trọng XK 2015</th>
+              <th>Tỷ trọng XK 2024</th>
+              <th>RCA TB</th>
+              <th>Đặc trưng ngành điển hình</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>A - Lợi thế mạnh (RCA cao)</strong></td>
+              <td>43</td>
+              <td>43,65%</td>
+              <td>29,69%</td>
+              <td>> 2,0</td>
+              <td>Điện thoại (8517), Thiết bị truyền thông (8525), Giày dép (6404), Dệt may, Gạo (1006)</td>
+            </tr>
+            <tr>
+              <td><strong>B - Lợi thế vừa (Đang mở rộng)</strong></td>
+              <td>359</td>
+              <td>45,52%</td>
+              <td>58,67%</td>
+              <td>1,0 – 2,0</td>
+              <td>Máy tính/Xử lý dữ liệu (8471), Mạch tích hợp (8542), Đồ nội thất (9403), Dây cáp điện (8544)</td>
+            </tr>
+            <tr>
+              <td><strong>C - Phức tạp, Chưa có lợi thế</strong></td>
+              <td>418</td>
+              <td>8,17%</td>
+              <td>11,40%</td>
+              <td>0,5 – 1,0</td>
+              <td>Thiết bị đo lường (9031), Ắc quy (8507), Bơm nén khí (8414), Van vòi (8481), Bu-lông thép (7318)</td>
+            </tr>
+            <tr>
+              <td><strong>D - Ít / Không xuất khẩu</strong></td>
+              <td>340</td>
+              <td>2,65%</td>
+              <td>0,24%</td>
+              <td>&lt; 0,5</td>
+              <td>Hàng hóa chế biến sâu chuyên biệt, khoáng sản thô hạn chế xuất khẩu</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 2: Không gian sản phẩm -->
+    <section id="tab-space" class="tab-content">
+      <h2>2. Không gian Sản phẩm & Ứng viên Nâng cấp Chuỗi Giá trị</h2>
+      <p class="desc">Top sản phẩm Nhóm C có độ phức tạp cao, gần năng lực hiện có (COG cao) và nhu cầu thế giới tăng trưởng mạnh.</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Bản đồ Ứng viên: COG vs. Tăng trưởng Thế giới (CAGR)</h3>
+          <div id="chart-bubble" style="height: 380px;"></div>
+        </div>
+        <div class="card">
+          <h3>Top 10 Sản phẩm Đề xuất Ưu tiên</h3>
+          <div id="chart-candidates" style="height: 380px;"></div>
+        </div>
+      </div>
+      <div class="card full-width">
+        <h3>Chi tiết Top 10 Sản phẩm Tiềm năng Nâng cấp (Nhóm C)</h3>
+        <table class="data-table" id="candidates-table">
+          <thead>
+            <tr>
+              <th>Mã HS4</th>
+              <th>Tên sản phẩm</th>
+              <th>VN XK (tr. USD)</th>
+              <th>RCA</th>
+              <th>COG</th>
+              <th>CAGR TG</th>
+              <th>Thế giới XK (tr. USD)</th>
+              <th>Điểm đề xuất</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Render via JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 3: Doanh nghiệp & Vùng -->
+    <section id="tab-regional" class="tab-content">
+      <h2>3. Nền tảng Vi mô & Không gian Vùng (VES × Vietfin)</h2>
+      <p class="desc">Liên kết năng lực xuất khẩu sản phẩm với quy mô doanh nghiệp nội địa, FDI (từ 5,47 triệu firm-years VES) và sức khỏe tài chính doanh nghiệp niêm yết (Vietfin).</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Phân bổ Quy mô Doanh nghiệp theo 6 Vùng Kinh tế (VES)</h3>
+          <div id="chart-regions" style="height: 380px;"></div>
+        </div>
+        <div class="card">
+          <h3>Sức khỏe Tài chính DN Niêm yết theo Ngành (Vietfin)</h3>
+          <div id="chart-vietfin" style="height: 380px;"></div>
+        </div>
+      </div>
+      <div class="card full-width">
+        <div class="callout">
+          <strong>Nút thắt nhận diện:</strong> Dù Việt Nam vươn lên thành cường quốc xuất khẩu điện tử và máy tính (HS 8471, 8542), trên 85% giá trị gia tăng xuất khẩu nằm ở khối <strong>FDI</strong> (từ VES 2018–2024). Khối doanh nghiệp tư nhân nội địa niêm yết (Vietfin) tập trung phần lớn vào Bất động sản, Vật liệu xây dựng, Tài chính - Ngân hàng, và Chế biến thực phẩm; liên kết chuỗi cung ứng hỗ trợ cho các ngành công nghệ cao còn mỏng.
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: Tư vấn chính sách -->
+    <section id="tab-policy" class="tab-content">
+      <h2>4. Khung Tư vấn Chính sách Phát triển Vùng & Nâng cấp GVC</h2>
+      <p class="desc">Vận dụng lý thuyết Porter (1990), Hausmann-Rodrik Growth Diagnostics, và Chính sách phân biệt theo địa bàn (Place-based Policy).</p>
+      <div class="policy-grid">
+        <div class="policy-box">
+          <h4>Trụ cột 1: Chính sách Công nghiệp Chiến lược (Place-based Industry Policy)</h4>
+          <p>Tập trung nguồn lực vào các cụm ngành Nhóm C có điểm đề xuất cao (Thiết bị đo lường 9031, Ắc quy 8507, Máy bơm nén khí 8414, Bu-lông cơ khí chính xác 7318). Thí điểm chính sách ưu đãi gắn với tỷ lệ nội địa hóa thực chất và liên kết nhà cung ứng trong nước.</p>
+        </div>
+        <div class="policy-box">
+          <h4>Trụ cột 2: Nâng cấp Năng lực Doanh nghiệp Nội địa (Domestic Capability Upgrading)</h4>
+          <p>Từ dữ liệu Vietfin & VES: DN tư nhân nội địa đối mặt với đòn bẩy tài chính cao và rủi ro thanh khoản. Cần quỹ bảo lãnh tín dụng công nghệ, thúc đẩy R&D và chuẩn hóa chứng chỉ quốc tế (ISO, ESG) để tham gia mạng lưới cung ứng cấp 1 (Tier-1) của FDI.</p>
+        </div>
+        <div class="policy-box">
+          <h4>Trụ cột 3: Chuyên môn hóa Thông minh theo 6 Vùng & 4 KEZ</h4>
+          <p>Vùng Đông Nam Bộ và ĐBS Hồng Hà đóng vai trò hạt nhân công nghệ cao và R&D. Miền Trung và ĐBSCL chuyên môn hóa vào chế biến sâu nông thủy sản phức tạp và công nghiệp phụ trợ gắn với cảng biển nước sâu và hạ tầng logistics.</p>
+        </div>
+        <div class="policy-box">
+          <h4>Trụ cột 4: Tháo gỡ Nút thắt Thể chế & Hạ tầng (Growth Diagnostics)</h4>
+          <p>Giảm chi phí logistics (chiếm tỷ trọng cao so với Thái Lan, Malaysia), giải quyết nút thắt thiếu hụt lao động kỹ thuật cao trong bán dẫn và cơ khí chính xác, nâng cao tính minh bạch và ổn định của chính sách tài khóa/thuế quan.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Vietnam Competitiveness Atlas Project • Tích hợp Harvard Trade Atlas, VES (GSO) & Vietfin Platform • Chuẩn học thuật Fulbright & UEH</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
