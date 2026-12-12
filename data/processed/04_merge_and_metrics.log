@@ -29,3 +29,8 @@
 2026-12-12 13:29:14,446 [INFO] Saved ves_region_vsic2_lq.csv (3040 rows)
 2026-12-12 13:29:14,498 [INFO] Crosswalk HS2->VSIC2 unmatched rate on VN HS4 rows: 42.16%
 2026-12-12 13:29:14,938 [INFO] Saved merged_hs4_ves_panel.parquet & .csv (12426 rows)
+2026-12-12 15:09:06,091 [INFO] Saved intl_country_year_benchmarks.csv (130 rows)
+2026-12-12 15:09:06,173 [INFO] Saved vn_hs4_panel_2015_2024.parquet (12426 rows)
+2026-12-12 15:09:06,348 [INFO] Saved ves_region_vsic2_lq.csv (3040 rows)
+2026-12-12 15:09:06,469 [INFO] Crosswalk HS2->VSIC2 unmatched rate on VN HS4 rows: 42.16%
+2026-12-12 15:09:07,137 [INFO] Saved merged_hs4_ves_panel.parquet & .csv (12426 rows)

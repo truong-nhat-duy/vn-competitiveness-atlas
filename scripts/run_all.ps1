@@ -46,4 +46,12 @@ Write-Host "=== [5/8] Run econometrics (fixest) ===" -ForegroundColor Cyan
 Write-Host "=== [6/8] Build web JSON bundle ===" -ForegroundColor Cyan
 & $PyExe scripts/06_build_web_data.py
 
+Write-Host "=== [7/8] Copy Gemini illustrations to web/assets/ ===" -ForegroundColor Cyan
+$PicSrc = "D:\01. HOC HANH\04. Cac du an hop tac NC\21. thay Nam_phan tich bctc\02. Trade_project\picture"
+$PicDst = "$ProjRoot\web\assets\pictures"
+if (Test-Path $PicSrc) {
+    New-Item -ItemType Directory -Force -Path $PicDst | Out-Null
+    Copy-Item "$PicSrc\*.png" -Destination $PicDst -Force
+}
+
 Write-Host "=== PIPELINE COMPLETED ===" -ForegroundColor Green

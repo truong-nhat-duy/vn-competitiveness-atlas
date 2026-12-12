@@ -222,8 +222,9 @@ function initCharts() {
 
       const wdi = bundle?.sources?.wb_macro;
       if (wdi && wdi.length) {
-        const yW = Math.max(...wdi.filter((d) => d.renew_energy_pct != null).map((d) => d.year));
-        const wLatest = wdi.filter((d) => d.year === yW && d.renew_energy_pct != null);
+        const valid = wdi.filter((d) => d.renew_energy_pct != null && !isNaN(d.renew_energy_pct));
+        const yW = valid.length ? Math.max(...valid.map((d) => d.year)) : 2021;
+        const wLatest = wdi.filter((d) => d.year === yW && d.renew_energy_pct != null && !isNaN(d.renew_energy_pct));
         charts["chart-wdi"].setOption({
           title: { show: false },
           tooltip: { trigger: "axis" },
