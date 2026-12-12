@@ -108,14 +108,66 @@ function initCharts() {
     });
     charts[id] = ch;
   };
-  renderPlaceholder("chart-regions", "[Cần chạy scripts/02_extract_ves_agg.R để nạp dữ liệu VES 6 vùng]");
-  renderPlaceholder("chart-vietfin", "[Cần chạy scripts/03_extract_vietfin.py để nạp dữ liệu Vietfin]");
+  renderPlaceholder("chart-intl-compare", "Đang tải dữ liệu so sánh quốc tế...");
+  renderPlaceholder("chart-asean-trend", "Đang tải quỹ đạo ASEAN...");
+  renderPlaceholder("chart-regions", "[Chờ chạy lại 02_extract_ves_agg.R để nạp dữ liệu VES 6 vùng]");
+  renderPlaceholder("chart-vietfin", "[Đang tải dữ liệu Vietfin...]");
 
-  // Tự động nạp atlas_bundle.json nếu đã chạy pipeline
+  // Tự động nạp atlas_bundle.json
   fetch("data/atlas_bundle.json")
     .then((r) => (r.ok ? r.json() : null))
     .then((bundle) => {
       if (!bundle || !bundle.sources) return;
+
+      // Tab 1: So sánh Quốc tế & ASEAN từ intl_benchmarks (hoặc atlas_intl)
+      const intl = bundle.sources.intl_benchmarks || bundle.sources.atlas_intl;
+      if (intl && intl.length) {
+        const yMax = Math.max(...intl.map((d) => d.year));
+        const latest = intl.filter((d) => d.year === yMax);
+        const colors = { Target: "#dc2626", ASEAN: "#0284c7", Asia: "#0f766e", Global: "#64748b" };
+
+        charts["chart-intl-compare"].setOption({
+          title: { show: false },
+          tooltip: {
+            formatter: (p) => `${p.data[3]} (${p.data[4]})<br/>Sản phẩm RCA≥1: ${p.data[0]}<br/>PCI TB (RCA≥1): ${p.data[1]}<br/>XK: $${(p.data[2] / 1e9).toFixed(1)} tỷ`,
+          },
+          xAxis: { name: "Số sản phẩm RCA ≥ 1", type: "value" },
+          yAxis: { name: "Độ phức tạp TB (PCI)", type: "value" },
+          series: [{
+            type: "scatter",
+            symbolSize: (d) => Math.max(12, Math.sqrt(d[2] / 1e9) * 1.4),
+            data: latest.map((d) => [
+              d.n_rca_ge_1,
+              +(d.weighted_pci_rca ?? d.mean_pci_rca ?? 0).toFixed(3),
+              d.total_export_usd,
+              d.countryName,
+              d.regionGroup,
+            ]),
+            itemStyle: { color: (p) => colors[p.data[4]] || "#475569", opacity: 0.85 },
+            label: { show: true, position: "top", formatter: (p) => p.data[3], fontSize: 10 },
+          }],
+        }, true);
+
+        const aseanList = ["Việt Nam", "Thái Lan", "Malaysia", "Indonesia", "Philippines", "Singapore"];
+        const yrs = [...new Set(intl.map((d) => d.year))].sort((a, b) => a - b);
+        charts["chart-asean-trend"].setOption({
+          title: { show: false },
+          tooltip: { trigger: "axis" },
+          legend: { bottom: 0 },
+          xAxis: { type: "category", data: yrs },
+          yAxis: { type: "value", name: "Tỷ USD" },
+          series: aseanList.map((name) => ({
+            name,
+            type: "line",
+            lineStyle: { width: name === "Việt Nam" ? 3 : 1.8 },
+            data: yrs.map((y) => {
+              const row = intl.find((r) => r.countryName === name && r.year === y);
+              return row ? +(row.total_export_usd / 1e9).toFixed(1) : null;
+            }),
+          })),
+        }, true);
+      }
+
       if (bundle.sources.ves_regions && bundle.sources.ves_regions.length) {
         const rows = bundle.sources.ves_regions;
         const latestYear = Math.max(...rows.map((d) => d.year));
@@ -123,7 +175,8 @@ function initCharts() {
         charts["chart-regions"].setOption({
           title: { show: false },
           tooltip: { trigger: "axis" },
-          grid: { left: 150, right: 20, top: 20, bottom: 30 },
+          legend: { bottom: 0 },
+          grid: { left: 150, right: 20, top: 20, bottom: 40 },
           xAxis: { type: "value", name: "Số DN" },
           yAxis: { type: "category", data: latest.map((d) => d.region) },
           series: [

@@ -52,6 +52,15 @@ def main() -> None:
     if os.path.exists(intl_fp):
         bundle["sources"]["intl_benchmarks"] = pd.read_csv(intl_fp).to_dict(orient="records")
 
+    econ_dir = os.path.join(PROC, "econometrics")
+    econ = {}
+    for name in ("model_diversification_hs4.csv", "model_regional_spillover_ves.csv"):
+        fp = os.path.join(econ_dir, name)
+        if os.path.exists(fp):
+            econ[name.replace(".csv", "")] = pd.read_csv(fp).to_dict(orient="records")
+    if econ:
+        bundle["sources"]["econometrics"] = econ
+
     if all(k in bundle["sources"] for k in ("atlas_intl", "ves_regions", "vietfin_sectors")):
         bundle["status"] = "complete"
 

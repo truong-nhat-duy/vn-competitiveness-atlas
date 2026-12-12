@@ -1,76 +1,85 @@
 # ==============================================================================
 # 02_extract_ves_agg.R
-# Tổng hợp dữ liệu vi mô VES (2018-2024) thành bảng tổng hợp cấp ngành x vùng x năm.
-# KHÔNG lưu dữ liệu vi mô (cấp doanh nghiệp/MST). Chỉ lưu số tổng và giá trị trung vị
-# để bảo mật tuyệt đối, phục vụ tích hợp với Harvard Atlas và phân tích vùng.
-#
-# Đầu ra:
-#   - data/processed/ves_industry_region_year.csv
-#   - data/processed/ves_p34_summary_2024.csv
+# Tổng hợp ẩn danh dữ liệu vi mô VES (2018-2024) thành bảng cấp ngành x vùng x năm.
+# KHÔNG lưu dữ liệu vi mô (MST). Chỉ xuất số tổng và trung vị.
 # ==============================================================================
 
 suppressMessages({
   library(data.table)
-  library(haven)
 })
 
-# Đường dẫn tới thư mục Luận án UEH (VES pipeline)
-ROOT_VES <- Sys.getenv("VES_ROOT", "D:/01. HOC HANH/13. UEH/05. MON HOC/HOC KY LUAN VAN/02. data & code pipeline")
-VES_DERIVED <- file.path(ROOT_VES, "03. replication_output", "derived")
-PANEL_RDS <- Sys.getenv("VES_PANEL_RDS", "D:/01. HOC HANH/13. UEH/05. MON HOC/HOC KY LUAN VAN/06. ban cuoi nop truong/02_Ma_nguon_va_ket_qua/02_ket_qua/panel_clean.rds")
-
+PANEL_RDS <- Sys.getenv(
+  "VES_PANEL_RDS",
+  "D:/01. HOC HANH/13. UEH/05. MON HOC/HOC KY LUAN VAN/02. data & code pipeline/03. replication_output/VES_est_2018_2024.rds"
+)
 OUT_DIR <- "D:/01. HOC HANH/04. Cac du an hop tac NC/21. thay Nam_phan tich bctc/02. Trade_project/vn_competitiveness_atlas/data/processed"
 dir.create(OUT_DIR, recursive = TRUE, showWarnings = FALSE)
 
-cat("Bắt đầu tổng hợp dữ liệu VES...\n")
-
-# Định nghĩa 6 vùng kinh tế và 4 KEZ (từ 00_regions.R)
 source("D:/01. HOC HANH/13. UEH/05. MON HOC/HOC KY LUAN VAN/06. ban cuoi nop truong/02_Ma_nguon_va_ket_qua/01_code_R/00_regions.R")
 
-# Đọc panel nếu đã có, hoặc tạo từ các file năm đã extract
-if (file.exists(PANEL_RDS)) {
-  cat("Đọc panel sạch có sẵn:", PANEL_RDS, "\n")
-  dt <- readRDS(PANEL_RDS)
+if (!file.exists(PANEL_RDS)) {
+  stop("Khong tim thay file panel VES: ", PANEL_RDS)
+}
+
+cat("Dang doc panel VES:", PANEL_RDS, "\n")
+dt <- as.data.table(readRDS(PANEL_RDS))
+cat("So dong:", nrow(dt), "| So cot:", ncol(dt), "\n")
+cat("Cac cot co san:", paste(head(names(dt), 40), collapse = ", "), "\n")
+
+# Chuan hoa ma tinh -> 6 vung kinh te
+prov_col <- intersect(c("prov_base", "province", "matinh"), names(dt))[1]
+if (is.na(prov_col)) stop("Khong tim thay cot ma tinh trong VES panel")
+dt[, prov_str := sprintf("%02d", as.integer(get(prov_col)))]
+dt[, region := assign_region(prov_str, REGION6)]
+
+# Chuan hoa VSIC-2
+if (!"vsic2" %in% names(dt)) {
+  vcol <- intersect(c("vsic5_base", "vsic5"), names(dt))[1]
+  dt[, vsic2 := substr(as.character(get(vcol)), 1, 2)]
+}
+dt[, vsic2 := sprintf("%02d", as.integer(vsic2))]
+
+# Chuan hoa bien so huu & quy mo (dung cot goc hoac khoi phuc tu log)
+if ("fdi_base" %in% names(dt)) {
+  dt[, is_fdi := as.integer(fdi_base %in% TRUE)]
+} else if ("ownership" %in% names(dt)) {
+  dt[, is_fdi := as.integer(ownership == "FDI")]
 } else {
-  cat("Đang đọc và gộp các file rds năm từ VES_DERIVED...\n")
-  files <- list.files(VES_DERIVED, pattern = "dn20[0-9]{2}_fin\\.rds$", full.names = TRUE)
-  # Loại năm 2020 do lỗi nhầm file
-  files <- grep("dn2020", files, value = TRUE, invert = TRUE)
-  dt_list <- lapply(files, readRDS)
-  dt <- rbindlist(dt_list, fill = TRUE)
+  dt[, is_fdi := 0L]
 }
 
-# Chuẩn hóa biến ngành và vùng
-if (!"region" %in% names(dt) && "province" %in% names(dt)) {
-  dt[, region := assign_region(sprintf("%02d", as.integer(province)), REGION6)]
-  dt[, kez := assign_region(sprintf("%02d", as.integer(province)), KEZ)]
+if ("soe_base" %in% names(dt)) {
+  dt[, is_soe := as.integer(soe_base %in% TRUE)]
+} else if ("ownership" %in% names(dt)) {
+  dt[, is_soe := as.integer(ownership == "SOE")]
+} else {
+  dt[, is_soe := 0L]
 }
 
-if (!"vsic2" %in% names(dt) && "vsic5" %in% names(dt)) {
-  dt[, vsic2 := substr(as.character(vsic5), 1, 2)]
-}
+if (!"labor" %in% names(dt) && "ln_labor" %in% names(dt)) dt[, labor := exp(ln_labor)]
+if (!"r_revenue" %in% names(dt) && "ln_rev" %in% names(dt)) dt[, r_revenue := exp(ln_rev)]
+if (!"r_assets" %in% names(dt) && "ln_assets" %in% names(dt)) dt[, r_assets := exp(ln_assets)]
+if (!"profitable" %in% names(dt)) dt[, profitable := NA_integer_]
 
-# Tổng hợp ẩn danh cấp Ngành (VSIC-2) x Vùng (Region) x Năm
+# Tong hop an danh theo vsic2 x region x year
 agg <- dt[!is.na(vsic2) & !is.na(region), .(
-  n_firms = .N,
-  n_fdi = sum(as.integer(fdi_code | (!is.na(sh_for) & sh_for >= 50)), na.rm = TRUE),
-  n_soe = sum(as.integer(soe_code | (!is.na(sh_state) & sh_state > 50)), na.rm = TRUE),
-  total_labor = sum(labor, na.rm = TRUE),
-  med_labor = as.numeric(median(labor, na.rm = TRUE)),
-  total_revenue_bVND = sum(revenue, na.rm = TRUE) / 1000,
-  med_revenue_mVND = as.numeric(median(revenue, na.rm = TRUE)),
-  total_assets_bVND = sum(assets, na.rm = TRUE) / 1000,
-  med_wage_per_worker = as.numeric(median(wage / pmax(labor, 1), na.rm = TRUE)),
-  share_loss = mean(profit < 0, na.rm = TRUE)
+  n_firms            = .N,
+  n_fdi              = sum(is_fdi, na.rm = TRUE),
+  n_soe              = sum(is_soe, na.rm = TRUE),
+  total_labor        = sum(labor, na.rm = TRUE),
+  med_labor          = as.numeric(median(labor, na.rm = TRUE)),
+  total_revenue_bVND = sum(r_revenue, na.rm = TRUE) / 1000,
+  med_revenue_mVND   = as.numeric(median(r_revenue, na.rm = TRUE)),
+  total_assets_bVND  = sum(r_assets, na.rm = TRUE) / 1000,
+  share_profitable   = mean(profitable, na.rm = TRUE)
 ), by = .(vsic2, region, year)]
 
-# Tính tỷ trọng FDI và SOE
 agg[, `:=`(
-  fdi_firm_share = round(n_fdi / n_firms, 4),
-  soe_firm_share = round(n_soe / n_firms, 4),
+  fdi_firm_share          = round(n_fdi / n_firms, 4),
+  soe_firm_share          = round(n_soe / n_firms, 4),
   revenue_per_worker_mVND = round(total_revenue_bVND * 1000 / pmax(total_labor, 1), 2)
 )]
 
 out_csv <- file.path(OUT_DIR, "ves_industry_region_year.csv")
 fwrite(agg[order(year, region, vsic2)], out_csv)
-cat("Đã ghi tổng hợp VES:", out_csv, "| Số dòng:", nrow(agg), "\n")
+cat("Da ghi tong hop VES:", out_csv, "| So dong:", nrow(agg), "\n")

@@ -1,4 +1,28 @@
-Run started: 2026-12-12 10:54:04 
-Missing D:/01. HOC HANH/04. Cac du an hop tac NC/21. thay Nam_phan tich bctc/02. Trade_project/vn_competitiveness_atlas/data/processed/merged_hs4_ves_panel.csv 
-Missing D:/01. HOC HANH/04. Cac du an hop tac NC/21. thay Nam_phan tich bctc/02. Trade_project/vn_competitiveness_atlas/data/processed/ves_region_vsic2_lq.csv 
-Run finished: 2026-12-12 10:54:04 
+Run started: 2026-12-12 11:01:48 
+OLS estimation, Dep. Var.: gain_rca_lead3
+Observations: 2,041
+Fixed-effects: hs2: 33,  year: 4
+Standard-errors: Clustered (hs2) 
+               Estimate Std. Error   t value  Pr(>|t|)    
+density        0.916730   0.315041  2.909873 0.0065291 ** 
+normalizedPci  0.036727   0.012817  2.865504 0.0072988 ** 
+fdi_share     -1.253314   0.639148 -1.960912 0.0586417 .  
+ln_prod        0.001757   0.010348  0.169741 0.8662828    
+max_lq_region  0.065774   0.027526  2.389527 0.0229325 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.216143     Adj. R2: 0.057384
+                 Within R2: 0.01489 
+OLS estimation, Dep. Var.: ln_prod
+Observations: 3,040
+Fixed-effects: reg_ind: 438,  year: 7
+Standard-errors: Clustered (reg_ind) 
+               Estimate Std. Error t value Pr(>|t|) 
+fdi_firm_share 1.234709   1.152361 1.07146  0.28455 
+ln_lq          0.414430   0.265373 1.56169  0.11909 
+soe_firm_share 2.854022   1.790537 1.59395  0.11167 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.974432     Adj. R2: 0.665357
+                 Within R2: 0.038131
+Run finished: 2026-12-12 11:01:50 

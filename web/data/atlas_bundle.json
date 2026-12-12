@@ -1,5 +1,5 @@
 {
-  "status": "partial",
+  "status": "complete",
   "sources": {
     "atlas_intl": [
       {
@@ -1171,6 +1171,344 @@
         "total_export_usd": 445174198346.0,
         "n_rca_ge_1": 239,
         "mean_pci_rca": -0.16045878307973382
+      }
+    ],
+    "ves_regions": [
+      {
+        "region": "Central Highlands",
+        "year": 2018,
+        "n_firms": 15023,
+        "n_fdi": 310,
+        "total_labor": 178243,
+        "total_revenue_bVND": 482118.86860000005
+      },
+      {
+        "region": "Central Highlands",
+        "year": 2019,
+        "n_firms": 16214,
+        "n_fdi": 365,
+        "total_labor": 178773,
+        "total_revenue_bVND": 341556.73206471786
+      },
+      {
+        "region": "Central Highlands",
+        "year": 2020,
+        "n_firms": 10536,
+        "n_fdi": 192,
+        "total_labor": 175876,
+        "total_revenue_bVND": 209791.36706806486
+      },
+      {
+        "region": "Central Highlands",
+        "year": 2021,
+        "n_firms": 17943,
+        "n_fdi": 537,
+        "total_labor": 80364,
+        "total_revenue_bVND": 113404.68860686307
+      },
+      {
+        "region": "Central Highlands",
+        "year": 2022,
+        "n_firms": 16610,
+        "n_fdi": 389,
+        "total_labor": 163631,
+        "total_revenue_bVND": 422082.7879494357
+      },
+      {
+        "region": "Central Highlands",
+        "year": 2023,
+        "n_firms": 19472,
+        "n_fdi": 505,
+        "total_labor": 170975,
+        "total_revenue_bVND": 422172.0166785338
+      },
+      {
+        "region": "Central Highlands",
+        "year": 2024,
+        "n_firms": 18813,
+        "n_fdi": 477,
+        "total_labor": 163100,
+        "total_revenue_bVND": 509559.09389607434
+      },
+      {
+        "region": "Mekong River Delta",
+        "year": 2018,
+        "n_firms": 44194,
+        "n_fdi": 626,
+        "total_labor": 1145634,
+        "total_revenue_bVND": 1458798.9396
+      },
+      {
+        "region": "Mekong River Delta",
+        "year": 2019,
+        "n_firms": 48195,
+        "n_fdi": 790,
+        "total_labor": 1196088,
+        "total_revenue_bVND": 1574908.3317812749
+      },
+      {
+        "region": "Mekong River Delta",
+        "year": 2020,
+        "n_firms": 31585,
+        "n_fdi": 467,
+        "total_labor": 962934,
+        "total_revenue_bVND": 1004893.4100375937
+      },
+      {
+        "region": "Mekong River Delta",
+        "year": 2021,
+        "n_firms": 49721,
+        "n_fdi": 1100,
+        "total_labor": 331130,
+        "total_revenue_bVND": 397630.3482411332
+      },
+      {
+        "region": "Mekong River Delta",
+        "year": 2022,
+        "n_firms": 48767,
+        "n_fdi": 1019,
+        "total_labor": 1116377,
+        "total_revenue_bVND": 13693143.833901357
+      },
+      {
+        "region": "Mekong River Delta",
+        "year": 2023,
+        "n_firms": 54525,
+        "n_fdi": 1197,
+        "total_labor": 1100218,
+        "total_revenue_bVND": 1750671.4420369891
+      },
+      {
+        "region": "Mekong River Delta",
+        "year": 2024,
+        "n_firms": 52318,
+        "n_fdi": 1132,
+        "total_labor": 1116269,
+        "total_revenue_bVND": 2029568.60199229
+      },
+      {
+        "region": "North Central & Central Coast",
+        "year": 2018,
+        "n_firms": 76406,
+        "n_fdi": 1428,
+        "total_labor": 1596137,
+        "total_revenue_bVND": 1717722.282
+      },
+      {
+        "region": "North Central & Central Coast",
+        "year": 2019,
+        "n_firms": 82925,
+        "n_fdi": 1553,
+        "total_labor": 1689406,
+        "total_revenue_bVND": 2228496.2532846997
+      },
+      {
+        "region": "North Central & Central Coast",
+        "year": 2020,
+        "n_firms": 55098,
+        "n_fdi": 1037,
+        "total_labor": 1434605,
+        "total_revenue_bVND": 1172786.9829768864
+      },
+      {
+        "region": "North Central & Central Coast",
+        "year": 2021,
+        "n_firms": 93549,
+        "n_fdi": 1909,
+        "total_labor": 561488,
+        "total_revenue_bVND": 388789.0204681954
+      },
+      {
+        "region": "North Central & Central Coast",
+        "year": 2022,
+        "n_firms": 83589,
+        "n_fdi": 1652,
+        "total_labor": 1565111,
+        "total_revenue_bVND": 2746392.216113552
+      },
+      {
+        "region": "North Central & Central Coast",
+        "year": 2023,
+        "n_firms": 98073,
+        "n_fdi": 1953,
+        "total_labor": 1560376,
+        "total_revenue_bVND": 30231844.6279719
+      },
+      {
+        "region": "North Central & Central Coast",
+        "year": 2024,
+        "n_firms": 94000,
+        "n_fdi": 1858,
+        "total_labor": 1558981,
+        "total_revenue_bVND": 3053698.5641514086
+      },
+      {
+        "region": "Northern Midlands & Mountains",
+        "year": 2018,
+        "n_firms": 24987,
+        "n_fdi": 937,
+        "total_labor": 852298,
+        "total_revenue_bVND": 1435634.7839
+      },
+      {
+        "region": "Northern Midlands & Mountains",
+        "year": 2019,
+        "n_firms": 26734,
+        "n_fdi": 1050,
+        "total_labor": 891149,
+        "total_revenue_bVND": 1583512.1871902263
+      },
+      {
+        "region": "Northern Midlands & Mountains",
+        "year": 2020,
+        "n_firms": 17650,
+        "n_fdi": 589,
+        "total_labor": 740331,
+        "total_revenue_bVND": 816323.037383577
+      },
+      {
+        "region": "Northern Midlands & Mountains",
+        "year": 2021,
+        "n_firms": 27794,
+        "n_fdi": 1777,
+        "total_labor": 227240,
+        "total_revenue_bVND": 248175.00074443428
+      },
+      {
+        "region": "Northern Midlands & Mountains",
+        "year": 2022,
+        "n_firms": 27413,
+        "n_fdi": 1306,
+        "total_labor": 871896,
+        "total_revenue_bVND": 1939477.6969546215
+      },
+      {
+        "region": "Northern Midlands & Mountains",
+        "year": 2023,
+        "n_firms": 32196,
+        "n_fdi": 1682,
+        "total_labor": 931418,
+        "total_revenue_bVND": 18628213.862678573
+      },
+      {
+        "region": "Northern Midlands & Mountains",
+        "year": 2024,
+        "n_firms": 30840,
+        "n_fdi": 1590,
+        "total_labor": 907630,
+        "total_revenue_bVND": 1956470.4352022405
+      },
+      {
+        "region": "Red River Delta",
+        "year": 2018,
+        "n_firms": 184353,
+        "n_fdi": 3144,
+        "total_labor": 4619005,
+        "total_revenue_bVND": 7954284.5675
+      },
+      {
+        "region": "Red River Delta",
+        "year": 2019,
+        "n_firms": 200925,
+        "n_fdi": 3562,
+        "total_labor": 4843300,
+        "total_revenue_bVND": 9164649.047882043
+      },
+      {
+        "region": "Red River Delta",
+        "year": 2020,
+        "n_firms": 137599,
+        "n_fdi": 2504,
+        "total_labor": 4071886,
+        "total_revenue_bVND": 4935460.7751782155
+      },
+      {
+        "region": "Red River Delta",
+        "year": 2021,
+        "n_firms": 221838,
+        "n_fdi": 4071,
+        "total_labor": 1431235,
+        "total_revenue_bVND": 8773356.310821073
+      },
+      {
+        "region": "Red River Delta",
+        "year": 2022,
+        "n_firms": 196734,
+        "n_fdi": 3481,
+        "total_labor": 4713263,
+        "total_revenue_bVND": 53879250.82440783
+      },
+      {
+        "region": "Red River Delta",
+        "year": 2023,
+        "n_firms": 220468,
+        "n_fdi": 4326,
+        "total_labor": 4562177,
+        "total_revenue_bVND": 33062383.736272335
+      },
+      {
+        "region": "Red River Delta",
+        "year": 2024,
+        "n_firms": 208696,
+        "n_fdi": 4105,
+        "total_labor": 4711623,
+        "total_revenue_bVND": 10788110.549844595
+      },
+      {
+        "region": "Southeast",
+        "year": 2018,
+        "n_firms": 240388,
+        "n_fdi": 2906,
+        "total_labor": 5185485,
+        "total_revenue_bVND": 8451979.3917
+      },
+      {
+        "region": "Southeast",
+        "year": 2019,
+        "n_firms": 266514,
+        "n_fdi": 3455,
+        "total_labor": 5318938,
+        "total_revenue_bVND": 9392704.211009447
+      },
+      {
+        "region": "Southeast",
+        "year": 2020,
+        "n_firms": 175038,
+        "n_fdi": 2044,
+        "total_labor": 4706780,
+        "total_revenue_bVND": 5294057.446942813
+      },
+      {
+        "region": "Southeast",
+        "year": 2021,
+        "n_firms": 308651,
+        "n_fdi": 4026,
+        "total_labor": 1246708,
+        "total_revenue_bVND": 2336386.4953044252
+      },
+      {
+        "region": "Southeast",
+        "year": 2022,
+        "n_firms": 250842,
+        "n_fdi": 3272,
+        "total_labor": 4871731,
+        "total_revenue_bVND": 11104199.230296586
+      },
+      {
+        "region": "Southeast",
+        "year": 2023,
+        "n_firms": 290542,
+        "n_fdi": 4292,
+        "total_labor": 4716697,
+        "total_revenue_bVND": 14383746.986078849
+      },
+      {
+        "region": "Southeast",
+        "year": 2024,
+        "n_firms": 258882,
+        "n_fdi": 3567,
+        "total_labor": 4828613,
+        "total_revenue_bVND": 10977343.699577745
       }
     ],
     "vietfin_sectors": [
@@ -2612,6 +2950,76 @@
         "mean_cog_non_rca": 0.137139825647723,
         "weighted_pci_rca": 0.3737241925320325
       }
-    ]
+    ],
+    "econometrics": {
+      "model_diversification_hs4": [
+        {
+          "term": "density",
+          "Estimate": 0.916730496683987,
+          "Std. Error": 0.31504142687509,
+          "t value": 2.90987285633219,
+          "Pr(>|t|)": 0.0065290673205392,
+          "n_obs": 2041
+        },
+        {
+          "term": "normalizedPci",
+          "Estimate": 0.0367266569313359,
+          "Std. Error": 0.0128168217047812,
+          "t value": 2.86550423945083,
+          "Pr(>|t|)": 0.0072988365710965,
+          "n_obs": 2041
+        },
+        {
+          "term": "fdi_share",
+          "Estimate": -1.25331381743177,
+          "Std. Error": 0.639148367182435,
+          "t value": -1.96091217905596,
+          "Pr(>|t|)": 0.0586417084569256,
+          "n_obs": 2041
+        },
+        {
+          "term": "ln_prod",
+          "Estimate": 0.0017565510081944,
+          "Std. Error": 0.0103484484544564,
+          "t value": 0.169740518680171,
+          "Pr(>|t|)": 0.86628275997986,
+          "n_obs": 2041
+        },
+        {
+          "term": "max_lq_region",
+          "Estimate": 0.0657738790309414,
+          "Std. Error": 0.0275258938921897,
+          "t value": 2.38952744962823,
+          "Pr(>|t|)": 0.0229325492645675,
+          "n_obs": 2041
+        }
+      ],
+      "model_regional_spillover_ves": [
+        {
+          "term": "fdi_firm_share",
+          "Estimate": 1.23470942765369,
+          "Std. Error": 1.15236119795699,
+          "t value": 1.07146043258199,
+          "Pr(>|t|)": 0.284553829838169,
+          "n_obs": 3040
+        },
+        {
+          "term": "ln_lq",
+          "Estimate": 0.414430434350078,
+          "Std. Error": 0.265373486959549,
+          "t value": 1.56168741308075,
+          "Pr(>|t|)": 0.119085504335741,
+          "n_obs": 3040
+        },
+        {
+          "term": "soe_firm_share",
+          "Estimate": 2.85402234829949,
+          "Std. Error": 1.79053711023865,
+          "t value": 1.59394761045701,
+          "Pr(>|t|)": 0.111670741203381,
+          "n_obs": 3040
+        }
+      ]
+    }
   }
 }
