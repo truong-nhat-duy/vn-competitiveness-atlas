@@ -22,6 +22,12 @@
   </header>
 
   <main class="container">
+    <div class="kpi-strip">
+      <div class="kpi-tile"><span class="kpi-val">13</span><span class="kpi-lbl">Quốc gia đối chiếu (ASEAN, Asia, Global)</span></div>
+      <div class="kpi-tile"><span class="kpi-val">161.531</span><span class="kpi-lbl">Quan sát thương mại HS4 (2015–2024)</span></div>
+      <div class="kpi-tile"><span class="kpi-val">5,47M</span><span class="kpi-lbl">Firm-years VES (1,55M doanh nghiệp)</span></div>
+      <div class="kpi-tile"><span class="kpi-val">HS 9031 · 8507</span><span class="kpi-lbl">Ứng viên nâng cấp hàng đầu (Nhóm C)</span></div>
+    </div>
     <!-- TAB 1: Quốc tế & ASEAN -->
     <section id="tab-intl" class="tab-content active">
       <h2>1. Định vị Việt Nam so với Thế giới, Châu Á & ASEAN</h2>
@@ -112,7 +118,10 @@
         </div>
       </div>
       <div class="card full-width">
-        <h3>Chi tiết Top 10 Sản phẩm Tiềm năng Nâng cấp (Nhóm C)</h3>
+        <div class="table-header">
+          <h3>Chi tiết Top 10 Sản phẩm Tiềm năng Nâng cấp (Nhóm C)</h3>
+          <input id="cand-search" type="search" placeholder="Lọc mã HS4 hoặc tên sản phẩm..." aria-label="Lọc ứng viên">
+        </div>
         <table class="data-table" id="candidates-table">
           <thead>
             <tr>
@@ -146,6 +155,10 @@
           <h3>Sức khỏe Tài chính DN Niêm yết theo Ngành (Vietfin)</h3>
           <div id="chart-vietfin" style="height: 380px;"></div>
         </div>
+      </div>
+      <div class="card full-width">
+        <h3>Kết quả Ước lượng Kinh tế lượng (TWFE / fixest)</h3>
+        <div id="econometrics-panel" class="desc">Đang nạp kết quả ước lượng từ <code>atlas_bundle.json</code>...</div>
       </div>
       <div class="card full-width">
         <div class="callout">

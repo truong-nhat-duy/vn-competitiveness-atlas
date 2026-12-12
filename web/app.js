@@ -201,13 +201,30 @@ function initCharts() {
           series: [{ type: "bar", data: entries.map((e) => e[1]), itemStyle: { color: "#0f766e" } }],
         }, true);
       }
+
+      const econEl = document.getElementById("econometrics-panel");
+      if (econEl) {
+        const econ = bundle.sources.econometrics;
+        if (!econ || (!econ.model_diversification_hs4 && !econ.model_regional_spillover_ves)) {
+          econEl.textContent = "[Chưa có kết quả hồi quy — chạy scripts/run_all.ps1 để cập nhật 05_econometrics.R]";
+        } else {
+          const fmtTable = (title, rows) => !rows || !rows.length ? "" : `
+            <h4 style="margin:10px 0 6px;color:#1e3a8a">${title} (N = ${rows[0].n_obs ?? "?"})</h4>
+            <table class="data-table"><thead><tr><th>Biến</th><th>Hệ số</th><th>SE</th><th>t-stat</th><th>p-value</th></tr></thead>
+            <tbody>${rows.map((r) => `<tr><td>${r.term}</td><td>${(+r.Estimate).toFixed(4)}</td><td>${(+r["Std. Error"]).toFixed(4)}</td><td>${(+r["t value"]).toFixed(2)}</td><td>${(+r["Pr(>|t|)"]).toFixed(4)}</td></tr>`).join("")}</tbody></table>`;
+          econEl.innerHTML = fmtTable("Mô hình 1: Đa dạng hóa Product Space (HS4 × Year)", econ.model_diversification_hs4)
+            + fmtTable("Mô hình 2: Lan tỏa FDI & Kết tụ vùng (VSIC2 × Region × Year)", econ.model_regional_spillover_ves);
+        }
+      }
     })
     .catch(() => {});
 }
 
-function renderTable() {
+function renderTable(filterText = "") {
+  const q = filterText.trim().toLowerCase();
+  const list = q ? TOP_CANDIDATES.filter((c) => c.hs4.includes(q) || c.name.toLowerCase().includes(q)) : TOP_CANDIDATES;
   const tbody = document.querySelector("#candidates-table tbody");
-  tbody.innerHTML = TOP_CANDIDATES.map((c) => `
+  tbody.innerHTML = list.map((c) => `
     <tr>
       <td><strong>${c.hs4}</strong></td>
       <td>${c.name}</td>
@@ -220,6 +237,9 @@ function renderTable() {
     </tr>
   `).join("");
 }
+
+document.getElementById("cand-search")?.addEventListener("input", (e) => renderTable(e.target.value));
+window.addEventListener("resize", () => Object.values(charts).forEach((c) => c && c.resize()));
 
 initCharts();
 renderTable();

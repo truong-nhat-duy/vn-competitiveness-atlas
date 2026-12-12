@@ -22,6 +22,13 @@ nav { display: flex; gap: 8px; flex-wrap: wrap; }
 }
 .tab-btn.active { background: var(--bg); color: var(--primary); font-weight: 600; }
 main { padding: 24px 16px; }
+.kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.kpi-tile { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--primary); border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; }
+.kpi-val { font-size: 1.3rem; font-weight: 700; color: var(--primary); }
+.kpi-lbl { font-size: 0.8rem; color: var(--muted); }
+.table-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+.table-header h3 { margin-bottom: 0; }
+#cand-search { padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 0.88rem; min-width: 240px; }
 .tab-content { display: none; }
 .tab-content.active { display: block; }
 h2 { font-size: 1.25rem; margin-bottom: 6px; color: var(--primary); }
