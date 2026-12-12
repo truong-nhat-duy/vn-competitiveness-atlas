@@ -1,90 +1,114 @@
 # Vietnam Competitiveness Atlas (2015–2024)
 
-**Định vị Năng lực Cạnh tranh Ngành, Sản phẩm và Vùng kinh tế của Việt Nam** — dự án nghiên cứu định lượng tích hợp dữ liệu thương mại quốc tế (**Harvard Atlas**), dữ liệu điều tra doanh nghiệp toàn quốc (**VES 2018–2024**), dữ liệu tài chính doanh nghiệp niêm yết (**Vietfin**) và khung lý thuyết **Phát triển vùng & Địa phương** (Fulbright MPP 545).
+**Sectoral Export Complexity, Firm-Level Foundations, and Regional Upgrading in Vietnam**
+
+[![Deploy static web to GitHub Pages](https://github.com/truong-nhat-duy/vn-competitiveness-atlas/actions/workflows/pages.yml/badge.svg)](https://github.com/truong-nhat-duy/vn-competitiveness-atlas/actions/workflows/pages.yml)
+
+Interactive Dashboard: **[https://truong-nhat-duy.github.io/vn-competitiveness-atlas/](https://truong-nhat-duy.github.io/vn-competitiveness-atlas/)**  
+Detailed Research Design & Econometric Specification: **[PROJECT_PROPOSAL.md](PROJECT_PROPOSAL.md)**
 
 ---
 
-## 1. Mục tiêu nghiên cứu
+## 1. Abstract & Research Motivation
 
-1. **Định vị Quốc tế – Châu Á – ASEAN (Macro / Product Space):** Đánh giá sự chuyển dịch cơ cấu xuất khẩu và năng lực cạnh tranh của Việt Nam (`RCA`, `PCI`, `COG`, `Distance`) giai đoạn 2015–2024 so với 12 nền kinh tế đối chiếu tại Đông Nam Á, Châu Á và Toàn cầu.
-2. **Nền tảng Doanh nghiệp & Không gian Vùng (Meso / Firm & Regional):** Liên kết năng lực xuất khẩu sản phẩm (HS4/HS2) với năng suất lao động, quy mô, tỷ trọng FDI vs. doanh nghiệp nội địa (từ **VES**) và sức khỏe tài chính, đòn bẩy, khả năng đầu tư của doanh nghiệp niêm yết (từ **Vietfin**) tại **6 vùng kinh tế**, **4 vùng kinh tế trọng điểm (KEZ)** và **34 đơn vị hành chính mới (Nghị quyết 202/2025/QH15)**.
-3. **Đa dạng hóa thông minh & Tư vấn chính sách (Econometrics & Policy):** Ước lượng các yếu tố thúc đẩy xác suất ngành chuyển từ `RCA < 1` sang `RCA >= 1` (`Density`, `PCI`, `FDI share`, `Location Quotient`) và mức độ lan tỏa năng suất từ khu vực FDI sang doanh nghiệp nội địa, từ đó đề xuất chính sách nâng cấp chuỗi giá trị toàn cầu (GVC) và chính sách phân biệt theo địa bàn (*Place-based Policy*).
+Vietnam's rapid export expansion over the past decade has been heavily anchored in assembly-intensive electronics and foreign-invested (FDI) enclaves, raising a central structural policy question: *how can Vietnam transition from factor-driven assembly toward higher domestic value added, deeper Global Value Chain (GVC) integration, and smart regional specialization?*
 
----
+Single-source datasets cannot answer this question alone. Macro trade statistics capture revealed export performance but obscure domestic vs. FDI ownership and firm-level financial constraints; conversely, domestic firm censuses and corporate filings lack international product-space benchmarks. This project integrates three complementary datasets under an unified **Regional Development & Economic Complexity** framework (Fulbright MPP 545):
 
-## 2. Nguồn dữ liệu & Bảo mật
+1. **International Trade & Product Space (2015–2024):** Harvard Growth Lab Atlas of Economic Complexity (HS92, 4-digit) across 13 comparator economies (**161,531** country–product–year observations) plus World Bank WITS MFN tariff schedules (2023).
+2. **National Firm Census (2018–2024):** Vietnam Enterprise Survey (**VES**, General Statistics Office), covering **5,471,929** firm-years and **1,551,475** unique firms (2020 excluded due to a 99.9996% tax-ID duplication with the 2015 survey file), mapped to 6 socio-economic regions, 4 Key Economic Zones (KEZ), and the 34 post-2025 provincial units (Resolution 202/2025/QH15).
+3. **Listed Corporate Financial Intelligence:** **Vietfin** (`vietfin.duckdb` & Parquet financial statements) covering listed domestic enterprises across **HOSE, HNX, and UPCOM**.
 
-| Nguồn | Phạm vi & Quy mô | Đơn vị quan sát | Lưu trữ trên GitHub |
-|---|---|---|---|
-| **Harvard Growth Lab Atlas** (`02. Trade_project`) | 13 quốc gia (VNM, THA, MYS, IDN, PHL, SGP, CHN, KOR, JPN, IND, USA, DEU, MEX), HS92 4-digit, 2015–2024 (**161.531 dòng**) | `countryId × hs4 × year` | Chỉ cấu hình & dữ liệu tổng hợp công khai |
-| **Vietnam Enterprise Survey - VES** (`HOC KY LUAN VAN`) | Doanh nghiệp toàn quốc 2018–2024 (loại năm 2020 do trùng MST 2015; ~5,47 triệu firm-years, ~1,55 triệu DN) | `mst × year` → tổng hợp ẩn danh lên `vsic2 × region × year` | **Tuyệt đối không đẩy dữ liệu vi mô** (`.dta`/`.rds` bị chặn bởi `.gitignore`); chỉ đẩy bảng tổng hợp ẩn danh |
-| **Vietfin Platform** (`01. Vietfin_project`) | Doanh nghiệp niêm yết trên HOSE, HNX, UPCOM (`vietfin.duckdb` + Parquet BCTC) | `company_id × year` → tổng hợp theo `sector × industry` | Chỉ đẩy bảng tổng hợp theo ngành |
+> **Data Confidentiality Notice:** Raw firm-level microdata from VES (`.dta`, `.rds`) and local financial databases (`.duckdb`, `.parquet`) are strictly excluded via `.gitignore`. Only public trade benchmarks, anonymized industry × region × year aggregates, and summary econometric outputs are stored in this repository.
 
 ---
 
-## 3. Khung lý thuyết tích hợp
+## 2. Theoretical Framework
 
-- **Michael Porter (1990, 1998, 2008):** Năng lực cạnh tranh là năng suất; mô hình Kim cương và phân tầng 3 cấp (Yếu tố sẵn có – Năng lực địa phương – Năng lực doanh nghiệp).
-- **Hausmann & Hidalgo (Product Space / Economic Complexity):** `RCA`, `PCI`, `Distance`, `COG` và đa dạng hóa phụ thuộc năng lực liên quan (*Relatedness*).
-- **Global Value Chain (Gereffi et al.; World Bank WDR 2020; OECD):** Phân tách đóng góp FDI vs. nội địa và nâng cấp vị thế trong GVC.
-- **Kinh tế học không gian & Chuyên môn hóa thông minh (WDR 2009; Boschma):** Chỉ số tập trung ngành theo vùng (*Location Quotient* - `LQ`), *Related Variety* và chính sách theo địa bàn (*Place-based Policy*).
-- **Growth Diagnostics (Hausmann, Rodrik & Velasco):** Nhận diện nút thắt tăng trưởng về hạ tầng, thể chế, chi phí vốn và kỹ năng lao động.
+The empirical design synthesizes five pillars from the regional development and international trade literature:
+
+- **Microeconomics of Competitiveness & Industrial Clusters** (*Porter, 1990, 1998, 2008*; *Vũ Thành Tự Anh, FSPPM*): Competitiveness is defined as productivity—value added per unit of labor and capital—shaped across three layers: factor endowments, subnational business environment, and firm/cluster sophistication.
+- **Economic Complexity & The Product Space** (*Hausmann & Hidalgo, 2011, 2014*): Quantifies latent productive capabilities via Revealed Comparative Advantage (`RCA`), Product Complexity Index (`PCI`), capability distance (`Distance`), and Complexity Outlook Gain (`COG`).
+- **Global Value Chain (GVC) Governance & Upgrading** (*Gereffi, Humphrey, & Sturgeon, 2005*; *World Bank WDR 2020*): Separates FDI-led export volume from domestic firm participation and financial capacity.
+- **Spatial Economics, Agglomeration & Smart Specialization** (*World Bank WDR 2009*; *Boschma & Frenken, 2011*): Measures spatial concentration via Location Quotients (`LQ`) and evaluates place-based industrial policies.
+- **Growth Diagnostics** (*Hausmann, Rodrik, & Velasco, 2005*): Identifies binding constraints in logistics, skilled labor, capital structure, and tariff barriers.
 
 ---
 
-## 4. Cấu trúc thư mục
+## 3. Summary of Verified Findings
+
+### 3.1 Structural Shift in Vietnam's Export Capabilities (2015–2024)
+Using Principal Component Analysis (PCA) and Gaussian Mixture Modeling (GMM) on `log_export`, `exportRca`, `log_gms`, `distance`, `cog`, and `normalizedPci` from the Harvard Atlas (`02. Trade_project`), Vietnam's HS4 export basket divides into four capability clusters:
+
+| Capability Cluster | Products (2015 → 2024) | Export Share (2015 → 2024) | Representative HS4 Industries |
+|---|---:|---:|---|
+| **A — Strong Advantage** (`RCA >> 1`) | 74 → 43 | **43.65% → 29.69%** | Radio/TV transmission apparatus (8525), computer parts (8473), telecoms (8517), footwear (6404, 6403), rice (1006) |
+| **B — Moderate / Expanding** | 289 → 359 | **45.52% → 58.67%** | Automatic data processing machines (8471), integrated circuits (8542), furniture (9403), insulated wire/cable (8544) |
+| **C — Complex, Non-Advantaged** (`RCA < 1`) | 446 → 418 | **8.17% → 11.40%** | Measuring instruments (9031), electric batteries (8507), pumps/compressors (8414), valves (8481), steel fasteners (7318) |
+| **D — Minimal / Non-Exported** | 368 → 340 | **2.65% → 0.24%** | Specialized capital goods and restricted raw minerals |
+
+### 3.2 Top Priority Upgrading Candidates (Cluster C)
+Ranking Cluster C products with `RCA` in `[0.5, 1.0)` and latest exports `≥ USD 50M` by an equal-weighted composite percentile of **Complexity Outlook Gain (`COG`)** and **Global Demand Growth (`world_cagr`, 2015–2024)** highlights immediate industrial upgrading targets:
+
+| HS4 | Product Description | VN Exports ($M) | RCA | COG | World CAGR | Composite Score |
+|---|---|---:|---:|---:|---:|---:|
+| **9031** | Measuring & checking instruments | 693.2 | 0.543 | 0.366 | 6.78% | **0.930** |
+| **8507** | Electric storage batteries | 2,405.5 | 0.843 | 0.311 | 15.81% | **0.919** |
+| **9025** | Hydrometers & precision gauges | 134.7 | 0.759 | 0.308 | 7.14% | **0.895** |
+| **9021** | Orthopedic & medical appliances | 977.5 | 0.617 | 0.325 | 5.33% | **0.872** |
+| **7318** | Iron/steel screws, bolts & fasteners | 478.8 | 0.540 | **0.503** | 4.07% | **0.843** |
+
+### 3.3 International Benchmarking, Regional Agglomeration & Econometrics
+- **International Benchmarks (`intl_country_year_benchmarks.csv`):** Computed across **13 economies** (Vietnam, Thailand, Malaysia, Indonesia, Philippines, Singapore, China, South Korea, Japan, India, USA, Germany, Mexico) for 2015–2024 (`130` country-year rows).
+- **Regional VES Aggregation & Econometric Models (`02_extract_ves_agg.R`, `05_econometrics.R`):** `[Pending re-execution of updated 02_extract_ves_agg.R on VES_est_2018_2024.rds and 05_econometrics.R to populate regional LQ, FDI spillover, and product-space diversification estimates]`.
+
+---
+
+## 4. Repository Structure & Reproducibility
 
 ```text
 vn_competitiveness_atlas/
-├── README.md
-├── PROJECT_PROPOSAL.md                 # Đề án chi tiết: câu hỏi, estimand, chiến lược nhận diện
-├── .gitignore                          # Chặn dữ liệu thô (.dta, .rds, .duckdb, .parquet), .env, .venv
+├── .github/workflows/pages.yml         # Automated GitHub Pages deployment from /web
 ├── config/
-│   ├── countries.yaml                  # 13 quốc gia đối chiếu (Target, ASEAN, Asia, Global)
-│   └── crosswalk_hs2_vsic2.csv         # Bảng đối chiếu mã ngành HS2 <-> VSIC-2 <-> ICB
+│   ├── countries.yaml                  # 13 comparator economies (Target, ASEAN-5, Asia-4, Global-3)
+│   └── crosswalk_hs2_vsic2.csv         # HS 2-digit <-> VSIC-2 <-> ICB sector concordance
 ├── scripts/
-│   ├── 01_fetch_atlas_intl.py          # Tải dữ liệu Harvard Atlas đa quốc gia (2015–2024)
-│   ├── 02_extract_ves_agg.R            # Tổng hợp ẩn danh VES theo VSIC-2 x Vùng x Năm
-│   ├── 03_extract_vietfin.py           # Trích xuất & tổng hợp doanh nghiệp niêm yết từ Vietfin
-│   ├── 04_merge_and_metrics.py         # Tính chỉ số quốc tế, LQ vùng và ghép panel HS4 x VES
-│   ├── 05_econometrics.R               # Ước lượng fixest (Diversification & FDI Spillover)
-│   ├── 06_build_web_data.py            # Đóng gói JSON nhẹ cho website tương tác
-│   └── run_all.ps1                     # Chạy toàn bộ pipeline trên Windows PowerShell
+│   ├── 01_fetch_atlas_intl.py          # Fetch Harvard Atlas HS4 (2015–2024) via GraphQL
+│   ├── 02_extract_ves_agg.R            # Anonymized VES aggregation by VSIC-2 x Region x Year
+│   ├── 03_extract_vietfin.py           # Extract listed firm universe & ratios from Vietfin DuckDB
+│   ├── 04_merge_and_metrics.py         # Compute international benchmarks, LQ, and merged panel
+│   ├── 05_econometrics.R               # Estimate TWFE diversification & spillover models (fixest)
+│   ├── 06_build_web_data.py            # Export lightweight JSON bundle for the web dashboard
+│   └── run_all.ps1                     # End-to-end Windows PowerShell orchestrator
 ├── data/
-│   ├── raw_public/                     # Dữ liệu công khai tải từ API (không commit file parquet lớn)
-│   └── processed/                      # Bảng tổng hợp sạch & kết quả kinh tế lượng (.csv)
-└── web/                                # Website tương tác tĩnh (HTML/CSS/JS + ECharts)
-    ├── index.html
-    ├── style.css
-    ├── app.js
-    └── data/atlas_bundle.json
+│   ├── raw_public/                     # Public API logs & HS4 nomenclature (Parquet excluded)
+│   └── processed/                      # Clean aggregated CSVs & econometric tables
+├── web/                                # Static interactive dashboard (HTML/CSS/JS + ECharts)
+├── PROJECT_PROPOSAL.md                 # Full research proposal & identification strategy
+└── README.md
 ```
 
----
+### Replication Instructions (Windows PowerShell)
+Requires **Python 3.11+** (`duckdb`, `pandas`, `pyarrow`, `pyyaml`, `requests`) and **R 4.5.2** (`data.table`, `fixest`).
 
-## 5. Hướng dẫn cài đặt và chạy Pipeline
-
-### Yêu cầu môi trường (Windows)
-- **Python 3.11+** (dùng môi trường `.venv` của `01. Vietfin_project\vietfin` có sẵn `duckdb`, `polars`, `pandas`, `pyarrow`, `pyyaml`, `requests`).
-- **R 4.5.2** (`C:\Program Files\R\R-4.5.2\bin\Rscript.exe`) với các gói `data.table`, `haven`, `fixest`.
-- **Git & GitHub CLI (`gh`)** để đồng bộ mã nguồn và dữ liệu tổng hợp sạch.
-
-### Chạy toàn bộ pipeline (PowerShell)
 ```powershell
-cd "D:\01. HOC HANH\04. Cac du an hop tac NC\21. thay Nam_phan tich bctc\02. Trade_project\vn_competitiveness_atlas"
 .\scripts\run_all.ps1
 ```
 
-### Xem Website tương tác cục bộ
-Mở bằng live server (ví dụ Python HTTP server) để trình duyệt đọc được `web/data/atlas_bundle.json`:
+To preview the interactive dashboard locally:
 ```powershell
-& "D:\01. HOC HANH\04. Cac du an hop tac NC\21. thay Nam_phan tich bctc\01. Vietfin_project\vietfin\.venv\Scripts\python.exe" -m http.server 8080 --directory web
+python -m http.server 8080 --directory web
 ```
-Sau đó truy cập `http://localhost:8080`. Có thể bật **GitHub Pages** trực tiếp từ thư mục `/web` trên nhánh `master`/`main`.
 
 ---
 
-## 6. Ghi chú phương pháp & Hạn chế hiện tại
-- **Crosswalk ngành:** Bảng `crosswalk_hs2_vsic2.csv` hiện ánh xạ ở cấp 2 chữ số (`HS2 ↔ VSIC-2`) để bảo đảm độ phủ ban đầu; giai đoạn tiếp theo sẽ nâng cấp lên bảng đối chiếu có trọng số cấp 4 chữ số (`HS4 ↔ ISIC Rev.4 ↔ VSIC-4`).
-- **Nhận diện kinh tế lượng:** Các hồi quy trong `05_econometrics.R` đo lường quan hệ liên kết có điều kiện (*conditional association*) với Fixed Effects hai chiều; chưa phải ước lượng nhân quả thuần túy (cần biến công cụ *shift-share* hoặc thiết kế *event study* ở bước mở rộng).
-- **Tài liệu chi tiết:** Xem thêm tại [PROJECT_PROPOSAL.md](PROJECT_PROPOSAL.md).
+## 5. Methodological Caveats & Limitations
+1. **Industry Concordance:** The current pipeline links trade and firm data at the 2-digit level (`HS2 ↔ VSIC-2`) to maximize coverage; future iterations will incorporate a weighted 4-digit UNSD (`HS4 ↔ ISIC Rev.4 ↔ VSIC-4`) concordance.
+2. **Causal Identification:** Two-way fixed-effects regressions in `05_econometrics.R` identify conditional associations rather than pure causal effects; extending to shift-share instrumental variables (world demand shocks) is outlined in [PROJECT_PROPOSAL.md](PROJECT_PROPOSAL.md).
+
+## References
+- Boschma, R., & Frenken, K. (2011). Technological relatedness and regional branching. *Beyond Territory*, 64–81.
+- Gereffi, G., Humphrey, J., & Sturgeon, T. (2005). The governance of global value chains. *Review of International Political Economy*, 12(1), 78–104.
+- Hausmann, R., Rodrik, D., & Velasco, A. (2005). *Growth Diagnostics*. Harvard Kennedy School.
+- Porter, M. E. (1990, 2008). *The Competitive Advantage of Nations*; *On Competition*. Harvard Business School Press.
+- World Bank (2009, 2020, 2024). *World Development Report 2009 (Reshaping Economic Geography)*; *WDR 2020 (Global Value Chains)*; *Viet Nam 2045: Trading Up in a Changing World*.
