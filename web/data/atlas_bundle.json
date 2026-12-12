@@ -4696,6 +4696,232 @@
           "normalizedPci": 0.4025863498147794,
           "pred_prob_gain_rca": 0.5968
         }
+      ],
+      "eda_summary": [
+        {
+          "feature": "log_export",
+          "n_valid": 1160,
+          "pct_missing": 0.0,
+          "mean": 16.1274,
+          "std": 3.2325,
+          "median": 16.5325,
+          "p25": 13.9118,
+          "p75": 18.3882,
+          "skewness": -0.3559,
+          "kurtosis": -0.2421
+        },
+        {
+          "feature": "exportRca",
+          "n_valid": 1160,
+          "pct_missing": 0.0,
+          "mean": 0.796,
+          "std": 1.5893,
+          "median": 0.2185,
+          "p25": 0.0329,
+          "p75": 0.769,
+          "skewness": 4.1384,
+          "kurtosis": 22.1333
+        },
+        {
+          "feature": "log_gms",
+          "n_valid": 1160,
+          "pct_missing": 0.0,
+          "mean": -5.8807,
+          "std": 2.5101,
+          "median": -5.3799,
+          "p25": -7.2539,
+          "p75": -4.1221,
+          "skewness": -0.9017,
+          "kurtosis": 0.7628
+        },
+        {
+          "feature": "distance",
+          "n_valid": 1160,
+          "pct_missing": 0.0,
+          "mean": 0.7915,
+          "std": 0.0442,
+          "median": 0.8,
+          "p25": 0.77,
+          "p75": 0.822,
+          "skewness": -0.8432,
+          "kurtosis": 0.5022
+        },
+        {
+          "feature": "cog",
+          "n_valid": 1160,
+          "pct_missing": 0.0,
+          "mean": 0.1114,
+          "std": 0.1561,
+          "median": 0.0648,
+          "p25": 0.0,
+          "p75": 0.2386,
+          "skewness": 0.3983,
+          "kurtosis": -0.7744
+        },
+        {
+          "feature": "normalizedPci",
+          "n_valid": 1160,
+          "pct_missing": 0.0,
+          "mean": 0.0099,
+          "std": 0.9828,
+          "median": 0.1889,
+          "p25": -0.5787,
+          "p75": 0.7369,
+          "skewness": -0.9097,
+          "kurtosis": 1.1526
+        }
+      ],
+      "ml_clustering_comparison": [
+        {
+          "k": 2,
+          "BIC": 8114.18,
+          "AIC": 8018.77,
+          "Silhouette": 0.2642,
+          "Calinski_Harabasz": 386.46,
+          "Davies_Bouldin": 1.5232
+        },
+        {
+          "k": 3,
+          "BIC": 8074.57,
+          "AIC": 7928.93,
+          "Silhouette": 0.3021,
+          "Calinski_Harabasz": 505.45,
+          "Davies_Bouldin": 1.1497
+        },
+        {
+          "k": 4,
+          "BIC": 8096.56,
+          "AIC": 7900.7,
+          "Silhouette": 0.3382,
+          "Calinski_Harabasz": 582.08,
+          "Davies_Bouldin": 0.9704
+        },
+        {
+          "k": 5,
+          "BIC": 8104.78,
+          "AIC": 7858.7,
+          "Silhouette": 0.2909,
+          "Calinski_Harabasz": 493.6,
+          "Davies_Bouldin": 1.1729
+        },
+        {
+          "k": 6,
+          "BIC": 8113.32,
+          "AIC": 7817.03,
+          "Silhouette": 0.2747,
+          "Calinski_Harabasz": 473.91,
+          "Davies_Bouldin": 1.1316
+        },
+        {
+          "k": 7,
+          "BIC": 8159.43,
+          "AIC": 7812.92,
+          "Silhouette": 0.2486,
+          "Calinski_Harabasz": 418.83,
+          "Davies_Bouldin": 1.2937
+        },
+        {
+          "k": 8,
+          "BIC": 8210.05,
+          "AIC": 7813.31,
+          "Silhouette": 0.2452,
+          "Calinski_Harabasz": 417.29,
+          "Davies_Bouldin": 1.2645
+        },
+        {
+          "k": 9,
+          "BIC": 8270.63,
+          "AIC": 7823.68,
+          "Silhouette": 0.219,
+          "Calinski_Harabasz": 382.3,
+          "Davies_Bouldin": 1.3614
+        },
+        {
+          "k": 10,
+          "BIC": 8323.76,
+          "AIC": 7826.58,
+          "Silhouette": 0.2316,
+          "Calinski_Harabasz": 390.12,
+          "Davies_Bouldin": 1.3091
+        }
+      ],
+      "natural_cluster_profiles": [
+        {
+          "natural_cluster": 0,
+          "rca": 2.3543821312852664,
+          "pci": -0.1806185056148297,
+          "cog": 0.0065958087946363,
+          "exp_total": 358710111594.0,
+          "n_products": 319
+        },
+        {
+          "natural_cluster": 1,
+          "rca": 0.2472230284292026,
+          "pci": 0.6705911034736038,
+          "cog": 0.2652236710431034,
+          "exp_total": 48931879423.0,
+          "n_products": 464
+        },
+        {
+          "natural_cluster": 2,
+          "rca": 0.1526758586177825,
+          "pci": -0.642070510109627,
+          "cog": 0.0107317616663129,
+          "exp_total": 12512207329.0,
+          "n_products": 377
+        }
+      ],
+      "shap_cluster_summary": [
+        {
+          "feature": "cog",
+          "mean_abs_shap": 0.1633
+        },
+        {
+          "feature": "exportRca",
+          "mean_abs_shap": 0.0697
+        },
+        {
+          "feature": "log_gms",
+          "mean_abs_shap": 0.0688
+        },
+        {
+          "feature": "normalizedPci",
+          "mean_abs_shap": 0.0668
+        },
+        {
+          "feature": "log_export",
+          "mean_abs_shap": 0.06
+        },
+        {
+          "feature": "distance",
+          "mean_abs_shap": 0.0508
+        }
+      ],
+      "shap_feature_importance": [
+        {
+          "feature": "cog",
+          "rf_importance": 0.3326
+        },
+        {
+          "feature": "exportRca",
+          "rf_importance": 0.1683
+        },
+        {
+          "feature": "log_gms",
+          "rf_importance": 0.1655
+        },
+        {
+          "feature": "normalizedPci",
+          "rf_importance": 0.1328
+        },
+        {
+          "feature": "log_export",
+          "rf_importance": 0.1065
+        },
+        {
+          "feature": "distance",
+          "rf_importance": 0.0942
+        }
       ]
     }
   }

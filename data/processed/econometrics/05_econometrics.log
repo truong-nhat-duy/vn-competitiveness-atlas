@@ -1,4 +1,4 @@
-Run started: 2026-12-12 12:15:04 
+Run started: 2026-12-12 12:27:33 
 OLS estimation, Dep. Var.: gain_rca_lead3
 Observations: 2,041
 Fixed-effects: hs2: 33,  year: 4
@@ -25,4 +25,4 @@ soe_firm_share 2.854022   1.790537 1.59395  0.11167
 Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
 RMSE: 0.974432     Adj. R2: 0.665357
                  Within R2: 0.038131
-Run finished: 2026-12-12 12:15:05 
+Run finished: 2026-12-12 12:27:34 

@@ -21,8 +21,12 @@ if (-not (Test-Path "data/raw_public/wb_wdi_macro_2015_2024.csv")) {
     Write-Host "=== [1b/6] World Bank WDI cache found, skipping fetch ===" -ForegroundColor Yellow
 }
 
-Write-Host "=== [2/6] Aggregate VES microdata (anonymized) ===" -ForegroundColor Cyan
-& $RExe scripts/02_extract_ves_agg.R
+if (-not (Test-Path "data/processed/ves_industry_region_year.csv")) {
+    Write-Host "=== [2/8] Aggregate VES microdata (anonymized) ===" -ForegroundColor Cyan
+    & $RExe scripts/02_extract_ves_agg.R
+} else {
+    Write-Host "=== [2/8] VES aggregate cache found, skipping R extraction ===" -ForegroundColor Yellow
+}
 
 Write-Host "=== [3/6] Extract Vietfin listed firm data ===" -ForegroundColor Cyan
 & $PyExe scripts/03_extract_vietfin.py

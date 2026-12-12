@@ -59,6 +59,8 @@ def main() -> None:
 
     all_r = pd.concat(ratios, ignore_index=True)
     merged = all_r.merge(master[["ticker", "sector", "industry", "exchange"]], on="ticker", how="left")
+    for col in merged.select_dtypes(include=["object"]).columns:
+        merged[col] = merged[col].astype(str)
     out_path = os.path.join(OUT_DIR, "vietfin_ratios_raw_merged.parquet")
     merged.to_parquet(out_path, index=False)
     logging.info("Saved %d ratio rows across %d tickers to %s", len(merged), merged["ticker"].nunique(), out_path)

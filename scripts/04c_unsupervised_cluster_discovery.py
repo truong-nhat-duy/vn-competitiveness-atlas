@@ -16,7 +16,7 @@ import os
 import sys
 import numpy as np
 import pandas as pd
-from sklearn.cluster import BIRCH, DBSCAN
+from sklearn.cluster import Birch, DBSCAN
 from sklearn.decomposition import FactorAnalysis
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.impute import SimpleImputer
@@ -102,8 +102,8 @@ def main() -> None:
     logging.info("DBSCAN (eps=1.1, min=8): %d clusters, %d density outliers (%.1f%%)",
                  n_db_clusters, n_outliers, (n_outliers / len(df)) * 100)
 
-    # 4. BIRCH (Phân cụm phân cấp không gian bán kính, linh hoạt)
-    birch = BIRCH(threshold=0.6, n_clusters=None).fit(X_rob)
+    # 4. Birch (Phân cụm phân cấp không gian bán kính, linh hoạt)
+    birch = Birch(threshold=0.6, n_clusters=None).fit(X_rob)
     birch_subcluster_count = len(birch.subcluster_centers_)
     logging.info("BIRCH discovered %d natural sub-clusters", birch_subcluster_count)
 
