@@ -1,201 +1,253 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Vietnam Competitiveness Atlas</title>
+  <meta name="description" content="Academic research portal integrating Harvard Trade Atlas, VES (2018-2024), Vietfin corporate financials, World Bank WDI, and GIS cluster analysis.">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <h1>Vietnam Competitiveness Atlas</h1>
-      <p class="subtitle">Định vị Năng lực Cạnh tranh Ngành, Sản phẩm & Cụm vùng Kinh tế Việt Nam (2015–2024)</p>
+  <header class="top">
+    <div class="wrap">
       <nav>
-        <button class="tab-btn active" data-tab="tab-intl">1. So sánh Quốc tế & ASEAN</button>
-        <button class="tab-btn" data-tab="tab-space">2. Không gian Sản phẩm (Product Space)</button>
-        <button class="tab-btn" data-tab="tab-regional">3. Doanh nghiệp & Vùng (VES × Vietfin)</button>
-        <button class="tab-btn" data-tab="tab-policy">4. Khung Tư vấn Chính sách</button>
+        <a href="#context"><span class="vi-only">Thể chế & Địa chính trị</span><span class="en-only">Context</span></a>
+        <a href="#intl"><span class="vi-only">Quốc tế & ASEAN</span><span class="en-only">Intl & ASEAN</span></a>
+        <a href="#gis"><span class="vi-only">Bản đồ GIS</span><span class="en-only">GIS Maps</span></a>
+        <a href="#space"><span class="vi-only">Sản phẩm</span><span class="en-only">Product Space</span></a>
+        <a href="#ml"><span class="vi-only">ML & Kinh tế lượng</span><span class="en-only">ML & Econometrics</span></a>
+        <a href="#regional"><span class="vi-only">VES × Vietfin</span><span class="en-only">Firms & Regions</span></a>
+        <a href="#policy"><span class="vi-only">Chính sách & Hạn chế</span><span class="en-only">Policy & Limits</span></a>
       </nav>
+      <div class="ctrl">
+        <button id="bvi" class="on" type="button">VI</button>
+        <button id="ben" type="button">EN</button>
+        <button id="bth" type="button" aria-label="theme">◐</button>
+      </div>
     </div>
   </header>
 
-  <main class="container">
-    <div class="kpi-strip">
-      <div class="kpi-tile"><span class="kpi-val">13</span><span class="kpi-lbl">Quốc gia đối chiếu (ASEAN, Asia, Global)</span></div>
-      <div class="kpi-tile"><span class="kpi-val">161.531</span><span class="kpi-lbl">Quan sát thương mại HS4 (2015–2024)</span></div>
-      <div class="kpi-tile"><span class="kpi-val">5,47M</span><span class="kpi-lbl">Firm-years VES (1,55M doanh nghiệp)</span></div>
-      <div class="kpi-tile"><span class="kpi-val">HS 9031 · 8507</span><span class="kpi-lbl">Ứng viên nâng cấp hàng đầu (Nhóm C)</span></div>
+  <main class="wrap">
+    <h1 class="vi-only">Bản đồ Năng lực Cạnh tranh Việt Nam (2015–2024): Độ phức tạp Xuất khẩu, Nền tảng Doanh nghiệp và Nâng cấp Vùng</h1>
+    <h1 class="en-only">Vietnam Competitiveness Atlas (2015–2024): Export Complexity, Firm Foundations, and Regional Upgrading</h1>
+    <p class="sub">Trương Nhật Duy · Fulbright MPP 545 & UEH · <a href="https://github.com/truong-nhat-duy/vn-competitiveness-atlas" target="_blank" rel="noopener">GitHub Repository</a></p>
+
+    <div class="banner">
+      <strong class="vi-only">Bản nghiên cứu đang hoàn thiện (Working Research Portal).</strong>
+      <strong class="en-only">Working Research Portal.</strong>
+      <span class="vi-only">Kết hợp dữ liệu công khai từ Harvard Growth Lab Atlas, World Bank WDI/WGI, tổng hợp ẩn danh VES (2018–2024) và Vietfin. Dữ liệu vi mô cấp doanh nghiệp không công khai.</span>
+      <span class="en-only">Integrates public Harvard Growth Lab Atlas, World Bank WDI/WGI, anonymized VES (2018–2024) aggregates, and Vietfin corporate data. Raw firm-level microdata are excluded.</span>
     </div>
-    <!-- TAB 1: Quốc tế & ASEAN -->
-    <section id="tab-intl" class="tab-content active">
-      <h2>1. Định vị Việt Nam so với Thế giới, Châu Á & ASEAN</h2>
-      <p class="desc">Phân tích chuyển dịch cơ cấu xuất khẩu 2015–2024 qua 4 nhóm năng lực từ Harvard Atlas (HS4).</p>
+
+    <div class="kpi-strip">
+      <div class="kpi-tile"><span class="kpi-val">13</span><span class="kpi-lbl"><span class="vi-only">Quốc gia đối chiếu (ASEAN, Châu Á, Toàn cầu)</span><span class="en-only">Comparator Economies (ASEAN, Asia, Global)</span></span></div>
+      <div class="kpi-tile"><span class="kpi-val">161.531</span><span class="kpi-lbl"><span class="vi-only">Quan sát thương mại HS4 (2015–2024)</span><span class="en-only">HS4 Trade Observations (2015–2024)</span></span></div>
+      <div class="kpi-tile"><span class="kpi-val">5,47M</span><span class="kpi-lbl"><span class="vi-only">Firm-years VES (1,55M doanh nghiệp)</span><span class="en-only">VES Firm-Years (1.55M Unique Firms)</span></span></div>
+      <div class="kpi-tile"><span class="kpi-val">HS 9031 · 8507</span><span class="kpi-lbl"><span class="vi-only">Ứng viên nâng cấp hàng đầu (Nhóm C)</span><span class="en-only">Top Cluster C Upgrading Targets</span></span></div>
+    </div>
+
+    <!-- 1. BỐI CẢNH THỂ CHẾ & ĐỊA CHÍNH TRỊ -->
+    <section id="context">
+      <h2><span class="vi-only">1. Bối cảnh Thể chế, Pháp lý & Địa chính trị Toàn cầu</span><span class="en-only">1. Institutional, Legal, and Geopolitical Context</span></h2>
       <div class="grid-2">
         <div class="card">
-          <h3>So sánh Quốc tế & ASEAN (2024): Số sản phẩm RCA ≥ 1 vs. Độ phức tạp (PCI)</h3>
-          <div id="chart-intl-compare" style="height: 380px;"></div>
+          <h3><span class="vi-only">Bối cảnh Thể chế & Văn bản Pháp lý Việt Nam</span><span class="en-only">Vietnam's Institutional & Legal Framework</span></h3>
+          <ul class="vi-only">
+            <li><strong>Nghị quyết 202/2025/QH15</strong> (hiệu lực 12/06/2025): Sắp xếp 63 tỉnh/thành còn <strong>34 đơn vị hành chính cấp tỉnh</strong>, tái định hình không gian quy hoạch vùng và 4 vùng kinh tế trọng điểm (KEZ).</li>
+            <li><strong>Nghị quyết 29-NQ/TW & Quyết định 1018/QĐ-TTg:</strong> Định hướng công nghiệp hóa đến 2030 và Chiến lược phát triển công nghiệp bán dẫn đến 2030, tầm nhìn 2050.</li>
+            <li><strong>Quy hoạch điện VIII (QĐ 500/QĐ-TTg) & JETP:</strong> Khung pháp lý chuyển dịch năng lượng, cơ chế mua bán điện trực tiếp (DPPA) cho sản xuất xanh.</li>
+            <li><strong>Chính sách doanh nghiệp & tài khóa:</strong> Luật Hỗ trợ DNNVV (04/2017/QH14) và chuỗi Nghị định giảm thuế GTGT 10%→8% (15/2022, 44/2023, 94/2023).</li>
+            <li><strong>Hội nhập FTA thế hệ mới:</strong> CPTPP, EVFTA, UKVFTA, RCEP với ràng buộc nghiêm ngặt về <strong>Quy tắc xuất xứ (ROO)</strong> và tỷ lệ nội địa hóa.</li>
+          </ul>
+          <ul class="en-only">
+            <li><strong>Resolution 202/2025/QH15</strong> (effective June 12, 2025): Consolidates 63 provinces into <strong>34 provincial units</strong>, reshaping KEZ governance.</li>
+            <li><strong>Resolution 29-NQ/TW & Decision 1018/QĐ-TTg:</strong> National industrialization blueprint and Semiconductor Strategy to 2030/2050.</li>
+            <li><strong>PDP8 (Decision 500/QĐ-TTg) & JETP:</strong> Grid decarbonization and Direct Power Purchase Agreements (DPPA) for export manufacturers.</li>
+            <li><strong>Enterprise & Fiscal Policy:</strong> SME Support Law (04/2017/QH14) and temporary VAT cuts (10%→8%, Decrees 15/2022, 44/2023, 94/2023).</li>
+            <li><strong>Trade Agreements:</strong> CPTPP, EVFTA, UKVFTA, and RCEP enforce strict <strong>Rules of Origin (ROO)</strong>, making domestic supplier depth binding.</li>
+          </ul>
         </div>
         <div class="card">
-          <h3>Quỹ đạo Tổng kim ngạch Xuất khẩu: Việt Nam vs. ASEAN-5 (tỷ USD)</h3>
-          <div id="chart-asean-trend" style="height: 380px;"></div>
+          <h3><span class="vi-only">Địa chính trị, Thuế quan & Năng lượng Thế giới</span><span class="en-only">Global Geopolitics, Tariffs & Energy Dynamics</span></h3>
+          <ul class="vi-only">
+            <li><strong>Tái cấu trúc chuỗi cung ứng (China+1 / Friend-shoring):</strong> Thúc đẩy dòng vốn FDI lắp ráp vào Việt Nam (Nhóm B tăng từ 45,52% lên 58,67%), nhưng làm tăng rủi ro điều tra <strong>lẩn tránh thuế & thuế đối ứng</strong> của Hoa Kỳ.</li>
+            <li><strong>Cơ chế điều chỉnh biên giới Carbon (EU CBAM):</strong> Áp chi phí carbon lên thép (HS 7208, 7210), nhôm (HS 7616), xi măng, phân bón xuất sang EU.</li>
+            <li><strong>Chuyển dịch năng lượng & Điện hóa toàn cầu:</strong> Nhu cầu thế giới bùng nổ ở nhóm pin/ắc quy lưu trữ điện (<code>HS 8507</code> tăng trưởng <strong>+15,81%/năm</strong> giai đoạn 2015–2024).</li>
+            <li><strong>Ràng buộc hạ tầng & Logistics:</strong> Chi phí logistics và độ tin cậy nguồn điện sạch trở thành tiêu chí sàng lọc FDI thế hệ mới.</li>
+          </ul>
+          <ul class="en-only">
+            <li><strong>Supply-Chain Realignment (China+1):</strong> Accelerated electronics assembly in Vietnam (Cluster B: 45.52%→58.67%), while heightening <strong>US anti-circumvention & tariff scrutiny</strong>.</li>
+            <li><strong>EU Carbon Border Adjustment (CBAM):</strong> Directly impacts carbon-intensive exports including steel (HS 7208, 7210) and aluminum (HS 7616).</li>
+            <li><strong>Global Electrification Surge:</strong> World demand for electric storage batteries (<code>HS 8507</code>) grew at <strong>+15.81% CAGR</strong> (2015–2024).</li>
+            <li><strong>Infrastructure & Clean Power:</strong> Logistics performance (LPI) and renewable power access increasingly govern high-tech FDI retention.</li>
+          </ul>
         </div>
-      </div>
-      <div class="grid-2">
-        <div class="card">
-          <h3>Chuyển dịch Tỷ trọng Xuất khẩu Việt Nam theo Nhóm (%)</h3>
-          <div id="chart-shares" style="height: 360px;"></div>
-        </div>
-        <div class="card">
-          <h3>Số lượng Sản phẩm HS4 theo Nhóm</h3>
-          <div id="chart-counts" style="height: 360px;"></div>
-        </div>
-      </div>
-      <div class="card full-width">
-        <h3>Bảng Tổng hợp 4 Nhóm Năng lực Cạnh tranh Việt Nam (2024)</h3>
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Nhóm năng lực</th>
-              <th>Số sản phẩm HS4</th>
-              <th>Tỷ trọng XK 2015</th>
-              <th>Tỷ trọng XK 2024</th>
-              <th>RCA TB</th>
-              <th>Đặc trưng ngành điển hình</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>A - Lợi thế mạnh (RCA cao)</strong></td>
-              <td>43</td>
-              <td>43,65%</td>
-              <td>29,69%</td>
-              <td>> 2,0</td>
-              <td>Điện thoại (8517), Thiết bị truyền thông (8525), Giày dép (6404), Dệt may, Gạo (1006)</td>
-            </tr>
-            <tr>
-              <td><strong>B - Lợi thế vừa (Đang mở rộng)</strong></td>
-              <td>359</td>
-              <td>45,52%</td>
-              <td>58,67%</td>
-              <td>1,0 – 2,0</td>
-              <td>Máy tính/Xử lý dữ liệu (8471), Mạch tích hợp (8542), Đồ nội thất (9403), Dây cáp điện (8544)</td>
-            </tr>
-            <tr>
-              <td><strong>C - Phức tạp, Chưa có lợi thế</strong></td>
-              <td>418</td>
-              <td>8,17%</td>
-              <td>11,40%</td>
-              <td>0,5 – 1,0</td>
-              <td>Thiết bị đo lường (9031), Ắc quy (8507), Bơm nén khí (8414), Van vòi (8481), Bu-lông thép (7318)</td>
-            </tr>
-            <tr>
-              <td><strong>D - Ít / Không xuất khẩu</strong></td>
-              <td>340</td>
-              <td>2,65%</td>
-              <td>0,24%</td>
-              <td>&lt; 0,5</td>
-              <td>Hàng hóa chế biến sâu chuyên biệt, khoáng sản thô hạn chế xuất khẩu</td>
-            </tr>
-          </tbody>
-        </table>
       </div>
     </section>
 
-    <!-- TAB 2: Không gian sản phẩm -->
-    <section id="tab-space" class="tab-content">
-      <h2>2. Không gian Sản phẩm & Ứng viên Nâng cấp Chuỗi Giá trị</h2>
-      <p class="desc">Top sản phẩm Nhóm C có độ phức tạp cao, gần năng lực hiện có (COG cao) và nhu cầu thế giới tăng trưởng mạnh.</p>
+    <!-- 2. ĐỊNH VỊ QUỐC TẾ & ASEAN -->
+    <section id="intl">
+      <h2><span class="vi-only">2. Định vị Việt Nam so với Quốc tế, Châu Á & ASEAN</span><span class="en-only">2. International, Asian & ASEAN Benchmarking</span></h2>
       <div class="grid-2">
         <div class="card">
-          <h3>Bản đồ Ứng viên: COG vs. Tăng trưởng Thế giới (CAGR)</h3>
-          <div id="chart-bubble" style="height: 380px;"></div>
+          <h3><span class="vi-only">Số sản phẩm RCA ≥ 1 vs. Độ phức tạp (PCI, 2024)</span><span class="en-only">RCA ≥ 1 Product Count vs. Complexity (PCI, 2024)</span></h3>
+          <div id="chart-intl-compare" style="height:360px;"></div>
         </div>
         <div class="card">
-          <h3>Top 10 Sản phẩm Đề xuất Ưu tiên</h3>
-          <div id="chart-candidates" style="height: 380px;"></div>
+          <h3><span class="vi-only">Quỹ đạo Xuất khẩu Việt Nam vs. ASEAN-5 (tỷ USD)</span><span class="en-only">Export Trajectory: Vietnam vs. ASEAN-5 (USD Bn)</span></h3>
+          <div id="chart-asean-trend" style="height:360px;"></div>
         </div>
       </div>
-      <div class="card full-width">
+      <div class="grid-2">
+        <div class="card">
+          <h3><span class="vi-only">Chuyển dịch 4 Nhóm Năng lực Việt Nam (% XK)</span><span class="en-only">Vietnam Export Share Shift Across 4 Clusters (%)</span></h3>
+          <div id="chart-shares" style="height:340px;"></div>
+        </div>
+        <div class="card">
+          <h3><span class="vi-only">Chỉ số World Bank WDI: Năng lượng tái tạo & Logistics</span><span class="en-only">World Bank WDI: Renewable Energy & Logistics (LPI)</span></h3>
+          <div id="chart-wdi" style="height:340px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BẢN ĐỒ GIS MÔ PHỎNG -->
+    <section id="gis">
+      <h2><span class="vi-only">3. Phân tích Không gian GIS: Toàn cầu & Cụm Công nghiệp Việt Nam</span><span class="en-only">3. GIS Spatial Analysis: Global Position & Vietnam Industrial Clusters</span></h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3><span class="vi-only">GIS Toàn cầu: Điểm mạnh Việt Nam & Rủi ro Thuế quan/Năng lượng</span><span class="en-only">Global GIS: Vietnam's Position, Tariffs & Energy Context</span></h3>
+          <div id="map-global" style="height:400px;border-radius:8px;"></div>
+        </div>
+        <div class="card">
+          <h3><span class="vi-only">GIS Việt Nam: 4 Vùng Kinh tế Trọng điểm & Cụm Ngành Thế mạnh</span><span class="en-only">Vietnam GIS: 4 Key Economic Zones & Industrial Clusters</span></h3>
+          <div id="map-vietnam" style="height:400px;border-radius:8px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. KHÔNG GIAN SẢN PHẨM -->
+    <section id="space">
+      <h2><span class="vi-only">4. Không gian Sản phẩm & Ứng viên Nâng cấp Chuỗi Giá trị (Nhóm C)</span><span class="en-only">4. Product Space & Cluster C Upgrading Candidates</span></h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3><span class="vi-only">Bản đồ Cơ hội: COG vs. Tăng trưởng Thế giới (CAGR)</span><span class="en-only">Opportunity Map: COG vs. World Demand Growth (CAGR)</span></h3>
+          <div id="chart-bubble" style="height:360px;"></div>
+        </div>
+        <div class="card">
+          <h3><span class="vi-only">Top 10 Sản phẩm Đề xuất Ưu tiên</span><span class="en-only">Top 10 Priority Upgrading Products</span></h3>
+          <div id="chart-candidates" style="height:360px;"></div>
+        </div>
+      </div>
+      <div class="card scroll">
         <div class="table-header">
-          <h3>Chi tiết Top 10 Sản phẩm Tiềm năng Nâng cấp (Nhóm C)</h3>
-          <input id="cand-search" type="search" placeholder="Lọc mã HS4 hoặc tên sản phẩm..." aria-label="Lọc ứng viên">
+          <h3><span class="vi-only">Chi tiết Top 10 Sản phẩm Tiềm năng Nâng cấp (Nhóm C)</span><span class="en-only">Top 10 Cluster C Upgrading Candidates</span></h3>
+          <input id="cand-search" type="search" placeholder="Lọc mã HS4 hoặc tên sản phẩm...">
         </div>
         <table class="data-table" id="candidates-table">
-          <thead>
-            <tr>
-              <th>Mã HS4</th>
-              <th>Tên sản phẩm</th>
-              <th>VN XK (tr. USD)</th>
-              <th>RCA</th>
-              <th>COG</th>
-              <th>CAGR TG</th>
-              <th>Thế giới XK (tr. USD)</th>
-              <th>Điểm đề xuất</th>
-            </tr>
-          </thead>
-          <tbody>
-            <!-- Render via JS -->
-          </tbody>
+          <thead><tr><th>HS4</th><th>Sản phẩm</th><th>VN XK ($M)</th><th>RCA</th><th>COG</th><th>CAGR TG</th><th>TG XK ($M)</th><th>Điểm</th></tr></thead>
+          <tbody></tbody>
         </table>
       </div>
     </section>
 
-    <!-- TAB 3: Doanh nghiệp & Vùng -->
-    <section id="tab-regional" class="tab-content">
-      <h2>3. Nền tảng Vi mô & Không gian Vùng (VES × Vietfin)</h2>
-      <p class="desc">Liên kết năng lực xuất khẩu sản phẩm với quy mô doanh nghiệp nội địa, FDI (từ 5,47 triệu firm-years VES) và sức khỏe tài chính doanh nghiệp niêm yết (Vietfin).</p>
+    <!-- 5. HỌC MÁY & KINH TẾ LƯỢNG -->
+    <section id="ml">
+      <h2><span class="vi-only">5. EDA, Phân cụm Không giám sát (FA · DBSCAN · BIRCH · SHAP) &amp; Kinh tế lượng</span><span class="en-only">5. EDA, Unsupervised Discovery (FA · DBSCAN · BIRCH · SHAP) &amp; Econometrics</span></h2>
+      <div class="card scroll">
+        <h3><span class="vi-only">Thống kê Mô tả &amp; Kiểm tra Phân phối (EDA) các Biến Sản phẩm HS4</span><span class="en-only">Exploratory Data Analysis (EDA) of HS4 Trade &amp; Complexity Features</span></h3>
+        <div id="eda-panel" class="desc">[Chạy 04c_unsupervised_cluster_discovery.py để nạp bảng EDA]</div>
+      </div>
       <div class="grid-2">
         <div class="card">
-          <h3>Phân bổ Quy mô Doanh nghiệp theo 6 Vùng Kinh tế (VES)</h3>
-          <div id="chart-regions" style="height: 380px;"></div>
+          <h3><span class="vi-only">Hiệu năng Dự báo Chuyển dịch RCA ≥ 1 (5-Fold CV)</span><span class="en-only">ML Prediction Performance: RCA ≥ 1 Transition (5-Fold CV)</span></h3>
+          <div id="ml-metrics-panel" class="desc">[Đang nạp dữ liệu ML từ <code>atlas_bundle.json</code>...]</div>
         </div>
         <div class="card">
-          <h3>Sức khỏe Tài chính DN Niêm yết theo Ngành (Vietfin)</h3>
-          <div id="chart-vietfin" style="height: 380px;"></div>
+          <h3><span class="vi-only">Mức độ Quan trọng Biến Dự báo (SHAP / Feature Importance)</span><span class="en-only">SHAP &amp; Feature Importance</span></h3>
+          <div id="chart-ml-fi" style="height:300px;"></div>
         </div>
       </div>
-      <div class="card full-width">
-        <h3>Kết quả Ước lượng Kinh tế lượng (TWFE / fixest)</h3>
-        <div id="econometrics-panel" class="desc">Đang nạp kết quả ước lượng từ <code>atlas_bundle.json</code>...</div>
+      <div class="card scroll">
+        <h3><span class="vi-only">Quét Số cụm Tự nhiên (Factor Analysis + DBSCAN lọc Outlier + GMM BIC, k = 2..10)</span><span class="en-only">Unsupervised Cluster Scan (Factor Analysis + DBSCAN Outlier Filter + GMM BIC, k = 2..10)</span></h3>
+        <div id="cluster-scan-panel" class="desc">[Chạy 04c_unsupervised_cluster_discovery.py để nạp kết quả quét cụm]</div>
       </div>
-      <div class="card full-width">
-        <div class="callout">
-          <strong>Nút thắt nhận diện:</strong> Dù Việt Nam vươn lên thành cường quốc xuất khẩu điện tử và máy tính (HS 8471, 8542), trên 85% giá trị gia tăng xuất khẩu nằm ở khối <strong>FDI</strong> (từ VES 2018–2024). Khối doanh nghiệp tư nhân nội địa niêm yết (Vietfin) tập trung phần lớn vào Bất động sản, Vật liệu xây dựng, Tài chính - Ngân hàng, và Chế biến thực phẩm; liên kết chuỗi cung ứng hỗ trợ cho các ngành công nghệ cao còn mỏng.
+      <div class="card scroll">
+        <h3><span class="vi-only">Kết quả Ước lượng Kinh tế lượng (TWFE / fixest)</span><span class="en-only">TWFE Econometric Results (fixest)</span></h3>
+        <div id="econometrics-panel" class="desc">[Đang nạp kết quả ước lượng từ <code>atlas_bundle.json</code>...]</div>
+      </div>
+    </section>
+
+    <!-- 6. DOANH NGHIỆP & VÙNG (VES x VIETFIN) -->
+    <section id="regional">
+      <h2><span class="vi-only">6. Nền tảng Doanh nghiệp & Vùng (VES × Vietfin)</span><span class="en-only">6. Micro Foundations: Firm Census & Listed Financials (VES × Vietfin)</span></h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3><span class="vi-only">Phân bổ Doanh nghiệp & FDI theo 6 Vùng (VES)</span><span class="en-only">Firm & FDI Distribution Across 6 Regions (VES)</span></h3>
+          <div id="chart-regions" style="height:360px;"></div>
+        </div>
+        <div class="card">
+          <h3><span class="vi-only">Doanh nghiệp Niêm yết theo Ngành (Vietfin)</span><span class="en-only">Listed Domestic Firms by Sector (Vietfin)</span></h3>
+          <div id="chart-vietfin" style="height:360px;"></div>
         </div>
       </div>
     </section>
 
-    <!-- TAB 4: Tư vấn chính sách -->
-    <section id="tab-policy" class="tab-content">
-      <h2>4. Khung Tư vấn Chính sách Phát triển Vùng & Nâng cấp GVC</h2>
-      <p class="desc">Vận dụng lý thuyết Porter (1990), Hausmann-Rodrik Growth Diagnostics, và Chính sách phân biệt theo địa bàn (Place-based Policy).</p>
+    <!-- 7. KẾT LUẬN, HÀM Ý CHÍNH SÁCH & HẠN CHẾ -->
+    <section id="policy">
+      <h2><span class="vi-only">7. Kết luận, Hàm ý Chính sách & Hạn chế Nghiên cứu</span><span class="en-only">7. Conclusions, Policy Implications & Limitations</span></h2>
       <div class="policy-grid">
         <div class="policy-box">
-          <h4>Trụ cột 1: Chính sách Công nghiệp Chiến lược (Place-based Industry Policy)</h4>
-          <p>Tập trung nguồn lực vào các cụm ngành Nhóm C có điểm đề xuất cao (Thiết bị đo lường 9031, Ắc quy 8507, Máy bơm nén khí 8414, Bu-lông cơ khí chính xác 7318). Thí điểm chính sách ưu đãi gắn với tỷ lệ nội địa hóa thực chất và liên kết nhà cung ứng trong nước.</p>
+          <h4>1. Nâng cấp GVC thực chất (Cluster C)</h4>
+          <p>Chuyển trọng tâm ưu đãi từ thu hút FDI lắp ráp (Nhóm B: 58,67%) sang liên kết nhà cung ứng nội địa cho các ngành Nhóm C có <code>COG</code> và tăng trưởng cao (<code>HS 9031</code>, <code>8507</code>, <code>8414</code>, <code>7318</code>).</p>
         </div>
         <div class="policy-box">
-          <h4>Trụ cột 2: Nâng cấp Năng lực Doanh nghiệp Nội địa (Domestic Capability Upgrading)</h4>
-          <p>Từ dữ liệu Vietfin & VES: DN tư nhân nội địa đối mặt với đòn bẩy tài chính cao và rủi ro thanh khoản. Cần quỹ bảo lãnh tín dụng công nghệ, thúc đẩy R&D và chuẩn hóa chứng chỉ quốc tế (ISO, ESG) để tham gia mạng lưới cung ứng cấp 1 (Tier-1) của FDI.</p>
+          <h4>2. Chính sách Địa bàn (34 Tỉnh & 4 KEZ)</h4>
+          <p>Theo Nghị quyết 202/2025/QH15: KEZ Bắc Bộ tập trung điện tử – bán dẫn; KEZ Nam Bộ nâng cấp cơ khí chính xác & logistics cảng sâu; Miền Trung & ĐBSCL chuyên sâu chế biến nông thủy sản và năng lượng sạch.</p>
         </div>
         <div class="policy-box">
-          <h4>Trụ cột 3: Chuyên môn hóa Thông minh theo 6 Vùng & 4 KEZ</h4>
-          <p>Vùng Đông Nam Bộ và ĐBS Hồng Hà đóng vai trò hạt nhân công nghệ cao và R&D. Miền Trung và ĐBSCL chuyên môn hóa vào chế biến sâu nông thủy sản phức tạp và công nghiệp phụ trợ gắn với cảng biển nước sâu và hạ tầng logistics.</p>
+          <h4>3. Tài chính & Chuẩn hóa Xanh (CBAM / DPPA)</h4>
+          <p>Thiết lập quỹ bảo lãnh tín dụng cho DN nội địa cấp 1/2 (từ chênh lệch đòn bẩy Vietfin), mở rộng cơ chế DPPA theo Quy hoạch điện VIII và hỗ trợ kiểm kê carbon cho ngành thép, nhôm, nhựa.</p>
         </div>
-        <div class="policy-box">
-          <h4>Trụ cột 4: Tháo gỡ Nút thắt Thể chế & Hạ tầng (Growth Diagnostics)</h4>
-          <p>Giảm chi phí logistics (chiếm tỷ trọng cao so với Thái Lan, Malaysia), giải quyết nút thắt thiếu hụt lao động kỹ thuật cao trong bán dẫn và cơ khí chính xác, nâng cao tính minh bạch và ổn định của chính sách tài khóa/thuế quan.</p>
-        </div>
+      </div>
+
+      <div class="card" id="limits">
+        <h3><span class="vi-only">Hạn chế & Hướng phát triển</span><span class="en-only">Methodological Limitations & Next Steps</span></h3>
+        <ul class="vi-only">
+          <li><strong>Crosswalk ngành 2 chữ số (HS2 ↔ VSIC-2):</strong> Hiện ghép ở cấp 2 chữ số để tối đa hóa độ phủ; bước tiếp theo sẽ dùng bảng trọng số 4 chữ số UNSD (`HS4 ↔ ISIC Rev.4 ↔ VSIC-4`).</li>
+          <li><strong>Nhận diện nhân quả:</strong> Hồi quy TWFE đo lường quan hệ liên kết có điều kiện, chưa tách hoàn toàn nội sinh; cần mở rộng biến công cụ <em>Shift-Share</em> theo cú sốc nhu cầu thế giới.</li>
+          <li><strong>Độ phủ dữ liệu VES:</strong> Năm 2020 bị loại do trùng 99,9996% MST với năm 2015; dữ liệu VES chưa tách trực tiếp hàm lượng giá trị gia tăng nội địa (DVA) cho từng mã HS4.</li>
+        </ul>
+        <ul class="en-only">
+          <li><strong>2-Digit Industry Concordance (HS2 ↔ VSIC-2):</strong> Future iterations will upgrade to weighted 4-digit UNSD (`HS4 ↔ ISIC Rev.4 ↔ VSIC-4`) mappings.</li>
+          <li><strong>Causal Identification:</strong> TWFE regressions capture conditional associations; shift-share IVs (world demand shocks) are planned for causal claims.</li>
+          <li><strong>VES Coverage:</strong> 2020 is excluded due to 99.9996% tax-ID duplication with 2015; VES does not directly observe customs-level domestic value added (DVA) per HS4 code.</li>
+        </ul>
+      </div>
+
+      <div class="card" id="refs">
+        <h3><span class="vi-only">Tài liệu tham khảo & Dự án liên quan</span><span class="en-only">References & Related Projects</span></h3>
+        <ol class="refs">
+          <li>Boschma, R., &amp; Frenken, K. (2011). Technological relatedness and regional branching. <em>Beyond Territory</em>, 64–81.</li>
+          <li>Gereffi, G., Humphrey, J., &amp; Sturgeon, T. (2005). The governance of global value chains. <em>Review of International Political Economy</em>, 12(1), 78–104.</li>
+          <li>Hausmann, R., Rodrik, D., &amp; Velasco, A. (2005). <em>Growth Diagnostics</em>. Harvard Kennedy School.</li>
+          <li>Porter, M. E. (1990, 2008). <em>The Competitive Advantage of Nations</em>; <em>On Competition</em>. Harvard Business School Press.</li>
+          <li>World Bank (2009, 2020, 2024). <em>WDR 2009</em>; <em>WDR 2020 (Global Value Chains)</em>; <em>Viet Nam 2045: Trading Up in a Changing World</em>.</li>
+          <li><strong>Data &amp; Related Repositories:</strong>
+            <a href="https://growthlab.app/" target="_blank" rel="noopener">Harvard Growth Lab Atlas</a> ·
+            <a href="https://github.com/harvard-growth-lab/api-docs" target="_blank" rel="noopener">Growth Lab API Docs</a> ·
+            <a href="https://github.com/truong-nhat-duy/vietfin-analytics" target="_blank" rel="noopener">Vietfin Analytics</a> ·
+            <a href="https://github.com/truong-nhat-duy/vat-reduction-impact-post-covid19-vietnam" target="_blank" rel="noopener">VAT Reduction Impact (VES)</a>
+          </li>
+        </ol>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container">
-      <p>Vietnam Competitiveness Atlas Project • Tích hợp Harvard Trade Atlas, VES (GSO) & Vietfin Platform • Chuẩn học thuật Fulbright & UEH</p>
-    </div>
+    <div class="wrap">Vietnam Competitiveness Atlas · Trương Nhật Duy · Fulbright MPP 545 &amp; UEH · GitHub Pages</div>
   </footer>
 
   <script src="app.js"></script>

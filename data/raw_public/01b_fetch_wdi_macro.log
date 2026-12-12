@@ -1,0 +1,8 @@
+2026-12-12 12:11:32,847 [INFO] Fetched gdp_pc_2015usd (NY.GDP.PCAP.KD): 130 non-null rows
+2026-12-12 12:11:49,715 [INFO] Fetched trade_pct_gdp (NE.TRD.GNFS.ZS): 130 non-null rows
+2026-12-12 12:11:58,818 [INFO] Fetched fdi_pct_gdp (BX.KLT.DINV.WD.GD.ZS): 130 non-null rows
+2026-12-12 12:12:13,358 [INFO] Fetched manuf_pct_gdp (NV.IND.MANF.ZS): 127 non-null rows
+2026-12-12 12:12:22,200 [INFO] Fetched renew_energy_pct (EG.FEC.RNEW.ZS): 91 non-null rows
+2026-12-12 12:12:34,448 [INFO] Fetched lpi_score (LP.LPI.OVRL.XQ): 39 non-null rows
+2026-12-12 12:12:45,994 [INFO] Fetched gov_effectiveness (GOV_WGI_GE.EST): 130 non-null rows
+2026-12-12 12:12:45,999 [INFO] Saved 777 total rows to D:\01. HOC HANH\04. Cac du an hop tac NC\21. thay Nam_phan tich bctc\02. Trade_project\vn_competitiveness_atlas\data\raw_public\wb_wdi_macro_2015_2024.csv

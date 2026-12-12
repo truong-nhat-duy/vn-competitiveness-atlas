@@ -14,19 +14,32 @@ if (-not (Test-Path "data/raw_public/atlas_intl_hs4_2015_2024.parquet")) {
     Write-Host "=== [1/6] Harvard Atlas cache found, skipping fetch ===" -ForegroundColor Yellow
 }
 
+if (-not (Test-Path "data/raw_public/wb_wdi_macro_2015_2024.csv")) {
+    Write-Host "=== [1b/6] Fetch World Bank WDI/WGI macro indicators ===" -ForegroundColor Cyan
+    & $PyExe scripts/01b_fetch_wdi_macro.py
+} else {
+    Write-Host "=== [1b/6] World Bank WDI cache found, skipping fetch ===" -ForegroundColor Yellow
+}
+
 Write-Host "=== [2/6] Aggregate VES microdata (anonymized) ===" -ForegroundColor Cyan
 & $RExe scripts/02_extract_ves_agg.R
 
 Write-Host "=== [3/6] Extract Vietfin listed firm data ===" -ForegroundColor Cyan
 & $PyExe scripts/03_extract_vietfin.py
 
-Write-Host "=== [4/6] Merge & compute intl benchmarks, LQ, panel ===" -ForegroundColor Cyan
+Write-Host "=== [4/7] Merge & compute intl benchmarks, LQ, panel ===" -ForegroundColor Cyan
 & $PyExe scripts/04_merge_and_metrics.py
 
-Write-Host "=== [5/6] Run econometrics (fixest) ===" -ForegroundColor Cyan
+Write-Host "=== [4b/8] Train ML upgrading models (Stratified 5-Fold CV) ===" -ForegroundColor Cyan
+& $PyExe scripts/04b_ml_upgrading.py
+
+Write-Host "=== [4c/8] Unsupervised discovery: EDA, Factor Analysis, DBSCAN, BIRCH & SHAP ===" -ForegroundColor Cyan
+& $PyExe scripts/04c_unsupervised_cluster_discovery.py
+
+Write-Host "=== [5/8] Run econometrics (fixest) ===" -ForegroundColor Cyan
 & $RExe scripts/05_econometrics.R
 
-Write-Host "=== [6/6] Build web JSON bundle ===" -ForegroundColor Cyan
+Write-Host "=== [6/8] Build web JSON bundle ===" -ForegroundColor Cyan
 & $PyExe scripts/06_build_web_data.py
 
 Write-Host "=== PIPELINE COMPLETED ===" -ForegroundColor Green

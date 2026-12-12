@@ -23,7 +23,22 @@ Single-source datasets cannot answer this question alone. Macro trade statistics
 
 ---
 
-## 2. Theoretical Framework
+## 2. Institutional, Legal, and Geopolitical Context
+
+### 2.1 Vietnam's Institutional & Legal Framework
+- **Subnational Administrative Restructuring:** **Resolution 202/2025/QH15** (effective June 12, 2025) consolidates Vietnam's 63 provinces/municipalities into **34 provincial-level units**, reshaping regional planning, fiscal transfers, and Key Economic Zone (KEZ) governance.
+- **Industrial & Enterprise Policy:** **Resolution 29-NQ/TW** on industrialization and modernization to 2030; **Decision 1018/QĐ-TTg** (Semiconductor Industry Development Strategy to 2030, Vision 2050); **Law on Support for SMEs (04/2017/QH14)**; and temporary **VAT reductions (10% → 8% under Decrees 15/2022, 44/2023, and 94/2023)** examined in the companion UEH thesis.
+- **Energy & Green Transition:** **Power Development Plan VIII (PDP8, Decision 500/QĐ-TTg)** and the **Just Energy Transition Partnership (JETP)** govern grid decarbonization and industrial power reliability.
+- **Trade Integration:** Membership in **CPTPP, EVFTA, UKVFTA, and RCEP** lowers partner tariffs but imposes strict **Rules of Origin (ROO)**—turning domestic supply-chain depth into a binding condition for tariff preferences.
+
+### 2.2 Global Geopolitics, Tariffs, and Energy Dynamics
+- **Geopolitical Realignment (*China+1* & Friend-Shoring):** US–China trade tensions have accelerated assembly relocation into Vietnam (reflected in Group B's surge from **45.52% to 58.67%** of exports), while simultaneously exposing Vietnam to **US anti-circumvention/anti-dumping scrutiny** and reciprocal tariff risks on transshipped goods.
+- **Carbon Border & Green Trade Rules:** The **EU Carbon Border Adjustment Mechanism (CBAM)** directly affects energy-intensive exports such as flat-rolled steel (`HS 7208, 7210`) and aluminum (`HS 7616`), while global electrification drives **+15.81% annual world export growth** in electric storage batteries (`HS 8507`).
+- **Energy Security Constraints:** Global industrial competitiveness increasingly hinges on clean, reliable baseload electricity and renewable PPA access (*DPPA*) for multinational electronics and semiconductor investors.
+
+---
+
+## 3. Theoretical Framework
 
 The empirical design synthesizes five pillars from the regional development and international trade literature:
 
@@ -102,13 +117,27 @@ python -m http.server 8080 --directory web
 
 ---
 
-## 5. Methodological Caveats & Limitations
+## 5. Conclusions, Policy Implications, and Limitations
+
+### 5.1 Conclusions & Policy Recommendations
+1. **From Assembly Volume to Domestic Value Added (GVC Upgrading):** Vietnam's export structure shifted from traditional Group A staples (**43.65% → 29.69%**) toward Group B electronics/machinery (**45.52% → 58.67%**). To avoid an *assembly trap*, industrial incentives should shift from pure FDI attraction toward **domestic supplier linkage mandates** and targeted R&D co-financing for Group C upgrading candidates (`HS 9031`, `8507`, `8414`, `7318`).
+2. **Place-Based Industrial Specialization (34 Provincial Units & 4 KEZs):** Under Resolution 202/2025/QH15, **Northern KEZ** (Hanoi–Hai Phong–Bac Ninh–Thai Nguyen) should anchor electronics, precision mechanics, and semiconductor packaging; **Southern KEZ** (HCMC–Dong Nai–Binh Duong–BR-VT) should upgrade from footwear/plastics toward industrial equipment and port-linked logistics; **Central** and **Mekong KEZs** should specialize in deep agro-aquaculture processing and clean-energy coastal clusters.
+3. **Financial & Energy Readiness for Domestic Firms:** Vietfin and VES evidence indicates that domestic private firms face tighter leverage and liquidity constraints than FDI peers. Policy priorities include **credit guarantees for Tier-1/Tier-2 suppliers**, accelerating **DPPA/PDP8 clean power**, and supporting **CBAM carbon accounting** for steel, aluminum, and plastics exporters.
+
+### 5.2 Methodological Caveats & Limitations
 1. **Industry Concordance:** The current pipeline links trade and firm data at the 2-digit level (`HS2 ↔ VSIC-2`) to maximize coverage; future iterations will incorporate a weighted 4-digit UNSD (`HS4 ↔ ISIC Rev.4 ↔ VSIC-4`) concordance.
 2. **Causal Identification:** Two-way fixed-effects regressions in `05_econometrics.R` identify conditional associations rather than pure causal effects; extending to shift-share instrumental variables (world demand shocks) is outlined in [PROJECT_PROPOSAL.md](PROJECT_PROPOSAL.md).
+3. **VES Microdata Coverage:** Year 2020 is excluded due to a 99.9996% tax-ID duplication in the source file; furthermore, VES lacks customs-level domestic value-added (DVA) decomposition per HS4 product.
+4. **GIS Spatial Layer:** Interactive GIS maps in `web/` visualize comparator economies and major industrial cluster hubs; full district-level polygon choropleths will be added once subnational VES aggregates are finalized.
 
-## References
+## References & Related Repositories
 - Boschma, R., & Frenken, K. (2011). Technological relatedness and regional branching. *Beyond Territory*, 64–81.
-- Gereffi, G., Humphrey, J., & Sturgeon, T. (2005). The governance of global value chains. *Review of International Political Economy*, 12(1), 78–104.
+- Gereffi, G., Humphrey, J., & Sturgeon, T. (2005). The governance of global value chains. *Review of International Political Economy*, 12(1), 78–104. DOI: [10.1080/09692290500049805](https://doi.org/10.1080/09692290500049805)
 - Hausmann, R., Rodrik, D., & Velasco, A. (2005). *Growth Diagnostics*. Harvard Kennedy School.
 - Porter, M. E. (1990, 2008). *The Competitive Advantage of Nations*; *On Competition*. Harvard Business School Press.
-- World Bank (2009, 2020, 2024). *World Development Report 2009 (Reshaping Economic Geography)*; *WDR 2020 (Global Value Chains)*; *Viet Nam 2045: Trading Up in a Changing World*.
+- World Bank (2009, 2020, 2024). *WDR 2009: Reshaping Economic Geography*; *WDR 2020: Trading for Development in the Age of Global Value Chains*; *Viet Nam 2045: Trading Up in a Changing World*.
+
+### Data Sources & Companion GitHub Projects
+- **Harvard Growth Lab — Atlas of Economic Complexity:** [https://growthlab.app/](https://growthlab.app/) | API Docs: [https://github.com/harvard-growth-lab/api-docs](https://github.com/harvard-growth-lab/api-docs)
+- **Vietfin Corporate Financial Analytics:** [https://github.com/truong-nhat-duy/vietfin-analytics](https://github.com/truong-nhat-duy/vietfin-analytics)
+- **VAT Reduction Impact on Vietnamese Enterprises (VES 2018–2024):** [https://github.com/truong-nhat-duy/vat-reduction-impact-post-covid19-vietnam](https://github.com/truong-nhat-duy/vat-reduction-impact-post-covid19-vietnam)

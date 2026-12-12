@@ -52,6 +52,12 @@ def main() -> None:
     if os.path.exists(intl_fp):
         bundle["sources"]["intl_benchmarks"] = pd.read_csv(intl_fp).to_dict(orient="records")
 
+    wdi_fp = os.path.join(RAW_PUB, "wb_wdi_macro_2015_2024.csv")
+    if os.path.exists(wdi_fp):
+        wdi = pd.read_csv(wdi_fp)
+        wdi_piv = wdi.pivot_table(index=["iso3", "year"], columns="indicator", values="value", aggfunc="first").reset_index()
+        bundle["sources"]["wb_macro"] = wdi_piv.to_dict(orient="records")
+
     econ_dir = os.path.join(PROC, "econometrics")
     econ = {}
     for name in ("model_diversification_hs4.csv", "model_regional_spillover_ves.csv"):
@@ -60,6 +66,19 @@ def main() -> None:
             econ[name.replace(".csv", "")] = pd.read_csv(fp).to_dict(orient="records")
     if econ:
         bundle["sources"]["econometrics"] = econ
+
+    ml_dir = os.path.join(PROC, "ml")
+    ml = {}
+    for name in (
+        "ml_model_metrics.csv", "ml_feature_importance.csv", "ml_top_predicted_candidates.csv",
+        "eda_summary.csv", "ml_clustering_comparison.csv", "natural_cluster_profiles.csv",
+        "shap_cluster_summary.csv", "shap_feature_importance.csv",
+    ):
+        fp = os.path.join(ml_dir, name)
+        if os.path.exists(fp):
+            ml[name.replace(".csv", "")] = pd.read_csv(fp).to_dict(orient="records")
+    if ml:
+        bundle["sources"]["ml"] = ml
 
     if all(k in bundle["sources"] for k in ("atlas_intl", "ves_regions", "vietfin_sectors")):
         bundle["status"] = "complete"

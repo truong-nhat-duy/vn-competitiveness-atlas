@@ -2951,6 +2951,1438 @@
         "weighted_pci_rca": 0.3737241925320325
       }
     ],
+    "wb_macro": [
+      {
+        "iso3": "CHN",
+        "year": 2015,
+        "fdi_pct_gdp": 2.14957284731563,
+        "gdp_pc_2015usd": 8175.33285077393,
+        "gov_effectiveness": 0.460374,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 28.3889960582852,
+        "renew_energy_pct": 12.2,
+        "trade_pct_gdp": 38.6971848362625
+      },
+      {
+        "iso3": "CHN",
+        "year": 2016,
+        "fdi_pct_gdp": 1.52539470315394,
+        "gdp_pc_2015usd": 8679.22528805041,
+        "gov_effectiveness": 0.4704074,
+        "lpi_score": 3.661104,
+        "manuf_pct_gdp": 27.5237594259275,
+        "renew_energy_pct": 12.6,
+        "trade_pct_gdp": 36.177170692978
+      },
+      {
+        "iso3": "CHN",
+        "year": 2017,
+        "fdi_pct_gdp": 1.32468971748482,
+        "gdp_pc_2015usd": 9221.35045639842,
+        "gov_effectiveness": 0.5146291,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 27.5998559245177,
+        "renew_energy_pct": 13.1,
+        "trade_pct_gdp": 36.95085261586
+      },
+      {
+        "iso3": "CHN",
+        "year": 2018,
+        "fdi_pct_gdp": 1.66361992284408,
+        "gdp_pc_2015usd": 9798.57890566402,
+        "gov_effectiveness": 0.4541329,
+        "lpi_score": 3.61,
+        "manuf_pct_gdp": 27.34341880328,
+        "renew_energy_pct": 13.5,
+        "trade_pct_gdp": 36.8943843914718
+      },
+      {
+        "iso3": "CHN",
+        "year": 2019,
+        "fdi_pct_gdp": 1.28549226847992,
+        "gdp_pc_2015usd": 10356.2924890582,
+        "gov_effectiveness": 0.5488249,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 26.2594662949297,
+        "renew_energy_pct": 14.3,
+        "trade_pct_gdp": 35.4544350281407
+      },
+      {
+        "iso3": "CHN",
+        "year": 2020,
+        "fdi_pct_gdp": 1.68770756292082,
+        "gdp_pc_2015usd": 10573.3794064211,
+        "gov_effectiveness": 0.6071299,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 25.5809804288007,
+        "renew_energy_pct": 14.9,
+        "trade_pct_gdp": 34.337778473884
+      },
+      {
+        "iso3": "CHN",
+        "year": 2021,
+        "fdi_pct_gdp": 1.8903454142588,
+        "gdp_pc_2015usd": 11469.3174514512,
+        "gov_effectiveness": 0.5479568,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 26.621932558827,
+        "renew_energy_pct": 15.2,
+        "trade_pct_gdp": 36.6428789643754
+      },
+      {
+        "iso3": "CHN",
+        "year": 2022,
+        "fdi_pct_gdp": 1.03841365474349,
+        "gdp_pc_2015usd": 11830.298767861,
+        "gov_effectiveness": 0.4336482,
+        "lpi_score": 3.7,
+        "manuf_pct_gdp": 25.9806695043084,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 37.512555678171
+      },
+      {
+        "iso3": "CHN",
+        "year": 2023,
+        "fdi_pct_gdp": 0.280991103634816,
+        "gdp_pc_2015usd": 12483.9791101249,
+        "gov_effectiveness": 0.6099285,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 25.0144267929987,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 36.7391496938394
+      },
+      {
+        "iso3": "CHN",
+        "year": 2024,
+        "fdi_pct_gdp": 0.227695125306895,
+        "gdp_pc_2015usd": 13119.1076099516,
+        "gov_effectiveness": 0.7040988,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 24.8415841892631,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 37.9560601372544
+      },
+      {
+        "iso3": "DEU",
+        "year": 2015,
+        "fdi_pct_gdp": 1.82239938063641,
+        "gdp_pc_2015usd": 41929.7549110722,
+        "gov_effectiveness": 1.8940052,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.1379643216943,
+        "renew_energy_pct": 14.6,
+        "trade_pct_gdp": 77.7565815686922
+      },
+      {
+        "iso3": "DEU",
+        "year": 2016,
+        "fdi_pct_gdp": 1.64365840117303,
+        "gdp_pc_2015usd": 42516.9337063103,
+        "gov_effectiveness": 1.8416495,
+        "lpi_score": 4.225967,
+        "manuf_pct_gdp": 20.4130244960425,
+        "renew_energy_pct": 14.2,
+        "trade_pct_gdp": 76.0059902166055
+      },
+      {
+        "iso3": "DEU",
+        "year": 2017,
+        "fdi_pct_gdp": 2.88914588414184,
+        "gdp_pc_2015usd": 43543.4807050551,
+        "gov_effectiveness": 1.8097995,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.092676209306,
+        "renew_energy_pct": 15.2,
+        "trade_pct_gdp": 77.4548394742448
+      },
+      {
+        "iso3": "DEU",
+        "year": 2018,
+        "fdi_pct_gdp": 4.00082875273687,
+        "gdp_pc_2015usd": 43905.8550061973,
+        "gov_effectiveness": 1.7437919,
+        "lpi_score": 4.2,
+        "manuf_pct_gdp": 19.8054472442,
+        "renew_energy_pct": 16.0,
+        "trade_pct_gdp": 79.1252260463654
+      },
+      {
+        "iso3": "DEU",
+        "year": 2019,
+        "fdi_pct_gdp": 1.9056930139782,
+        "gdp_pc_2015usd": 44235.2658954682,
+        "gov_effectiveness": 1.826047,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.3094694228334,
+        "renew_energy_pct": 17.1,
+        "trade_pct_gdp": 79.0732427175683
+      },
+      {
+        "iso3": "DEU",
+        "year": 2020,
+        "fdi_pct_gdp": 4.48523547812751,
+        "gdp_pc_2015usd": 42372.8726784255,
+        "gov_effectiveness": 1.6549806,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 18.52749571104,
+        "renew_energy_pct": 18.5,
+        "trade_pct_gdp": 72.9335327120137
+      },
+      {
+        "iso3": "DEU",
+        "year": 2021,
+        "fdi_pct_gdp": 2.93002168676674,
+        "gdp_pc_2015usd": 44011.0194631674,
+        "gov_effectiveness": 1.7476581,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 18.5726195842861,
+        "renew_energy_pct": 17.6,
+        "trade_pct_gdp": 79.9195348609851
+      },
+      {
+        "iso3": "DEU",
+        "year": 2022,
+        "fdi_pct_gdp": 1.82269397984058,
+        "gdp_pc_2015usd": 44817.1316331389,
+        "gov_effectiveness": 1.7126055,
+        "lpi_score": 4.1,
+        "manuf_pct_gdp": 18.3217735042199,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 88.7857542130501
+      },
+      {
+        "iso3": "DEU",
+        "year": 2023,
+        "fdi_pct_gdp": 1.99210813981277,
+        "gdp_pc_2015usd": 44368.9920074881,
+        "gov_effectiveness": 1.5733794,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 18.9402532641593,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 81.9625483787634
+      },
+      {
+        "iso3": "DEU",
+        "year": 2024,
+        "fdi_pct_gdp": 1.33680512940413,
+        "gdp_pc_2015usd": 44027.7631554469,
+        "gov_effectiveness": 1.506231,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 18.0067082931968,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 79.0907305894936
+      },
+      {
+        "iso3": "IDN",
+        "year": 2015,
+        "fdi_pct_gdp": 2.29761639380441,
+        "gdp_pc_2015usd": 3288.22269725538,
+        "gov_effectiveness": 0.0883491,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.9857874310206,
+        "renew_energy_pct": 26.6,
+        "trade_pct_gdp": 41.9376402415294
+      },
+      {
+        "iso3": "IDN",
+        "year": 2016,
+        "fdi_pct_gdp": 0.487372471368879,
+        "gdp_pc_2015usd": 3416.81005170972,
+        "gov_effectiveness": 0.2467606,
+        "lpi_score": 2.984537,
+        "manuf_pct_gdp": 20.5229746805052,
+        "renew_energy_pct": 27.8,
+        "trade_pct_gdp": 37.4213418023318
+      },
+      {
+        "iso3": "IDN",
+        "year": 2017,
+        "fdi_pct_gdp": 2.01948919812582,
+        "gdp_pc_2015usd": 3553.51999262321,
+        "gov_effectiveness": 0.2753746,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.1600223614347,
+        "renew_energy_pct": 25.2,
+        "trade_pct_gdp": 39.3554970704606
+      },
+      {
+        "iso3": "IDN",
+        "year": 2018,
+        "fdi_pct_gdp": 1.81428979349441,
+        "gdp_pc_2015usd": 3701.32155461912,
+        "gov_effectiveness": 0.3632143,
+        "lpi_score": 3.15,
+        "manuf_pct_gdp": 19.8631933835963,
+        "renew_energy_pct": 22.0,
+        "trade_pct_gdp": 43.0743089552002
+      },
+      {
+        "iso3": "IDN",
+        "year": 2019,
+        "fdi_pct_gdp": 2.23336204282241,
+        "gdp_pc_2015usd": 3850.90321738979,
+        "gov_effectiveness": 0.4259206,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.7035390875513,
+        "renew_energy_pct": 19.8,
+        "trade_pct_gdp": 37.6277775357108
+      },
+      {
+        "iso3": "IDN",
+        "year": 2020,
+        "fdi_pct_gdp": 1.81058402027127,
+        "gdp_pc_2015usd": 3739.44906563161,
+        "gov_effectiveness": 0.3557181,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.8664218856304,
+        "renew_energy_pct": 21.9,
+        "trade_pct_gdp": 32.9721754002427
+      },
+      {
+        "iso3": "IDN",
+        "year": 2021,
+        "fdi_pct_gdp": 1.7878556314554,
+        "gdp_pc_2015usd": 3850.68877253903,
+        "gov_effectiveness": 0.3025133,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.2434077817738,
+        "renew_energy_pct": 20.2,
+        "trade_pct_gdp": 40.2047582749671
+      },
+      {
+        "iso3": "IDN",
+        "year": 2022,
+        "fdi_pct_gdp": 1.87264100861425,
+        "gdp_pc_2015usd": 4024.91225288391,
+        "gov_effectiveness": 0.3600312,
+        "lpi_score": 3.0,
+        "manuf_pct_gdp": 18.3361771080329,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 45.4646701959453
+      },
+      {
+        "iso3": "IDN",
+        "year": 2023,
+        "fdi_pct_gdp": 1.57116966408747,
+        "gdp_pc_2015usd": 4192.64401034181,
+        "gov_effectiveness": 0.3917789,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 18.6674487916783,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 41.4604765447233
+      },
+      {
+        "iso3": "IDN",
+        "year": 2024,
+        "fdi_pct_gdp": 1.73855290316368,
+        "gdp_pc_2015usd": 4367.94741847938,
+        "gov_effectiveness": 0.2652297,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 18.984004004374,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 42.809937870822
+      },
+      {
+        "iso3": "IND",
+        "year": 2015,
+        "fdi_pct_gdp": 2.09211521443253,
+        "gdp_pc_2015usd": 1583.99815907985,
+        "gov_effectiveness": 0.480403,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 15.5838545863713,
+        "renew_energy_pct": 33.4,
+        "trade_pct_gdp": 41.9229138658647
+      },
+      {
+        "iso3": "IND",
+        "year": 2016,
+        "fdi_pct_gdp": 1.9373641224439,
+        "gdp_pc_2015usd": 1694.46534973787,
+        "gov_effectiveness": 0.4723672,
+        "lpi_score": 3.420043,
+        "manuf_pct_gdp": 15.1622371332529,
+        "renew_energy_pct": 33.0,
+        "trade_pct_gdp": 40.082485713276
+      },
+      {
+        "iso3": "IND",
+        "year": 2017,
+        "fdi_pct_gdp": 1.50731583255894,
+        "gdp_pc_2015usd": 1788.69770318481,
+        "gov_effectiveness": 0.4244099,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 15.0182387501718,
+        "renew_energy_pct": 32.5,
+        "trade_pct_gdp": 40.7424969545225
+      },
+      {
+        "iso3": "IND",
+        "year": 2018,
+        "fdi_pct_gdp": 1.55821483801456,
+        "gdp_pc_2015usd": 1883.35772705055,
+        "gov_effectiveness": 0.5521016,
+        "lpi_score": 3.18,
+        "manuf_pct_gdp": 14.8815306673017,
+        "renew_energy_pct": 32.9,
+        "trade_pct_gdp": 43.6169693323889
+      },
+      {
+        "iso3": "IND",
+        "year": 2019,
+        "fdi_pct_gdp": 1.78482633957161,
+        "gdp_pc_2015usd": 1936.03067741063,
+        "gov_effectiveness": 0.5551333,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 13.4558075633394,
+        "renew_energy_pct": 33.5,
+        "trade_pct_gdp": 39.9054035306442
+      },
+      {
+        "iso3": "IND",
+        "year": 2020,
+        "fdi_pct_gdp": 2.40620322673636,
+        "gdp_pc_2015usd": 1806.50110583865,
+        "gov_effectiveness": 0.4546407,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 14.1204853576923,
+        "renew_energy_pct": 36.1,
+        "trade_pct_gdp": 37.7581053292768
+      },
+      {
+        "iso3": "IND",
+        "year": 2021,
+        "fdi_pct_gdp": 1.41217101040888,
+        "gdp_pc_2015usd": 1965.30943437472,
+        "gov_effectiveness": 0.358756,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 14.3770288531286,
+        "renew_energy_pct": 34.9,
+        "trade_pct_gdp": 45.4230887840446
+      },
+      {
+        "iso3": "IND",
+        "year": 2022,
+        "fdi_pct_gdp": 1.53665241748393,
+        "gdp_pc_2015usd": 2098.21124476122,
+        "gov_effectiveness": 0.4390193,
+        "lpi_score": 3.4,
+        "manuf_pct_gdp": 13.3327202623974,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 50.6979382758042
+      },
+      {
+        "iso3": "IND",
+        "year": 2023,
+        "fdi_pct_gdp": 0.802254995836756,
+        "gdp_pc_2015usd": 2229.71491223037,
+        "gov_effectiveness": 0.5084481,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 13.312843875072,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 46.3229520582338
+      },
+      {
+        "iso3": "IND",
+        "year": 2024,
+        "fdi_pct_gdp": 0.721648483526777,
+        "gdp_pc_2015usd": 2366.8328910323,
+        "gov_effectiveness": 0.5080583,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 13.1392199491326,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 45.9166907678748
+      },
+      {
+        "iso3": "JPN",
+        "year": 2015,
+        "fdi_pct_gdp": 0.115829519336403,
+        "gdp_pc_2015usd": 35664.6446110613,
+        "gov_effectiveness": 1.7051712,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.0740179719411,
+        "renew_energy_pct": 6.2,
+        "trade_pct_gdp": 34.7276305886293
+      },
+      {
+        "iso3": "JPN",
+        "year": 2016,
+        "fdi_pct_gdp": 0.801395644123668,
+        "gdp_pc_2015usd": 35934.4467886662,
+        "gov_effectiveness": 1.8075054,
+        "lpi_score": 3.970464,
+        "manuf_pct_gdp": 20.02776765534,
+        "renew_energy_pct": 6.4,
+        "trade_pct_gdp": 30.6562793068554
+      },
+      {
+        "iso3": "JPN",
+        "year": 2017,
+        "fdi_pct_gdp": 0.37319148031924,
+        "gdp_pc_2015usd": 36547.7357437305,
+        "gov_effectiveness": 1.7106234,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.1439342864069,
+        "renew_energy_pct": 6.9,
+        "trade_pct_gdp": 33.6888336792782
+      },
+      {
+        "iso3": "JPN",
+        "year": 2018,
+        "fdi_pct_gdp": 0.490646618599307,
+        "gdp_pc_2015usd": 36899.3847079435,
+        "gov_effectiveness": 1.8169671,
+        "lpi_score": 4.03,
+        "manuf_pct_gdp": 20.3304380979824,
+        "renew_energy_pct": 7.3,
+        "trade_pct_gdp": 35.8035749582494
+      },
+      {
+        "iso3": "JPN",
+        "year": 2019,
+        "fdi_pct_gdp": 0.761769170240795,
+        "gdp_pc_2015usd": 36837.2583653113,
+        "gov_effectiveness": 1.8278155,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.0537040210689,
+        "renew_energy_pct": 7.8,
+        "trade_pct_gdp": 34.3582972799989
+      },
+      {
+        "iso3": "JPN",
+        "year": 2020,
+        "fdi_pct_gdp": 1.20605775501323,
+        "gdp_pc_2015usd": 35363.2996951789,
+        "gov_effectiveness": 1.8681544,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.7836247262101,
+        "renew_energy_pct": 8.5,
+        "trade_pct_gdp": 30.5192226892273
+      },
+      {
+        "iso3": "JPN",
+        "year": 2021,
+        "fdi_pct_gdp": 0.67025659122188,
+        "gdp_pc_2015usd": 36792.556429474,
+        "gov_effectiveness": 1.7432849,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.6763666364,
+        "renew_energy_pct": 8.8,
+        "trade_pct_gdp": 35.4253927340539
+      },
+      {
+        "iso3": "JPN",
+        "year": 2022,
+        "fdi_pct_gdp": 1.08260095152642,
+        "gdp_pc_2015usd": 37448.3504824849,
+        "gov_effectiveness": 2.0523594,
+        "lpi_score": 3.9,
+        "manuf_pct_gdp": 18.8237454364041,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 44.86063102004
+      },
+      {
+        "iso3": "JPN",
+        "year": 2023,
+        "fdi_pct_gdp": 0.456297698647986,
+        "gdp_pc_2015usd": 37902.5492204411,
+        "gov_effectiveness": 2.0275797,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.4882904000273,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 43.5950833802735
+      },
+      {
+        "iso3": "JPN",
+        "year": 2024,
+        "fdi_pct_gdp": 0.450454817292247,
+        "gdp_pc_2015usd": 37976.6371788298,
+        "gov_effectiveness": 2.0681175,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 18.817440470747,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 44.8529388577573
+      },
+      {
+        "iso3": "KOR",
+        "year": 2015,
+        "fdi_pct_gdp": 0.266636382581676,
+        "gdp_pc_2015usd": 30171.7906545222,
+        "gov_effectiveness": 1.2185788,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 27.8215922094514,
+        "renew_energy_pct": 2.7,
+        "trade_pct_gdp": 75.3881774564907
+      },
+      {
+        "iso3": "KOR",
+        "year": 2016,
+        "fdi_pct_gdp": 0.766507046338007,
+        "gdp_pc_2015usd": 31005.4072876388,
+        "gov_effectiveness": 1.1821982,
+        "lpi_score": 3.717126,
+        "manuf_pct_gdp": 27.5129940831191,
+        "renew_energy_pct": 2.6,
+        "trade_pct_gdp": 69.8997221316919
+      },
+      {
+        "iso3": "KOR",
+        "year": 2017,
+        "fdi_pct_gdp": 1.04741749331971,
+        "gdp_pc_2015usd": 31979.9027302467,
+        "gov_effectiveness": 1.1962522,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 28.0322405682167,
+        "renew_energy_pct": 2.8,
+        "trade_pct_gdp": 73.1921408264016
+      },
+      {
+        "iso3": "KOR",
+        "year": 2018,
+        "fdi_pct_gdp": 0.66781363782051,
+        "gdp_pc_2015usd": 32852.8887488942,
+        "gov_effectiveness": 1.3742903,
+        "lpi_score": 3.61,
+        "manuf_pct_gdp": 27.7672237489814,
+        "renew_energy_pct": 3.2,
+        "trade_pct_gdp": 74.7075162140824
+      },
+      {
+        "iso3": "KOR",
+        "year": 2019,
+        "fdi_pct_gdp": 0.550202642546341,
+        "gdp_pc_2015usd": 33496.3113815643,
+        "gov_effectiveness": 1.5445177,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 26.370175590513,
+        "renew_energy_pct": 3.2,
+        "trade_pct_gdp": 71.4470632403511
+      },
+      {
+        "iso3": "KOR",
+        "year": 2020,
+        "fdi_pct_gdp": 0.502554290313687,
+        "gdp_pc_2015usd": 33215.9298928108,
+        "gov_effectiveness": 1.5408948,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 25.7002433607737,
+        "renew_energy_pct": 3.6,
+        "trade_pct_gdp": 65.544957860621
+      },
+      {
+        "iso3": "KOR",
+        "year": 2021,
+        "fdi_pct_gdp": 1.13577953855347,
+        "gdp_pc_2015usd": 34792.9397214598,
+        "gov_effectiveness": 1.5926219,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 26.2480856022754,
+        "renew_energy_pct": 3.6,
+        "trade_pct_gdp": 75.3063047610912
+      },
+      {
+        "iso3": "KOR",
+        "year": 2022,
+        "fdi_pct_gdp": 1.39186469730544,
+        "gdp_pc_2015usd": 35809.0138105144,
+        "gov_effectiveness": 1.4695112,
+        "lpi_score": 3.8,
+        "manuf_pct_gdp": 26.4977408590265,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 90.5851475278549
+      },
+      {
+        "iso3": "KOR",
+        "year": 2023,
+        "fdi_pct_gdp": 1.03221435142435,
+        "gdp_pc_2015usd": 36347.7036392553,
+        "gov_effectiveness": 1.4852232,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 25.4551420827792,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 82.2580090716629
+      },
+      {
+        "iso3": "KOR",
+        "year": 2024,
+        "fdi_pct_gdp": 0.685857996519477,
+        "gdp_pc_2015usd": 37048.4264001496,
+        "gov_effectiveness": 1.400505,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 26.6179725157922,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 84.6424951192038
+      },
+      {
+        "iso3": "MEX",
+        "year": 2015,
+        "fdi_pct_gdp": 2.987873721134,
+        "gdp_pc_2015usd": 10021.2386113616,
+        "gov_effectiveness": 0.1614725,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.8234213947421,
+        "renew_energy_pct": 9.2,
+        "trade_pct_gdp": 70.4129746799259
+      },
+      {
+        "iso3": "MEX",
+        "year": 2016,
+        "fdi_pct_gdp": 3.49768478625186,
+        "gdp_pc_2015usd": 10100.5021195819,
+        "gov_effectiveness": 0.1836197,
+        "lpi_score": 3.114031,
+        "manuf_pct_gdp": 19.8687757882998,
+        "renew_energy_pct": 9.2,
+        "trade_pct_gdp": 75.6903034088551
+      },
+      {
+        "iso3": "MEX",
+        "year": 2017,
+        "fdi_pct_gdp": 2.78498506388654,
+        "gdp_pc_2015usd": 10193.7727188313,
+        "gov_effectiveness": 0.0927696,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.1618224119644,
+        "renew_energy_pct": 10.1,
+        "trade_pct_gdp": 76.95212604414
+      },
+      {
+        "iso3": "MEX",
+        "year": 2018,
+        "fdi_pct_gdp": 3.01443418634707,
+        "gdp_pc_2015usd": 10296.8690940459,
+        "gov_effectiveness": 0.0375159,
+        "lpi_score": 3.05,
+        "manuf_pct_gdp": 20.1893656987831,
+        "renew_energy_pct": 10.3,
+        "trade_pct_gdp": 80.212661650262
+      },
+      {
+        "iso3": "MEX",
+        "year": 2019,
+        "fdi_pct_gdp": 2.31022324688328,
+        "gdp_pc_2015usd": 10159.4448367696,
+        "gov_effectiveness": 0.0548906,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.8877542722301,
+        "renew_energy_pct": 10.3,
+        "trade_pct_gdp": 77.4619722509459
+      },
+      {
+        "iso3": "MEX",
+        "year": 2020,
+        "fdi_pct_gdp": 2.82016001250708,
+        "gdp_pc_2015usd": 9234.64362226594,
+        "gov_effectiveness": 0.0117015,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.1842735695707,
+        "renew_energy_pct": 12.3,
+        "trade_pct_gdp": 76.8545557151738
+      },
+      {
+        "iso3": "MEX",
+        "year": 2021,
+        "fdi_pct_gdp": 2.70591320157766,
+        "gdp_pc_2015usd": 9728.05680024504,
+        "gov_effectiveness": -0.02505,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.8358358617373,
+        "renew_energy_pct": 13.0,
+        "trade_pct_gdp": 83.0692976264524
+      },
+      {
+        "iso3": "MEX",
+        "year": 2022,
+        "fdi_pct_gdp": 2.67296417965865,
+        "gdp_pc_2015usd": 10013.2479227064,
+        "gov_effectiveness": -0.0936313,
+        "lpi_score": 2.9,
+        "manuf_pct_gdp": 21.48647019504,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 88.7984855897261
+      },
+      {
+        "iso3": "MEX",
+        "year": 2023,
+        "fdi_pct_gdp": 1.71177121426313,
+        "gdp_pc_2015usd": 10234.6840265651,
+        "gov_effectiveness": -0.1119496,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.4651290537164,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 73.7390758255664
+      },
+      {
+        "iso3": "MEX",
+        "year": 2024,
+        "fdi_pct_gdp": 2.48617694166858,
+        "gdp_pc_2015usd": 10284.0336925726,
+        "gov_effectiveness": -0.1853724,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.130560879445,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 75.4259015415068
+      },
+      {
+        "iso3": "MYS",
+        "year": 2015,
+        "fdi_pct_gdp": 3.27094402931735,
+        "gdp_pc_2015usd": 9648.6797937523,
+        "gov_effectiveness": 0.8739392,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 22.2933324025137,
+        "renew_energy_pct": 3.4,
+        "trade_pct_gdp": 131.37007244526
+      },
+      {
+        "iso3": "MYS",
+        "year": 2016,
+        "fdi_pct_gdp": 4.47130958598651,
+        "gdp_pc_2015usd": 9901.47960179812,
+        "gov_effectiveness": 0.8206708,
+        "lpi_score": 3.426307,
+        "manuf_pct_gdp": 21.7969397965457,
+        "renew_energy_pct": 4.4,
+        "trade_pct_gdp": 126.8990100257
+      },
+      {
+        "iso3": "MYS",
+        "year": 2017,
+        "fdi_pct_gdp": 2.9358203805856,
+        "gdp_pc_2015usd": 10293.7629205362,
+        "gov_effectiveness": 0.8070093,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 21.8461950799461,
+        "renew_energy_pct": 5.2,
+        "trade_pct_gdp": 133.155173371956
+      },
+      {
+        "iso3": "MYS",
+        "year": 2018,
+        "fdi_pct_gdp": 2.31458721219734,
+        "gdp_pc_2015usd": 10610.1950240479,
+        "gov_effectiveness": 0.8990936,
+        "lpi_score": 3.22,
+        "manuf_pct_gdp": 21.5281381981616,
+        "renew_energy_pct": 5.3,
+        "trade_pct_gdp": 130.402625502126
+      },
+      {
+        "iso3": "MYS",
+        "year": 2019,
+        "fdi_pct_gdp": 2.50697705748044,
+        "gdp_pc_2015usd": 10902.9834855856,
+        "gov_effectiveness": 0.8643819,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 21.4089748962529,
+        "renew_energy_pct": 5.7,
+        "trade_pct_gdp": 123.028562027943
+      },
+      {
+        "iso3": "MYS",
+        "year": 2020,
+        "fdi_pct_gdp": 1.20275464255821,
+        "gdp_pc_2015usd": 10171.4657842762,
+        "gov_effectiveness": 0.9351625,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 22.2320858423886,
+        "renew_energy_pct": 7.0,
+        "trade_pct_gdp": 116.788182437638
+      },
+      {
+        "iso3": "MYS",
+        "year": 2021,
+        "fdi_pct_gdp": 5.41626377085161,
+        "gdp_pc_2015usd": 10388.2667120857,
+        "gov_effectiveness": 0.8639904,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 23.363165635524,
+        "renew_energy_pct": 7.5,
+        "trade_pct_gdp": 134.035994690727
+      },
+      {
+        "iso3": "MYS",
+        "year": 2022,
+        "fdi_pct_gdp": 3.68486215546291,
+        "gdp_pc_2015usd": 11191.6511756943,
+        "gov_effectiveness": 0.8174139,
+        "lpi_score": 3.6,
+        "manuf_pct_gdp": 23.3383196840342,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 146.424604753908
+      },
+      {
+        "iso3": "MYS",
+        "year": 2023,
+        "fdi_pct_gdp": 2.41347984925108,
+        "gdp_pc_2015usd": 11445.3925275079,
+        "gov_effectiveness": 0.7665722,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 23.020233887779,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 132.593461641599
+      },
+      {
+        "iso3": "MYS",
+        "year": 2024,
+        "fdi_pct_gdp": 4.19796166285417,
+        "gdp_pc_2015usd": 11883.79127749,
+        "gov_effectiveness": 0.8742048,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 22.5003191935602,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 137.362571161559
+      },
+      {
+        "iso3": "PHL",
+        "year": 2015,
+        "fdi_pct_gdp": 1.84018010717942,
+        "gdp_pc_2015usd": 2909.85818010301,
+        "gov_effectiveness": 0.4246215,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.9280223742627,
+        "renew_energy_pct": 30.8,
+        "trade_pct_gdp": 59.1415921053094
+      },
+      {
+        "iso3": "PHL",
+        "year": 2016,
+        "fdi_pct_gdp": 2.59850803494211,
+        "gdp_pc_2015usd": 3076.3374186759,
+        "gov_effectiveness": 0.2835464,
+        "lpi_score": 2.856259,
+        "manuf_pct_gdp": 19.5903031993868,
+        "renew_energy_pct": 28.6,
+        "trade_pct_gdp": 61.7760657653871
+      },
+      {
+        "iso3": "PHL",
+        "year": 2017,
+        "fdi_pct_gdp": 3.12238778404896,
+        "gdp_pc_2015usd": 3247.4503878362,
+        "gov_effectiveness": 0.2146485,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.5002020558133,
+        "renew_energy_pct": 27.8,
+        "trade_pct_gdp": 68.1683697426727
+      },
+      {
+        "iso3": "PHL",
+        "year": 2018,
+        "fdi_pct_gdp": 2.86833826070497,
+        "gdp_pc_2015usd": 3410.93647976109,
+        "gov_effectiveness": 0.2417497,
+        "lpi_score": 2.9,
+        "manuf_pct_gdp": 19.0982471668147,
+        "renew_energy_pct": 27.6,
+        "trade_pct_gdp": 72.1633982990273
+      },
+      {
+        "iso3": "PHL",
+        "year": 2019,
+        "fdi_pct_gdp": 2.30117498598294,
+        "gdp_pc_2015usd": 3575.88170922922,
+        "gov_effectiveness": 0.1942138,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 18.516454400296,
+        "renew_energy_pct": 26.9,
+        "trade_pct_gdp": 68.8418422595678
+      },
+      {
+        "iso3": "PHL",
+        "year": 2020,
+        "fdi_pct_gdp": 1.88586363211171,
+        "gdp_pc_2015usd": 3198.66690008413,
+        "gov_effectiveness": 0.1340562,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 17.6581790478661,
+        "renew_energy_pct": 29.1,
+        "trade_pct_gdp": 58.1695603022281
+      },
+      {
+        "iso3": "PHL",
+        "year": 2021,
+        "fdi_pct_gdp": 3.04078855310045,
+        "gdp_pc_2015usd": 3350.97587587776,
+        "gov_effectiveness": 0.1128794,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 17.6400846961045,
+        "renew_energy_pct": 28.0,
+        "trade_pct_gdp": 63.4846098136712
+      },
+      {
+        "iso3": "PHL",
+        "year": 2022,
+        "fdi_pct_gdp": 2.3475097233369,
+        "gdp_pc_2015usd": 3577.70136573244,
+        "gov_effectiveness": -0.0075752,
+        "lpi_score": 3.3,
+        "manuf_pct_gdp": 17.2293794131524,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 72.4296836107599
+      },
+      {
+        "iso3": "PHL",
+        "year": 2023,
+        "fdi_pct_gdp": 2.04210354820336,
+        "gdp_pc_2015usd": 3744.69763802686,
+        "gov_effectiveness": 0.0402301,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 16.2303262947388,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 67.4199693171606
+      },
+      {
+        "iso3": "PHL",
+        "year": 2024,
+        "fdi_pct_gdp": 2.03571882251572,
+        "gdp_pc_2015usd": 3926.14900894495,
+        "gov_effectiveness": 0.0798378,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 15.6722332808061,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 65.8637883882752
+      },
+      {
+        "iso3": "SGP",
+        "year": 2015,
+        "fdi_pct_gdp": 22.6541826890491,
+        "gdp_pc_2015usd": 55645.6068614606,
+        "gov_effectiveness": 2.0199615,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 18.0893298548734,
+        "renew_energy_pct": 0.7,
+        "trade_pct_gdp": 329.471398940262
+      },
+      {
+        "iso3": "SGP",
+        "year": 2016,
+        "fdi_pct_gdp": 20.3059406285478,
+        "gdp_pc_2015usd": 57076.5241936787,
+        "gov_effectiveness": 2.0860171,
+        "lpi_score": 4.143632,
+        "manuf_pct_gdp": 17.3698773941449,
+        "renew_energy_pct": 0.7,
+        "trade_pct_gdp": 301.338866227561
+      },
+      {
+        "iso3": "SGP",
+        "year": 2017,
+        "fdi_pct_gdp": 29.5741008560154,
+        "gdp_pc_2015usd": 59493.3758595703,
+        "gov_effectiveness": 2.0605418,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 18.4782631524341,
+        "renew_energy_pct": 0.7,
+        "trade_pct_gdp": 315.401433455385
+      },
+      {
+        "iso3": "SGP",
+        "year": 2018,
+        "fdi_pct_gdp": 22.7862106121625,
+        "gdp_pc_2015usd": 61101.5252578902,
+        "gov_effectiveness": 2.0570443,
+        "lpi_score": 4.0,
+        "manuf_pct_gdp": 20.6143847051882,
+        "renew_energy_pct": 0.8,
+        "trade_pct_gdp": 325.725809994853
+      },
+      {
+        "iso3": "SGP",
+        "year": 2019,
+        "fdi_pct_gdp": 28.1758142041642,
+        "gdp_pc_2015usd": 61106.3119775351,
+        "gov_effectiveness": 2.0798104,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.3067395308763,
+        "renew_energy_pct": 0.9,
+        "trade_pct_gdp": 324.270088576625
+      },
+      {
+        "iso3": "SGP",
+        "year": 2020,
+        "fdi_pct_gdp": 22.5843942948636,
+        "gdp_pc_2015usd": 59083.8574841572,
+        "gov_effectiveness": 2.0499885,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 19.6581730987491,
+        "renew_energy_pct": 0.9,
+        "trade_pct_gdp": 331.080556828077
+      },
+      {
+        "iso3": "SGP",
+        "year": 2021,
+        "fdi_pct_gdp": 32.2624851402185,
+        "gdp_pc_2015usd": 67846.8565377728,
+        "gov_effectiveness": 2.0840607,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.6115503058426,
+        "renew_energy_pct": 1.1,
+        "trade_pct_gdp": 326.53325458764
+      },
+      {
+        "iso3": "SGP",
+        "year": 2022,
+        "fdi_pct_gdp": 28.0305519383786,
+        "gdp_pc_2015usd": 68271.0897525302,
+        "gov_effectiveness": 2.0829036,
+        "lpi_score": 4.3,
+        "manuf_pct_gdp": 19.6980886706733,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 330.246917062891
+      },
+      {
+        "iso3": "SGP",
+        "year": 2023,
+        "fdi_pct_gdp": 24.607056245637,
+        "gdp_pc_2015usd": 65976.7068036903,
+        "gov_effectiveness": 2.0970289,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 16.7319252095723,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 323.7012199919
+      },
+      {
+        "iso3": "SGP",
+        "year": 2024,
+        "fdi_pct_gdp": 23.5787255966584,
+        "gdp_pc_2015usd": 68129.6960402288,
+        "gov_effectiveness": 2.1107584,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 16.2580935927289,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 313.299377202408
+      },
+      {
+        "iso3": "THA",
+        "year": 2015,
+        "fdi_pct_gdp": 2.22468548959784,
+        "gdp_pc_2015usd": 5688.85335397884,
+        "gov_effectiveness": 0.0472339,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 27.3740711959416,
+        "renew_energy_pct": 22.6,
+        "trade_pct_gdp": 124.839662152526
+      },
+      {
+        "iso3": "THA",
+        "year": 2016,
+        "fdi_pct_gdp": 0.843364340718618,
+        "gdp_pc_2015usd": 5857.78052935926,
+        "gov_effectiveness": 0.0666537,
+        "lpi_score": 3.2551,
+        "manuf_pct_gdp": 27.1442393688371,
+        "renew_energy_pct": 22.4,
+        "trade_pct_gdp": 120.57522728913
+      },
+      {
+        "iso3": "THA",
+        "year": 2017,
+        "fdi_pct_gdp": 1.81550260101987,
+        "gdp_pc_2015usd": 6076.74307700082,
+        "gov_effectiveness": 0.1338809,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 27.0148154805347,
+        "renew_energy_pct": 22.2,
+        "trade_pct_gdp": 120.891427433638
+      },
+      {
+        "iso3": "THA",
+        "year": 2018,
+        "fdi_pct_gdp": 2.71279835138662,
+        "gdp_pc_2015usd": 6314.19948412043,
+        "gov_effectiveness": 0.1495114,
+        "lpi_score": 3.41,
+        "manuf_pct_gdp": 26.7128343918527,
+        "renew_energy_pct": 23.7,
+        "trade_pct_gdp": 120.841864730984
+      },
+      {
+        "iso3": "THA",
+        "year": 2019,
+        "fdi_pct_gdp": 1.01734877580041,
+        "gdp_pc_2015usd": 6434.53770518034,
+        "gov_effectiveness": 0.1567567,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 25.6215964143658,
+        "renew_energy_pct": 23.9,
+        "trade_pct_gdp": 109.689514715166
+      },
+      {
+        "iso3": "THA",
+        "year": 2020,
+        "fdi_pct_gdp": -0.858310188764945,
+        "gdp_pc_2015usd": 6032.42244606793,
+        "gov_effectiveness": 0.0889205,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 25.5648835165284,
+        "renew_energy_pct": 20.9,
+        "trade_pct_gdp": 97.6624419371158
+      },
+      {
+        "iso3": "THA",
+        "year": 2021,
+        "fdi_pct_gdp": 3.04112326260094,
+        "gdp_pc_2015usd": 6119.11018526099,
+        "gov_effectiveness": 0.1356351,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 27.1593914745154,
+        "renew_energy_pct": 19.0,
+        "trade_pct_gdp": 117.131472183199
+      },
+      {
+        "iso3": "THA",
+        "year": 2022,
+        "fdi_pct_gdp": 2.39157096115532,
+        "gdp_pc_2015usd": 6279.82250415973,
+        "gov_effectiveness": 0.2096556,
+        "lpi_score": 3.5,
+        "manuf_pct_gdp": 27.0303300560283,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 132.813458288082
+      },
+      {
+        "iso3": "THA",
+        "year": 2023,
+        "fdi_pct_gdp": 1.9975474592024,
+        "gdp_pc_2015usd": 6423.99101164149,
+        "gov_effectiveness": 0.2778315,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 24.9848484402188,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 128.792359690165
+      },
+      {
+        "iso3": "THA",
+        "year": 2024,
+        "fdi_pct_gdp": 2.70165281834265,
+        "gdp_pc_2015usd": 6616.58539335928,
+        "gov_effectiveness": 0.2066998,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 24.2392268675556,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 135.724935837766
+      },
+      {
+        "iso3": "USA",
+        "year": 2015,
+        "fdi_pct_gdp": 2.79548220201356,
+        "gdp_pc_2015usd": 56849.4697923159,
+        "gov_effectiveness": 1.5507423,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 11.6055807430427,
+        "renew_energy_pct": 8.9,
+        "trade_pct_gdp": 27.6882139340768
+      },
+      {
+        "iso3": "USA",
+        "year": 2016,
+        "fdi_pct_gdp": 2.52268117379751,
+        "gdp_pc_2015usd": 57430.8499298804,
+        "gov_effectiveness": 1.5477767,
+        "lpi_score": 3.992172,
+        "manuf_pct_gdp": 11.1581029329942,
+        "renew_energy_pct": 9.3,
+        "trade_pct_gdp": 26.4525977865465
+      },
+      {
+        "iso3": "USA",
+        "year": 2017,
+        "fdi_pct_gdp": 1.94177554246862,
+        "gdp_pc_2015usd": 58435.9707535619,
+        "gov_effectiveness": 1.5489727,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 11.1814907295506,
+        "renew_energy_pct": 9.7,
+        "trade_pct_gdp": 27.1253382222874
+      },
+      {
+        "iso3": "USA",
+        "year": 2018,
+        "fdi_pct_gdp": 1.03945408799819,
+        "gdp_pc_2015usd": 59817.6556798612,
+        "gov_effectiveness": 1.5838527,
+        "lpi_score": 3.89,
+        "manuf_pct_gdp": 11.2802494089516,
+        "renew_energy_pct": 9.9,
+        "trade_pct_gdp": 27.4453591302618
+      },
+      {
+        "iso3": "USA",
+        "year": 2019,
+        "fdi_pct_gdp": 1.46696501417689,
+        "gdp_pc_2015usd": 61047.9648238812,
+        "gov_effectiveness": 1.5019207,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 10.9764075104612,
+        "renew_energy_pct": 10.2,
+        "trade_pct_gdp": 26.2584806245428
+      },
+      {
+        "iso3": "USA",
+        "year": 2020,
+        "fdi_pct_gdp": 0.641236014628299,
+        "gdp_pc_2015usd": 59533.609024416,
+        "gov_effectiveness": 1.341265,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 10.4725237062381,
+        "renew_energy_pct": 11.0,
+        "trade_pct_gdp": 23.1399437509149
+      },
+      {
+        "iso3": "USA",
+        "year": 2021,
+        "fdi_pct_gdp": 2.01451214498067,
+        "gdp_pc_2015usd": 63096.7856149746,
+        "gov_effectiveness": 1.345482,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 10.5250313827085,
+        "renew_energy_pct": 10.9,
+        "trade_pct_gdp": 25.2327260228331
+      },
+      {
+        "iso3": "USA",
+        "year": 2022,
+        "fdi_pct_gdp": 1.63432089226116,
+        "gdp_pc_2015usd": 64322.2332819139,
+        "gov_effectiveness": 1.387141,
+        "lpi_score": 3.8,
+        "manuf_pct_gdp": NaN,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 26.9078981557739
+      },
+      {
+        "iso3": "USA",
+        "year": 2023,
+        "fdi_pct_gdp": 1.25738196877215,
+        "gdp_pc_2015usd": 65667.281580468,
+        "gov_effectiveness": 1.2911161,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": NaN,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 24.9292981752847
+      },
+      {
+        "iso3": "USA",
+        "year": 2024,
+        "fdi_pct_gdp": 0.848467095703726,
+        "gdp_pc_2015usd": 66856.5131698371,
+        "gov_effectiveness": 1.3020638,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": NaN,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 25.0160172978284
+      },
+      {
+        "iso3": "VNM",
+        "year": 2015,
+        "fdi_pct_gdp": 4.93190773329022,
+        "gdp_pc_2015usd": 2577.56885340113,
+        "gov_effectiveness": 0.0970484,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 20.9600916821922,
+        "renew_energy_pct": 27.8,
+        "trade_pct_gdp": 144.914228195237
+      },
+      {
+        "iso3": "VNM",
+        "year": 2016,
+        "fdi_pct_gdp": 4.90089302916746,
+        "gdp_pc_2015usd": 2715.57887431272,
+        "gov_effectiveness": 0.0225058,
+        "lpi_score": 2.976629,
+        "manuf_pct_gdp": 21.4882532002034,
+        "renew_energy_pct": 26.8,
+        "trade_pct_gdp": 145.409507973118
+      },
+      {
+        "iso3": "VNM",
+        "year": 2017,
+        "fdi_pct_gdp": 5.01148721749681,
+        "gdp_pc_2015usd": 2868.13680013379,
+        "gov_effectiveness": 0.03589,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 22.6271239749306,
+        "renew_energy_pct": 28.3,
+        "trade_pct_gdp": 160.98008365887
+      },
+      {
+        "iso3": "VNM",
+        "year": 2018,
+        "fdi_pct_gdp": 4.99828319622328,
+        "gdp_pc_2015usd": 3048.28327602145,
+        "gov_effectiveness": -0.016179,
+        "lpi_score": 3.27,
+        "manuf_pct_gdp": 23.3671679233065,
+        "renew_energy_pct": 24.3,
+        "trade_pct_gdp": 164.663936775893
+      },
+      {
+        "iso3": "VNM",
+        "year": 2019,
+        "fdi_pct_gdp": 4.821074861051,
+        "gdp_pc_2015usd": 3241.07648966529,
+        "gov_effectiveness": 0.0031666,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 23.7867165015145,
+        "renew_energy_pct": 20.4,
+        "trade_pct_gdp": 164.704215031408
+      },
+      {
+        "iso3": "VNM",
+        "year": 2020,
+        "fdi_pct_gdp": 4.55836196782424,
+        "gdp_pc_2015usd": 3303.16949807493,
+        "gov_effectiveness": 0.0222255,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 23.9472430412931,
+        "renew_energy_pct": 18.9,
+        "trade_pct_gdp": 163.245862814935
+      },
+      {
+        "iso3": "VNM",
+        "year": 2021,
+        "fdi_pct_gdp": 4.27314566190187,
+        "gdp_pc_2015usd": 3358.21734764714,
+        "gov_effectiveness": -0.0143935,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 24.4593726835115,
+        "renew_energy_pct": 24.2,
+        "trade_pct_gdp": 186.675832836814
+      },
+      {
+        "iso3": "VNM",
+        "year": 2022,
+        "fdi_pct_gdp": 4.32947308910883,
+        "gdp_pc_2015usd": 3617.66311280437,
+        "gov_effectiveness": -0.1176434,
+        "lpi_score": 3.3,
+        "manuf_pct_gdp": 24.6563821395791,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 183.153619147836
+      },
+      {
+        "iso3": "VNM",
+        "year": 2023,
+        "fdi_pct_gdp": 4.26458856546888,
+        "gdp_pc_2015usd": 3772.36029116103,
+        "gov_effectiveness": -0.1860245,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 24.1127941421439,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 164.995585455876
+      },
+      {
+        "iso3": "VNM",
+        "year": 2024,
+        "fdi_pct_gdp": 4.23450755062236,
+        "gdp_pc_2015usd": 4012.50779921084,
+        "gov_effectiveness": -0.1254421,
+        "lpi_score": NaN,
+        "manuf_pct_gdp": 24.3330816740279,
+        "renew_energy_pct": NaN,
+        "trade_pct_gdp": 173.885260216071
+      }
+    ],
     "econometrics": {
       "model_diversification_hs4": [
         {
@@ -3018,6 +4450,251 @@
           "t value": 1.59394761045701,
           "Pr(>|t|)": 0.111670741203381,
           "n_obs": 3040
+        }
+      ]
+    },
+    "ml": {
+      "ml_model_metrics": [
+        {
+          "model": "LogisticRegression",
+          "n_obs": 6826,
+          "pos_rate": 0.0511,
+          "cv_roc_auc": 0.8217,
+          "cv_pr_auc": 0.2384
+        },
+        {
+          "model": "RandomForest",
+          "n_obs": 6826,
+          "pos_rate": 0.0511,
+          "cv_roc_auc": 0.8351,
+          "cv_pr_auc": 0.2301
+        },
+        {
+          "model": "GradientBoosting",
+          "n_obs": 6826,
+          "pos_rate": 0.0511,
+          "cv_roc_auc": 0.8394,
+          "cv_pr_auc": 0.2579
+        }
+      ],
+      "ml_feature_importance": [
+        {
+          "feature": "exportRca",
+          "importance": 0.4888
+        },
+        {
+          "feature": "log_gms",
+          "importance": 0.1171
+        },
+        {
+          "feature": "log_export",
+          "importance": 0.1097
+        },
+        {
+          "feature": "normalizedPci",
+          "importance": 0.0999
+        },
+        {
+          "feature": "density",
+          "importance": 0.0717
+        },
+        {
+          "feature": "cog",
+          "importance": 0.0679
+        },
+        {
+          "feature": "fdi_share",
+          "importance": 0.016
+        },
+        {
+          "feature": "ln_prod",
+          "importance": 0.0156
+        },
+        {
+          "feature": "max_lq_region",
+          "importance": 0.0133
+        }
+      ],
+      "ml_top_predicted_candidates": [
+        {
+          "code": 9029,
+          "nameEn": "Revolution counters, production counters, taximeters, odometers, pedometers and the like; speedometers and tachometers, other than those of heading 9014 or 9015; stroboscopes;parts and accessories thereof",
+          "exportValue": 145817635.0,
+          "exportRca": 0.77721804,
+          "cog": 0.277452,
+          "normalizedPci": 1.279031787814068,
+          "pred_prob_gain_rca": 0.9737
+        },
+        {
+          "code": 2009,
+          "nameEn": "Fruit juices (including grape must) and vegetable juices, not fortified with vitamins or minerals, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening matter",
+          "exportValue": 343756886.0,
+          "exportRca": 0.8641145,
+          "cog": -0.11476103,
+          "normalizedPci": -1.0559654178129323,
+          "pred_prob_gain_rca": 0.9553
+        },
+        {
+          "code": 2604,
+          "nameEn": "Other metal content",
+          "exportValue": 61099168.0,
+          "exportRca": 0.8805239,
+          "cog": -0.15641159,
+          "normalizedPci": -1.997395120653032,
+          "pred_prob_gain_rca": 0.9121
+        },
+        {
+          "code": 9028,
+          "nameEn": "Gas, liquid or electricity supply or production meters, including calibrating meters thereof; parts and accessories thereof",
+          "exportValue": 185156220.0,
+          "exportRca": 0.88024443,
+          "cog": 0.21486746,
+          "normalizedPci": 0.7441012885029483,
+          "pred_prob_gain_rca": 0.8495
+        },
+        {
+          "code": 2902,
+          "nameEn": "Cyclic hydrocarbons",
+          "exportValue": 674044367.0,
+          "exportRca": 0.88681215,
+          "cog": 0.19670919,
+          "normalizedPci": 0.6744500322305522,
+          "pred_prob_gain_rca": 0.849
+        },
+        {
+          "code": 303,
+          "nameEn": "Fish, frozen, excluding fish fillets and other fish meat of heading 0304",
+          "exportValue": 388273040.0,
+          "exportRca": 0.86891985,
+          "cog": -0.15241125,
+          "normalizedPci": -1.8409466940195187,
+          "pred_prob_gain_rca": 0.8481
+        },
+        {
+          "code": 5209,
+          "nameEn": "Woven fabrics of cotton, containing 85 percent or more by weight of cotton, weighing more than 200 g/m2",
+          "exportValue": 108569885.0,
+          "exportRca": 0.9046485,
+          "cog": -0.05560709,
+          "normalizedPci": -1.437615562313397,
+          "pred_prob_gain_rca": 0.8347
+        },
+        {
+          "code": 8536,
+          "nameEn": "Electrical apparatus for switching or protecting electrical circuits, or for making connections to or in electrical circuits (for example, switches, relays, fuses, surge suppressors, plugs, sockets, lamp-holders and other connectors, junction boxes), for",
+          "exportValue": 1915264405.0,
+          "exportRca": 0.82629603,
+          "cog": 0.28368205,
+          "normalizedPci": 0.7256349958140442,
+          "pred_prob_gain_rca": 0.8273
+        },
+        {
+          "code": 8202,
+          "nameEn": "Handsaws, and metal parts thereof; blades for saws of all kinds (including slitting, slotting or toothless saw blades), and base metal parts thereof",
+          "exportValue": 77908880.0,
+          "exportRca": 0.7552164,
+          "cog": 0.36987296,
+          "normalizedPci": 1.1989090147201442,
+          "pred_prob_gain_rca": 0.8201
+        },
+        {
+          "code": 8512,
+          "nameEn": "Electrical lighting or signaling equipment (excluding articles of heading8539), windshield wipers, defrosters and demisters, of a kind used for cycles or motor vehicles;parts thereof",
+          "exportValue": 630903682.0,
+          "exportRca": 0.8617768,
+          "cog": 0.23043016,
+          "normalizedPci": 0.8607872517845883,
+          "pred_prob_gain_rca": 0.8139
+        },
+        {
+          "code": 8712,
+          "nameEn": "Bicycles and other cycles (including delivery tricycles), not motorized:",
+          "exportValue": 129473829.0,
+          "exportRca": 0.86167616,
+          "cog": 0.25032413,
+          "normalizedPci": 0.3719111276845407,
+          "pred_prob_gain_rca": 0.7762
+        },
+        {
+          "code": 8507,
+          "nameEn": "Electric storage batteries, including separators therefor, whether or not rectangular(including square); parts thereof",
+          "exportValue": 2405535967.0,
+          "exportRca": 0.8433408,
+          "cog": 0.310615,
+          "normalizedPci": 0.7575732147673647,
+          "pred_prob_gain_rca": 0.7633
+        },
+        {
+          "code": 8502,
+          "nameEn": "Electric generating sets and rotary converters",
+          "exportValue": 453732425.0,
+          "exportRca": 0.867769,
+          "cog": 0.24701296,
+          "normalizedPci": -0.0432432838384374,
+          "pred_prob_gain_rca": 0.7029
+        },
+        {
+          "code": 9607,
+          "nameEn": "Slide fasteners and parts thereof",
+          "exportValue": 55872743.0,
+          "exportRca": 0.9022343,
+          "cog": 0.20554563,
+          "normalizedPci": 0.1866742634791139,
+          "pred_prob_gain_rca": 0.679
+        },
+        {
+          "code": 7208,
+          "nameEn": "Flat-rolled products of iron or nonalloy steel, of a width of 600 mm or more, hot-rolled, not clad, plated or coated",
+          "exportValue": 1203325108.0,
+          "exportRca": 0.9065135,
+          "cog": 0.17647682,
+          "normalizedPci": 0.3266729484800553,
+          "pred_prob_gain_rca": 0.6592
+        },
+        {
+          "code": 6303,
+          "nameEn": "Curtains (including drapes) and interior blinds; curtain or bed valances",
+          "exportValue": 92898894.0,
+          "exportRca": 0.78869456,
+          "cog": 0.14923966,
+          "normalizedPci": 0.1527213613658506,
+          "pred_prob_gain_rca": 0.6446
+        },
+        {
+          "code": 7007,
+          "nameEn": "Safety glass, consisting of toughened (tempered) or laminated glass",
+          "exportValue": 203923777.0,
+          "exportRca": 0.802177,
+          "cog": 0.22274704,
+          "normalizedPci": 0.5052751642534691,
+          "pred_prob_gain_rca": 0.641
+        },
+        {
+          "code": 7209,
+          "nameEn": "Flat-rolled products of iron or nonalloy steel, of a width of 600 mm or more, cold-rolled (cold-reduced), not clad, plated or coated",
+          "exportValue": 241487336.0,
+          "exportRca": 0.82659763,
+          "cog": 0.18660282,
+          "normalizedPci": 0.1907644634486298,
+          "pred_prob_gain_rca": 0.6173
+        },
+        {
+          "code": 9022,
+          "nameEn": "Apparatus based on the use ofX-rays or of alpha, beta or gamma radiations, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus, X-ray tubes and other X-ray generators, high tension generators, c",
+          "exportValue": 336975616.0,
+          "exportRca": 0.6112948,
+          "cog": 0.43435758,
+          "normalizedPci": 1.1312759831392465,
+          "pred_prob_gain_rca": 0.6041
+        },
+        {
+          "code": 7610,
+          "nameEn": "Aluminum structures (excluding prefabricated buildings of heading 9406) and parts of structures (for example, bridges and bridge-sections, towers, lattice masts, roofs, roofing frameworks, doors and windows and their frames and thresholds for doors, balus",
+          "exportValue": 299241812.0,
+          "exportRca": 0.75947297,
+          "cog": 0.1406089,
+          "normalizedPci": 0.4025863498147794,
+          "pred_prob_gain_rca": 0.5968
         }
       ]
     }

@@ -1,6 +1,34 @@
-// Dữ liệu thực tế từ 02. Trade_project (Harvard Atlas HS92 HS4, 2015-2024)
-const YEARS = [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024];
+// Theme & Language Controls (modeled after truong-nhat-duy.github.io academic sites)
+const htmlEl = document.documentElement;
+const bvi = document.getElementById("bvi");
+const ben = document.getElementById("ben");
+const bth = document.getElementById("bth");
 
+function setLang(lang) {
+  htmlEl.setAttribute("lang", lang);
+  bvi?.classList.toggle("on", lang === "vi");
+  ben?.classList.toggle("on", lang === "en");
+  try { localStorage.setItem("vca_lang", lang); } catch {}
+}
+bvi?.addEventListener("click", () => setLang("vi"));
+ben?.addEventListener("click", () => setLang("en"));
+
+bth?.addEventListener("click", () => {
+  const cur = htmlEl.getAttribute("data-theme");
+  const next = cur === "dark" ? "light" : "dark";
+  htmlEl.setAttribute("data-theme", next);
+  try { localStorage.setItem("vca_theme", next); } catch {}
+});
+
+try {
+  const savedLang = localStorage.getItem("vca_lang");
+  if (savedLang === "en" || savedLang === "vi") setLang(savedLang);
+  const savedTheme = localStorage.getItem("vca_theme");
+  if (savedTheme === "dark" || savedTheme === "light") htmlEl.setAttribute("data-theme", savedTheme);
+} catch {}
+
+// Verified Static Data from 02. Trade_project (2015-2024)
+const YEARS = [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024];
 const SHARE_DATA = {
   A: [43.65, 52.06, 43.70, 56.10, 51.51, 45.26, 45.76, 35.41, 31.58, 29.69],
   B: [45.52, 37.04, 45.25, 33.15, 39.10, 45.43, 44.39, 56.04, 58.68, 58.67],
@@ -8,14 +36,6 @@ const SHARE_DATA = {
   D: [2.65, 1.78, 0.40, 0.33, 0.24, 0.64, 0.28, 0.24, 0.46, 0.24],
 };
 
-const COUNT_DATA = {
-  A: [74, 75, 64, 74, 64, 54, 55, 55, 59, 43],
-  B: [289, 289, 308, 310, 338, 341, 363, 384, 413, 359],
-  C: [446, 452, 464, 450, 454, 450, 442, 429, 414, 418],
-  D: [368, 358, 359, 359, 338, 332, 324, 328, 314, 340],
-};
-
-// Top 10 ứng viên Nhóm C từ ung_vien_kinh_te_thue.csv
 const TOP_CANDIDATES = [
   { hs4: "9031", name: "Dụng cụ đo lường, kiểm tra", vnExp: 693.2, rca: 0.543, cog: 0.366, cagr: 0.0678, worldExp: 60848.3, score: 0.930 },
   { hs4: "8507", name: "Ắc quy điện", vnExp: 2405.5, rca: 0.843, cog: 0.311, cagr: 0.1581, worldExp: 132780.6, score: 0.919 },
@@ -29,18 +49,87 @@ const TOP_CANDIDATES = [
   { hs4: "8481", name: "Van, vòi các loại", vnExp: 1218.5, rca: 0.538, cog: 0.379, cagr: 0.0369, worldExp: 105909.4, score: 0.779 },
 ];
 
-// Tab switching
-document.querySelectorAll(".tab-btn").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
-    document.querySelectorAll(".tab-content").forEach((t) => t.classList.remove("active"));
-    btn.classList.add("active");
-    document.getElementById(btn.dataset.tab).classList.add("active");
-    setTimeout(() => Object.values(charts).forEach((c) => c && c.resize()), 50);
-  });
-});
+const COUNTRY_COORDS = {
+  VNM: [14.0583, 108.2772, "Target: China+1 hub, EVFTA/CPTPP/RCEP, PDP8/JETP transition"],
+  THA: [15.8700, 100.9925, "ASEAN Auto & Electronics hub, RCEP"],
+  MYS: [4.2105, 101.9758, "ASEAN Semiconductor Packaging & Petrochemicals"],
+  IDN: [-0.7893, 113.9213, "Nickel/EV Battery Supply Chain & Resource Downstream"],
+  PHL: [12.8797, 121.7740, "ASEAN Electronics & BPO Services"],
+  SGP: [1.3521, 103.8198, "ASEAN Financial, Refining & High-Complexity Hub"],
+  CHN: [35.8617, 104.1954, "Global Manufacturing Core; US Section 301 Tariffs"],
+  KOR: [35.9078, 127.7669, "High-Tech Semiconductors, Batteries & Shipbuilding"],
+  JPN: [36.2048, 138.2529, "Precision Machinery, Capital Goods & Robotics"],
+  IND: [20.5937, 78.9629, "Emerging China+1 Competitor, Pharma & IT"],
+  USA: [37.0902, -95.7129, "Key Export Destination; Reciprocal/Anti-Circumvention Scrutiny"],
+  DEU: [51.1657, 10.4515, "EU Industrial Benchmark; CBAM Carbon Border Mechanism"],
+  MEX: [23.6345, -102.5528, "USMCA Nearshoring Benchmark"],
+};
+
+const VN_CLUSTERS = [
+  { name: "KEZ Bắc Bộ (Hà Nội – Hải Phòng – Bắc Ninh – Thái Nguyên)", lat: 21.05, lng: 106.05, color: "#0b5cab",
+    desc: "Cụm Điện tử, Bán dẫn & Thiết bị truyền thông (HS 8517, 8525, 8471, 8542). Hạt nhân: Samsung Thái Nguyên/Bắc Ninh, KCN Đình Vũ–Cát Hải." },
+  { name: "KEZ Miền Trung (Đà Nẵng – Chu Lai / Quảng Nam – Dung Quất)", lat: 15.65, lng: 108.45, color: "#0f766e",
+    desc: "Cụm Cơ khí, Ô tô & Công nghiệp phụ trợ ven biển (HS 8708, 7208/7210). KKT Mở Chu Lai, KKT Dung Quất, cảng Liên Chiểu." },
+  { name: "KEZ Nam Bộ (TP.HCM – Bình Dương – Đồng Nai – BR-VT)", lat: 10.85, lng: 106.85, color: "#c0504d",
+    desc: "Cụm Giày dép, Đồ gỗ, Nhựa, Thiết bị điện & Logistics cảng sâu (HS 6404, 9403, 3926, 8544). Cụm cảng Cái Mép – Thị Vải." },
+  { name: "KEZ ĐBSCL (Cần Thơ – An Giang – Đồng Tháp – Cà Mau)", lat: 10.03, lng: 105.55, color: "#a65f00",
+    desc: "Cụm Chế biến sâu Thủy sản, Gạo & Năng lượng tái tạo ven biển (HS 03, 1006, 16). Định hướng nâng cấp chuỗi giá trị nông sản." },
+];
 
 const charts = {};
+const renderPlaceholder = (id, msg) => {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const ch = echarts.init(el);
+  ch.setOption({ title: { text: msg, left: "center", top: "center", textStyle: { color: "#64748b", fontSize: 12, fontWeight: "normal" } } });
+  charts[id] = ch;
+};
+
+function initGISMaps(intlLatest) {
+  if (typeof L === "undefined") return;
+
+  const mapGlobal = L.map("map-global", { scrollWheelZoom: false }).setView([20, 45], 2);
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
+    attribution: "&copy; OpenStreetMap &copy; CARTO",
+  }).addTo(mapGlobal);
+
+  const blocColor = { Target: "#dc2626", ASEAN: "#0284c7", Asia: "#0f766e", Global: "#475569" };
+  Object.entries(COUNTRY_COORDS).forEach(([iso3, [lat, lng, note]]) => {
+    const rec = (intlLatest || []).find((d) => d.iso3 === iso3);
+    const expBn = rec ? (rec.total_export_usd / 1e9).toFixed(1) : "N/A";
+    const rcaN = rec ? rec.n_rca_ge_1 : "N/A";
+    const pci = rec ? (rec.weighted_pci_rca ?? rec.mean_pci_rca ?? 0).toFixed(3) : "N/A";
+    const group = rec ? rec.regionGroup : (iso3 === "VNM" ? "Target" : "Global");
+    const radius = rec ? Math.max(7, Math.min(22, Math.sqrt(rec.total_export_usd / 1e9) * 0.45)) : 8;
+
+    L.circleMarker([lat, lng], {
+      radius,
+      color: blocColor[group] || "#475569",
+      fillColor: blocColor[group] || "#475569",
+      fillOpacity: 0.72,
+      weight: 2,
+    })
+      .addTo(mapGlobal)
+      .bindPopup(`<strong>${rec ? rec.countryName : iso3} (${iso3})</strong><br/>Xuất khẩu: $${expBn} tỷ<br/>Sản phẩm RCA ≥ 1: ${rcaN} | PCI: ${pci}<br/><em>${note}</em>`);
+  });
+
+  const mapVN = L.map("map-vietnam", { scrollWheelZoom: false }).setView([16.0, 106.5], 5);
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
+    attribution: "&copy; OpenStreetMap &copy; CARTO",
+  }).addTo(mapVN);
+
+  VN_CLUSTERS.forEach((c) => {
+    L.circleMarker([c.lat, c.lng], {
+      radius: 13,
+      color: c.color,
+      fillColor: c.color,
+      fillOpacity: 0.75,
+      weight: 2,
+    })
+      .addTo(mapVN)
+      .bindPopup(`<strong>${c.name}</strong><br/>${c.desc}`);
+  });
+}
 
 function initCharts() {
   charts.shares = echarts.init(document.getElementById("chart-shares"));
@@ -57,26 +146,10 @@ function initCharts() {
     ],
   });
 
-  charts.counts = echarts.init(document.getElementById("chart-counts"));
-  charts.counts.setOption({
-    tooltip: { trigger: "axis" },
-    legend: { bottom: 0 },
-    xAxis: { type: "category", data: YEARS },
-    yAxis: { type: "value" },
-    series: [
-      { name: "A - Lợi thế mạnh", type: "line", data: COUNT_DATA.A, color: "#1f4e79" },
-      { name: "B - Lợi thế vừa", type: "line", data: COUNT_DATA.B, color: "#4f81bd" },
-      { name: "C - Phức tạp, chưa lợi thế", type: "line", data: COUNT_DATA.C, color: "#c0504d" },
-      { name: "D - Ít/Không XK", type: "line", data: COUNT_DATA.D, color: "#9bbb59" },
-    ],
-  });
-
   charts.bubble = echarts.init(document.getElementById("chart-bubble"));
   charts.bubble.setOption({
-    tooltip: {
-      formatter: (p) => `${p.data[3]} (${p.data[4]})<br/>COG: ${p.data[0]}<br/>CAGR TG: ${(p.data[1]).toFixed(1)}%<br/>VN XK: $${p.data[2]}M`,
-    },
-    xAxis: { name: "COG (Gần năng lực hiện có)", type: "value", min: 0.2, max: 0.55 },
+    tooltip: { formatter: (p) => `${p.data[3]} (${p.data[4]})<br/>COG: ${p.data[0]}<br/>CAGR TG: ${p.data[1]}%<br/>VN XK: $${p.data[2]}M` },
+    xAxis: { name: "COG", type: "value", min: 0.2, max: 0.55 },
     yAxis: { name: "CAGR Thế giới (%)", type: "value" },
     series: [{
       type: "scatter",
@@ -89,60 +162,39 @@ function initCharts() {
   charts.candidates = echarts.init(document.getElementById("chart-candidates"));
   charts.candidates.setOption({
     tooltip: { trigger: "axis" },
-    grid: { left: 160, right: 20, top: 20, bottom: 30 },
+    grid: { left: 155, right: 20, top: 16, bottom: 28 },
     xAxis: { type: "value", min: 0.7, max: 1.0 },
     yAxis: { type: "category", data: [...TOP_CANDIDATES].reverse().map((c) => `${c.hs4} ${c.name}`) },
-    series: [{
-      type: "bar",
-      data: [...TOP_CANDIDATES].reverse().map((c) => c.score),
-      itemStyle: { color: "#1e3a8a" },
-    }],
+    series: [{ type: "bar", data: [...TOP_CANDIDATES].reverse().map((c) => c.score), itemStyle: { color: "#0b5cab" } }],
   });
 
-  // Placeholder cho Tab 3 (chưa chạy pipeline VES x Vietfin)
-  const renderPlaceholder = (id, msg) => {
-    const el = document.getElementById(id);
-    const ch = echarts.init(el);
-    ch.setOption({
-      title: { text: msg, left: "center", top: "center", textStyle: { color: "#64748b", fontSize: 13, fontWeight: "normal" } },
-    });
-    charts[id] = ch;
-  };
-  renderPlaceholder("chart-intl-compare", "Đang tải dữ liệu so sánh quốc tế...");
+  renderPlaceholder("chart-intl-compare", "Đang tải dữ liệu quốc tế...");
   renderPlaceholder("chart-asean-trend", "Đang tải quỹ đạo ASEAN...");
-  renderPlaceholder("chart-regions", "[Chờ chạy lại 02_extract_ves_agg.R để nạp dữ liệu VES 6 vùng]");
-  renderPlaceholder("chart-vietfin", "[Đang tải dữ liệu Vietfin...]");
+  renderPlaceholder("chart-wdi", "[Chạy 01b_fetch_wdi_macro.py để nạp WDI/WGI]");
+  renderPlaceholder("chart-ml-fi", "[Chạy 04b_ml_upgrading.py để nạp Feature Importance]");
+  renderPlaceholder("chart-regions", "[Chạy 02_extract_ves_agg.R để nạp VES 6 vùng]");
+  renderPlaceholder("chart-vietfin", "Đang tải dữ liệu Vietfin...");
 
-  // Tự động nạp atlas_bundle.json
   fetch("data/atlas_bundle.json")
     .then((r) => (r.ok ? r.json() : null))
     .then((bundle) => {
-      if (!bundle || !bundle.sources) return;
+      const intl = bundle?.sources?.intl_benchmarks || bundle?.sources?.atlas_intl || [];
+      const yMax = intl.length ? Math.max(...intl.map((d) => d.year)) : 2024;
+      const latest = intl.filter((d) => d.year === yMax);
 
-      // Tab 1: So sánh Quốc tế & ASEAN từ intl_benchmarks (hoặc atlas_intl)
-      const intl = bundle.sources.intl_benchmarks || bundle.sources.atlas_intl;
-      if (intl && intl.length) {
-        const yMax = Math.max(...intl.map((d) => d.year));
-        const latest = intl.filter((d) => d.year === yMax);
+      initGISMaps(latest);
+
+      if (latest.length) {
         const colors = { Target: "#dc2626", ASEAN: "#0284c7", Asia: "#0f766e", Global: "#64748b" };
-
         charts["chart-intl-compare"].setOption({
           title: { show: false },
-          tooltip: {
-            formatter: (p) => `${p.data[3]} (${p.data[4]})<br/>Sản phẩm RCA≥1: ${p.data[0]}<br/>PCI TB (RCA≥1): ${p.data[1]}<br/>XK: $${(p.data[2] / 1e9).toFixed(1)} tỷ`,
-          },
+          tooltip: { formatter: (p) => `${p.data[3]} (${p.data[4]})<br/>RCA≥1: ${p.data[0]} | PCI: ${p.data[1]}<br/>XK: $${(p.data[2] / 1e9).toFixed(1)}B` },
           xAxis: { name: "Số sản phẩm RCA ≥ 1", type: "value" },
-          yAxis: { name: "Độ phức tạp TB (PCI)", type: "value" },
+          yAxis: { name: "PCI TB", type: "value" },
           series: [{
             type: "scatter",
             symbolSize: (d) => Math.max(12, Math.sqrt(d[2] / 1e9) * 1.4),
-            data: latest.map((d) => [
-              d.n_rca_ge_1,
-              +(d.weighted_pci_rca ?? d.mean_pci_rca ?? 0).toFixed(3),
-              d.total_export_usd,
-              d.countryName,
-              d.regionGroup,
-            ]),
+            data: latest.map((d) => [d.n_rca_ge_1, +(d.weighted_pci_rca ?? d.mean_pci_rca ?? 0).toFixed(3), d.total_export_usd, d.countryName, d.regionGroup]),
             itemStyle: { color: (p) => colors[p.data[4]] || "#475569", opacity: 0.85 },
             label: { show: true, position: "top", formatter: (p) => p.data[3], fontSize: 10 },
           }],
@@ -159,7 +211,7 @@ function initCharts() {
           series: aseanList.map((name) => ({
             name,
             type: "line",
-            lineStyle: { width: name === "Việt Nam" ? 3 : 1.8 },
+            lineStyle: { width: name === "Việt Nam" ? 3 : 1.6 },
             data: yrs.map((y) => {
               const row = intl.find((r) => r.countryName === name && r.year === y);
               return row ? +(row.total_export_usd / 1e9).toFixed(1) : null;
@@ -168,24 +220,71 @@ function initCharts() {
         }, true);
       }
 
-      if (bundle.sources.ves_regions && bundle.sources.ves_regions.length) {
+      const wdi = bundle?.sources?.wb_macro;
+      if (wdi && wdi.length) {
+        const yW = Math.max(...wdi.filter((d) => d.renew_energy_pct != null).map((d) => d.year));
+        const wLatest = wdi.filter((d) => d.year === yW && d.renew_energy_pct != null);
+        charts["chart-wdi"].setOption({
+          title: { show: false },
+          tooltip: { trigger: "axis" },
+          grid: { left: 60, right: 20, top: 24, bottom: 30 },
+          xAxis: { type: "category", data: wLatest.map((d) => d.iso3) },
+          yAxis: { type: "value", name: "% Năng lượng tái tạo" },
+          series: [{ type: "bar", data: wLatest.map((d) => +d.renew_energy_pct.toFixed(1)), itemStyle: { color: "#1f7a4d" } }],
+        }, true);
+      }
+
+      const ml = bundle?.sources?.ml;
+      const edaEl = document.getElementById("eda-panel");
+      if (edaEl && ml?.eda_summary?.length) {
+        edaEl.innerHTML = `<table class="data-table"><thead><tr><th>Biến</th><th>N</th><th>Mean</th><th>SD</th><th>Median</th><th>IQR (P25–P75)</th><th>Skewness</th></tr></thead>
+          <tbody>${ml.eda_summary.map((r) => `<tr><td><strong>${r.feature}</strong></td><td>${r.n_valid}</td><td>${r.mean}</td><td>${r.std}</td><td>${r.median}</td><td>${r.p25} – ${r.p75}</td><td>${r.skewness}</td></tr>`).join("")}</tbody></table>`;
+      }
+
+      const scanEl = document.getElementById("cluster-scan-panel");
+      if (scanEl && ml?.ml_clustering_comparison?.length) {
+        scanEl.innerHTML = `<table class="data-table"><thead><tr><th>Số cụm (k)</th><th>BIC (thấp hơn tốt hơn)</th><th>AIC</th><th>Silhouette</th><th>Calinski-Harabasz</th><th>Davies-Bouldin</th></tr></thead>
+          <tbody>${ml.ml_clustering_comparison.map((r) => `<tr><td><strong>${r.k}</strong></td><td>${r.BIC}</td><td>${r.AIC}</td><td>${r.Silhouette}</td><td>${r.Calinski_Harabasz}</td><td>${r.Davies_Bouldin}</td></tr>`).join("")}</tbody></table>`;
+      }
+
+      const mlEl = document.getElementById("ml-metrics-panel");
+      if (ml && ml.ml_model_metrics && mlEl) {
+        mlEl.innerHTML = `<table class="data-table"><thead><tr><th>Model</th><th>N</th><th>Pos Rate</th><th>CV ROC-AUC</th><th>CV PR-AUC</th></tr></thead>
+          <tbody>${ml.ml_model_metrics.map((m) => `<tr><td><strong>${m.model}</strong></td><td>${m.n_obs}</td><td>${(m.pos_rate * 100).toFixed(1)}%</td><td><strong>${m.cv_roc_auc}</strong></td><td>${m.cv_pr_auc}</td></tr>`).join("")}</tbody></table>`;
+      } else if (mlEl) {
+        mlEl.textContent = "[Chưa có kết quả ML — chạy scripts/run_all.ps1 để chạy 04b_ml_upgrading.py]";
+      }
+      if (ml && ml.ml_feature_importance) {
+        const fi = [...ml.ml_feature_importance].reverse();
+        charts["chart-ml-fi"].setOption({
+          title: { show: false },
+          tooltip: { trigger: "axis" },
+          grid: { left: 130, right: 20, top: 15, bottom: 25 },
+          xAxis: { type: "value" },
+          yAxis: { type: "category", data: fi.map((f) => f.feature) },
+          series: [{ type: "bar", data: fi.map((f) => f.importance), itemStyle: { color: "#0b5cab" } }],
+        }, true);
+      }
+
+      if (bundle?.sources?.ves_regions?.length) {
         const rows = bundle.sources.ves_regions;
         const latestYear = Math.max(...rows.map((d) => d.year));
-        const latest = rows.filter((d) => d.year === latestYear);
+        const vesL = rows.filter((d) => d.year === latestYear);
         charts["chart-regions"].setOption({
           title: { show: false },
           tooltip: { trigger: "axis" },
           legend: { bottom: 0 },
           grid: { left: 150, right: 20, top: 20, bottom: 40 },
           xAxis: { type: "value", name: "Số DN" },
-          yAxis: { type: "category", data: latest.map((d) => d.region) },
+          yAxis: { type: "category", data: vesL.map((d) => d.region) },
           series: [
-            { name: "Tổng DN", type: "bar", data: latest.map((d) => d.n_firms), itemStyle: { color: "#1e3a8a" } },
-            { name: "DN FDI", type: "bar", data: latest.map((d) => d.n_fdi), itemStyle: { color: "#0284c7" } },
+            { name: "Tổng DN", type: "bar", data: vesL.map((d) => d.n_firms), itemStyle: { color: "#0b5cab" } },
+            { name: "DN FDI", type: "bar", data: vesL.map((d) => d.n_fdi), itemStyle: { color: "#0284c7" } },
           ],
         }, true);
       }
-      if (bundle.sources.vietfin_sectors && bundle.sources.vietfin_sectors.length) {
+
+      if (bundle?.sources?.vietfin_sectors?.length) {
         const secMap = {};
         bundle.sources.vietfin_sectors.forEach((r) => {
           const s = r.sector || "Khác";
@@ -204,12 +303,12 @@ function initCharts() {
 
       const econEl = document.getElementById("econometrics-panel");
       if (econEl) {
-        const econ = bundle.sources.econometrics;
+        const econ = bundle?.sources?.econometrics;
         if (!econ || (!econ.model_diversification_hs4 && !econ.model_regional_spillover_ves)) {
           econEl.textContent = "[Chưa có kết quả hồi quy — chạy scripts/run_all.ps1 để cập nhật 05_econometrics.R]";
         } else {
           const fmtTable = (title, rows) => !rows || !rows.length ? "" : `
-            <h4 style="margin:10px 0 6px;color:#1e3a8a">${title} (N = ${rows[0].n_obs ?? "?"})</h4>
+            <h4 style="margin:10px 0 6px;color:var(--acc)">${title} (N = ${rows[0].n_obs ?? "?"})</h4>
             <table class="data-table"><thead><tr><th>Biến</th><th>Hệ số</th><th>SE</th><th>t-stat</th><th>p-value</th></tr></thead>
             <tbody>${rows.map((r) => `<tr><td>${r.term}</td><td>${(+r.Estimate).toFixed(4)}</td><td>${(+r["Std. Error"]).toFixed(4)}</td><td>${(+r["t value"]).toFixed(2)}</td><td>${(+r["Pr(>|t|)"]).toFixed(4)}</td></tr>`).join("")}</tbody></table>`;
           econEl.innerHTML = fmtTable("Mô hình 1: Đa dạng hóa Product Space (HS4 × Year)", econ.model_diversification_hs4)
@@ -217,7 +316,9 @@ function initCharts() {
         }
       }
     })
-    .catch(() => {});
+    .catch(() => {
+      initGISMaps([]);
+    });
 }
 
 function renderTable(filterText = "") {
