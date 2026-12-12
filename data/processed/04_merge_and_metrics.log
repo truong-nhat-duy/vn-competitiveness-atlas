@@ -1,3 +1,6 @@
 2026-12-12 10:51:50,659 [INFO] Saved intl_country_year_benchmarks.csv (130 rows)
 2026-12-12 10:51:51,051 [INFO] Saved vn_hs4_panel_2015_2024.parquet (12426 rows)
 2026-12-12 10:51:51,073 [WARNING] Missing D:\01. HOC HANH\04. Cac du an hop tac NC\21. thay Nam_phan tich bctc\02. Trade_project\vn_competitiveness_atlas\data\processed\ves_industry_region_year.csv; run 02_extract_ves_agg.R first.
+2026-12-12 10:53:56,689 [INFO] Saved intl_country_year_benchmarks.csv (130 rows)
+2026-12-12 10:53:56,917 [INFO] Saved vn_hs4_panel_2015_2024.parquet (12426 rows)
+2026-12-12 10:53:56,945 [WARNING] Missing D:\01. HOC HANH\04. Cac du an hop tac NC\21. thay Nam_phan tich bctc\02. Trade_project\vn_competitiveness_atlas\data\processed\ves_industry_region_year.csv; run 02_extract_ves_agg.R first.
