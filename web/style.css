@@ -69,13 +69,27 @@ header.top .wrap {
   flex-wrap: wrap;
 }
 
-nav a {
-  color: var(--mut);
-  text-decoration: none;
-  margin-right: 14px;
-  font-size: 14px;
-  font-weight: 500;
+nav a.cta-paper {
+  background: var(--acc);
+  color: #ffffff !important;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-weight: 600;
 }
+nav a.cta-paper:hover {
+  background: color-mix(in srgb, var(--acc) 85%, #000);
+}
+
+.fd { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 16px 0; }
+.fd-row { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; width: 100%; }
+.fd-box { border: 1.5px solid var(--bd); border-radius: 8px; padding: 10px 14px; text-align: center; font-size: 13.5px; background: var(--card); flex: 1 1 220px; max-width: 480px; }
+.fd-box.main { border-color: var(--acc); background: color-mix(in srgb, var(--acc) 10%, var(--card)); }
+.fd-box.good { border-color: var(--pos); background: color-mix(in srgb, var(--pos) 10%, var(--card)); }
+.fd-box.warn { border-color: var(--warn); background: color-mix(in srgb, var(--warn) 10%, var(--card)); }
+.fd-box.sub { border-color: var(--mut); }
+.fd-arrow { color: var(--acc); font-size: 14px; text-align: center; font-weight: 600; }
+.fd-arrow em { font-size: 12px; color: var(--mut); font-weight: normal; }
+.fd-h { font-size: 18px; color: var(--mut); align-self: center; }
 nav a:hover, nav a.on { color: var(--acc); }
 
 button, select {

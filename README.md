@@ -5,7 +5,9 @@
 [![Deploy static web to GitHub Pages](https://github.com/truong-nhat-duy/vn-competitiveness-atlas/actions/workflows/pages.yml/badge.svg)](https://github.com/truong-nhat-duy/vn-competitiveness-atlas/actions/workflows/pages.yml)
 
 Interactive Dashboard: **[https://truong-nhat-duy.github.io/vn-competitiveness-atlas/](https://truong-nhat-duy.github.io/vn-competitiveness-atlas/)**  
-Detailed Research Design & Econometric Specification: **[PROJECT_PROPOSAL.md](PROJECT_PROPOSAL.md)**
+Full Academic Paper: **[https://truong-nhat-duy.github.io/vn-competitiveness-atlas/paper.html](https://truong-nhat-duy.github.io/vn-competitiveness-atlas/paper.html)**  
+Detailed Research Design & Econometric Specification: **[PROJECT_PROPOSAL.md](PROJECT_PROPOSAL.md)**  
+Literature Review & Theoretical Synthesis: **[LITERATURE_REVIEW.md](LITERATURE_REVIEW.md)**
 
 ---
 
