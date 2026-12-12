@@ -11,7 +11,6 @@
 suppressMessages({
   library(data.table)
   library(fixest)
-  library(arrow)
 })
 
 BASE <- "D:/01. HOC HANH/04. Cac du an hop tac NC/21. thay Nam_phan tich bctc/02. Trade_project/vn_competitiveness_atlas"
@@ -24,9 +23,9 @@ sink(log_con, split = TRUE)
 cat("Run started:", format(Sys.time()), "\n")
 
 # ---- 1. Diversification Model (HS4 x Year) ------------------------------------
-hs4_fp <- file.path(PROC, "merged_hs4_ves_panel.parquet")
+hs4_fp <- file.path(PROC, "merged_hs4_ves_panel.csv")
 if (file.exists(hs4_fp)) {
-  dt <- as.data.table(read_parquet(hs4_fp))
+  dt <- fread(hs4_fp)
   sub <- dt[exportRca < 1.0 & !is.na(gain_rca_lead3) & !is.na(density) & !is.na(fdi_share)]
   sub[, ln_prod := log(pmax(prod_mVND_worker, 1e-6))]
   sub[, hs2 := as.factor(hs2)]

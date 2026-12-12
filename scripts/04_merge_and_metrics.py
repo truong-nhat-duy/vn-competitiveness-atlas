@@ -116,7 +116,8 @@ def compute_ves_regional_metrics() -> None:
 
         merged = vn_vsic2.merge(ves_nat, on=["vsic2", "year"], how="left")
         merged.to_parquet(os.path.join(PROC, "merged_hs4_ves_panel.parquet"), index=False)
-        logging.info("Saved merged_hs4_ves_panel.parquet (%d rows)", len(merged))
+        merged.to_csv(os.path.join(PROC, "merged_hs4_ves_panel.csv"), index=False, encoding="utf-8-sig")
+        logging.info("Saved merged_hs4_ves_panel.parquet & .csv (%d rows)", len(merged))
 
 
 def main() -> None:

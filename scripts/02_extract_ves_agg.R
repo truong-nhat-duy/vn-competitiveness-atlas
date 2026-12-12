@@ -19,8 +19,7 @@ ROOT_VES <- Sys.getenv("VES_ROOT", "D:/01. HOC HANH/13. UEH/05. MON HOC/HOC KY L
 VES_DERIVED <- file.path(ROOT_VES, "03. replication_output", "derived")
 PANEL_RDS <- Sys.getenv("VES_PANEL_RDS", "D:/01. HOC HANH/13. UEH/05. MON HOC/HOC KY LUAN VAN/06. ban cuoi nop truong/02_Ma_nguon_va_ket_qua/02_ket_qua/panel_clean.rds")
 
-OUT_DIR <- file.path(dirname(dirname(sys.frame(1)$ofile)), "data", "processed")
-if (!dir.exists(OUT_DIR)) OUT_DIR <- "D:/01. HOC HANH/04. Cac du an hop tac NC/21. thay Nam_phan tich bctc/02. Trade_project/vn_competitiveness_atlas/data/processed"
+OUT_DIR <- "D:/01. HOC HANH/04. Cac du an hop tac NC/21. thay Nam_phan tich bctc/02. Trade_project/vn_competitiveness_atlas/data/processed"
 dir.create(OUT_DIR, recursive = TRUE, showWarnings = FALSE)
 
 cat("Bắt đầu tổng hợp dữ liệu VES...\n")

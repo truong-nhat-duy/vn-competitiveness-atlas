@@ -1,0 +1,14 @@
+2026-12-12 10:46:06,899 [INFO] Fetched VNM (Target): 12436 rows
+2026-12-12 10:46:11,371 [INFO] Fetched THA (ASEAN): 12453 rows
+2026-12-12 10:46:15,526 [INFO] Fetched MYS (ASEAN): 12435 rows
+2026-12-12 10:46:19,181 [INFO] Fetched IDN (ASEAN): 12409 rows
+2026-12-12 10:46:23,133 [INFO] Fetched PHL (ASEAN): 12336 rows
+2026-12-12 10:46:27,047 [INFO] Fetched SGP (ASEAN): 12402 rows
+2026-12-12 10:46:31,189 [INFO] Fetched CHN (Asia): 12472 rows
+2026-12-12 10:46:35,101 [INFO] Fetched KOR (Asia): 12439 rows
+2026-12-12 10:46:38,767 [INFO] Fetched JPN (Asia): 12460 rows
+2026-12-12 10:46:42,556 [INFO] Fetched IND (Asia): 12454 rows
+2026-12-12 10:46:46,544 [INFO] Fetched USA (Global): 12474 rows
+2026-12-12 10:46:50,583 [INFO] Fetched DEU (Global): 12472 rows
+2026-12-12 10:46:54,400 [INFO] Fetched MEX (Global): 12419 rows
+2026-12-12 10:46:55,898 [INFO] Saved 161531 rows to D:\01. HOC HANH\04. Cac du an hop tac NC\21. thay Nam_phan tich bctc\02. Trade_project\vn_competitiveness_atlas\data\raw_public\atlas_intl_hs4_2015_2024.parquet

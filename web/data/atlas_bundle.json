@@ -1,0 +1,2617 @@
+{
+  "status": "partial",
+  "sources": {
+    "atlas_intl": [
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2015,
+        "total_export_usd": 2454684876084.0,
+        "n_rca_ge_1": 535,
+        "mean_pci_rca": 0.15331344333175306
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2016,
+        "total_export_usd": 2311582534786.0,
+        "n_rca_ge_1": 518,
+        "mean_pci_rca": 0.14434036894453578
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2017,
+        "total_export_usd": 2481661347223.0,
+        "n_rca_ge_1": 527,
+        "mean_pci_rca": 0.1678983964818789
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2018,
+        "total_export_usd": 2694685765050.0,
+        "n_rca_ge_1": 540,
+        "mean_pci_rca": 0.17187492432470947
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2019,
+        "total_export_usd": 2673012093177.0,
+        "n_rca_ge_1": 543,
+        "mean_pci_rca": 0.17326072217330463
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2020,
+        "total_export_usd": 2762455546773.0,
+        "n_rca_ge_1": 524,
+        "mean_pci_rca": 0.1812967815278857
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2021,
+        "total_export_usd": 3465247682659.0,
+        "n_rca_ge_1": 539,
+        "mean_pci_rca": 0.24625106716682976
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2022,
+        "total_export_usd": 3796648598390.0,
+        "n_rca_ge_1": 591,
+        "mean_pci_rca": 0.23576706781498752
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2023,
+        "total_export_usd": 3535699410242.0,
+        "n_rca_ge_1": 568,
+        "mean_pci_rca": 0.25078210079613955
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2024,
+        "total_export_usd": 3717554077825.0,
+        "n_rca_ge_1": 561,
+        "mean_pci_rca": 0.27357897921590935
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2015,
+        "total_export_usd": 1478300664246.0,
+        "n_rca_ge_1": 482,
+        "mean_pci_rca": 0.4982319381720568
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2016,
+        "total_export_usd": 1496349253490.0,
+        "n_rca_ge_1": 489,
+        "mean_pci_rca": 0.4933183674397508
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2017,
+        "total_export_usd": 1639207691993.0,
+        "n_rca_ge_1": 496,
+        "mean_pci_rca": 0.4941108403049277
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2018,
+        "total_export_usd": 1763094695477.0,
+        "n_rca_ge_1": 491,
+        "mean_pci_rca": 0.47420162546464756
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2019,
+        "total_export_usd": 1703077213097.0,
+        "n_rca_ge_1": 501,
+        "mean_pci_rca": 0.4541270084622175
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2020,
+        "total_export_usd": 1584217749593.0,
+        "n_rca_ge_1": 481,
+        "mean_pci_rca": 0.48767271910023324
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2021,
+        "total_export_usd": 1897251795001.0,
+        "n_rca_ge_1": 500,
+        "mean_pci_rca": 0.4662405503434855
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2022,
+        "total_export_usd": 1938732538958.0,
+        "n_rca_ge_1": 503,
+        "mean_pci_rca": 0.46380280500632626
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2023,
+        "total_export_usd": 1977282255587.0,
+        "n_rca_ge_1": 484,
+        "mean_pci_rca": 0.4778897391925806
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2024,
+        "total_export_usd": 1938903049637.0,
+        "n_rca_ge_1": 499,
+        "mean_pci_rca": 0.45558853474557715
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2015,
+        "total_export_usd": 171095983800.0,
+        "n_rca_ge_1": 270,
+        "mean_pci_rca": -0.488223178252135
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2016,
+        "total_export_usd": 166333852659.0,
+        "n_rca_ge_1": 274,
+        "mean_pci_rca": -0.47833673603822263
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2017,
+        "total_export_usd": 191124852398.0,
+        "n_rca_ge_1": 260,
+        "mean_pci_rca": -0.49490058805781395
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2018,
+        "total_export_usd": 208356093373.0,
+        "n_rca_ge_1": 261,
+        "mean_pci_rca": -0.47500285709383383
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2019,
+        "total_export_usd": 198944117806.0,
+        "n_rca_ge_1": 272,
+        "mean_pci_rca": -0.5047868672163929
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2020,
+        "total_export_usd": 174118373783.0,
+        "n_rca_ge_1": 266,
+        "mean_pci_rca": -0.5654524419731772
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2021,
+        "total_export_usd": 239746518550.0,
+        "n_rca_ge_1": 249,
+        "mean_pci_rca": -0.5098955591897886
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2022,
+        "total_export_usd": 314399156002.0,
+        "n_rca_ge_1": 226,
+        "mean_pci_rca": -0.5308111462283563
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2023,
+        "total_export_usd": 289965259827.0,
+        "n_rca_ge_1": 233,
+        "mean_pci_rca": -0.48445907006411126
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2024,
+        "total_export_usd": 296388998048.0,
+        "n_rca_ge_1": 248,
+        "mean_pci_rca": -0.5142662243211646
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2015,
+        "total_export_usd": 410685350641.0,
+        "n_rca_ge_1": 373,
+        "mean_pci_rca": -0.3077385779995133
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2016,
+        "total_export_usd": 413036736525.0,
+        "n_rca_ge_1": 373,
+        "mean_pci_rca": -0.2781689857934348
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2017,
+        "total_export_usd": 466045348538.0,
+        "n_rca_ge_1": 372,
+        "mean_pci_rca": -0.2920688146394846
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2018,
+        "total_export_usd": 512626013553.0,
+        "n_rca_ge_1": 377,
+        "mean_pci_rca": -0.21708633309442735
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2019,
+        "total_export_usd": 520304195334.0,
+        "n_rca_ge_1": 378,
+        "mean_pci_rca": -0.2659420157606327
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2020,
+        "total_export_usd": 466800240406.0,
+        "n_rca_ge_1": 388,
+        "mean_pci_rca": -0.25049322579673455
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2021,
+        "total_export_usd": 617166389252.0,
+        "n_rca_ge_1": 391,
+        "mean_pci_rca": -0.23211493092213134
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2022,
+        "total_export_usd": 736186617235.0,
+        "n_rca_ge_1": 395,
+        "mean_pci_rca": -0.22886457258096377
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2023,
+        "total_export_usd": 747309714407.0,
+        "n_rca_ge_1": 398,
+        "mean_pci_rca": -0.2195347475105482
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2024,
+        "total_export_usd": 792084586546.0,
+        "n_rca_ge_1": 407,
+        "mean_pci_rca": -0.19851239145534855
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2015,
+        "total_export_usd": 742848326516.0,
+        "n_rca_ge_1": 342,
+        "mean_pci_rca": 0.6686466698533322
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2016,
+        "total_export_usd": 792192797155.0,
+        "n_rca_ge_1": 334,
+        "mean_pci_rca": 0.6848028932524974
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2017,
+        "total_export_usd": 849339009340.0,
+        "n_rca_ge_1": 337,
+        "mean_pci_rca": 0.6778238816709065
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2018,
+        "total_export_usd": 895073874657.0,
+        "n_rca_ge_1": 337,
+        "mean_pci_rca": 0.6696048937822904
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2019,
+        "total_export_usd": 879559219920.0,
+        "n_rca_ge_1": 341,
+        "mean_pci_rca": 0.6919937012883232
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2020,
+        "total_export_usd": 770788841086.0,
+        "n_rca_ge_1": 336,
+        "mean_pci_rca": 0.7056473307425125
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2021,
+        "total_export_usd": 881373916230.0,
+        "n_rca_ge_1": 344,
+        "mean_pci_rca": 0.6873251773702244
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2022,
+        "total_export_usd": 847698531549.0,
+        "n_rca_ge_1": 350,
+        "mean_pci_rca": 0.686765841268606
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2023,
+        "total_export_usd": 882145260862.0,
+        "n_rca_ge_1": 327,
+        "mean_pci_rca": 0.661018609186157
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2024,
+        "total_export_usd": 863674965860.0,
+        "n_rca_ge_1": 342,
+        "mean_pci_rca": 0.6109427217231653
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2015,
+        "total_export_usd": 611315541507.0,
+        "n_rca_ge_1": 234,
+        "mean_pci_rca": 0.4492512837893776
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2016,
+        "total_export_usd": 581000931464.0,
+        "n_rca_ge_1": 247,
+        "mean_pci_rca": 0.506182567071189
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2017,
+        "total_export_usd": 646331866977.0,
+        "n_rca_ge_1": 236,
+        "mean_pci_rca": 0.5143416668653014
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2018,
+        "total_export_usd": 704363251428.0,
+        "n_rca_ge_1": 235,
+        "mean_pci_rca": 0.5501543022077268
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2019,
+        "total_export_usd": 635572005014.0,
+        "n_rca_ge_1": 257,
+        "mean_pci_rca": 0.5538597594909669
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2020,
+        "total_export_usd": 596531733659.0,
+        "n_rca_ge_1": 242,
+        "mean_pci_rca": 0.5420921215456506
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2021,
+        "total_export_usd": 765933089670.0,
+        "n_rca_ge_1": 231,
+        "mean_pci_rca": 0.5532694680255447
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2022,
+        "total_export_usd": 804784226834.0,
+        "n_rca_ge_1": 236,
+        "mean_pci_rca": 0.6035178915885197
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2023,
+        "total_export_usd": 772958903426.0,
+        "n_rca_ge_1": 253,
+        "mean_pci_rca": 0.54136534317779
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2024,
+        "total_export_usd": 821650825796.0,
+        "n_rca_ge_1": 243,
+        "mean_pci_rca": 0.5640221319976364
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2015,
+        "total_export_usd": 394747309091.0,
+        "n_rca_ge_1": 198,
+        "mean_pci_rca": 0.018115932655095316
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2016,
+        "total_export_usd": 391349441177.0,
+        "n_rca_ge_1": 195,
+        "mean_pci_rca": -0.0382437292076517
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2017,
+        "total_export_usd": 424981263677.0,
+        "n_rca_ge_1": 188,
+        "mean_pci_rca": -0.06243528070214506
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2018,
+        "total_export_usd": 466409967216.0,
+        "n_rca_ge_1": 198,
+        "mean_pci_rca": -0.07455910552519968
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2019,
+        "total_export_usd": 481350672518.0,
+        "n_rca_ge_1": 187,
+        "mean_pci_rca": -0.027819865571374086
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2020,
+        "total_export_usd": 424773929608.0,
+        "n_rca_ge_1": 189,
+        "mean_pci_rca": -0.037533929853895365
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2021,
+        "total_export_usd": 487554422536.0,
+        "n_rca_ge_1": 196,
+        "mean_pci_rca": -0.041036162887174245
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2022,
+        "total_export_usd": 552082701737.0,
+        "n_rca_ge_1": 205,
+        "mean_pci_rca": -0.039359912021959216
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2023,
+        "total_export_usd": 597185002882.0,
+        "n_rca_ge_1": 189,
+        "mean_pci_rca": -0.005144297930053756
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2024,
+        "total_export_usd": 637801989202.0,
+        "n_rca_ge_1": 185,
+        "mean_pci_rca": 0.027551238903167328
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2015,
+        "total_export_usd": 262261864351.0,
+        "n_rca_ge_1": 257,
+        "mean_pci_rca": 0.0297875060037272
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2016,
+        "total_export_usd": 253104042097.0,
+        "n_rca_ge_1": 258,
+        "mean_pci_rca": 0.022731138649198738
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2017,
+        "total_export_usd": 281561584265.0,
+        "n_rca_ge_1": 242,
+        "mean_pci_rca": 0.03497506738293735
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2018,
+        "total_export_usd": 315625135537.0,
+        "n_rca_ge_1": 240,
+        "mean_pci_rca": 0.06897390386773722
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2019,
+        "total_export_usd": 314550781731.0,
+        "n_rca_ge_1": 250,
+        "mean_pci_rca": 0.09372184425406352
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2020,
+        "total_export_usd": 289163320531.0,
+        "n_rca_ge_1": 213,
+        "mean_pci_rca": 0.12217736233612515
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2021,
+        "total_export_usd": 364948892493.0,
+        "n_rca_ge_1": 226,
+        "mean_pci_rca": 0.1470524210747198
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2022,
+        "total_export_usd": 424586994797.0,
+        "n_rca_ge_1": 208,
+        "mean_pci_rca": 0.15481485043319265
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2023,
+        "total_export_usd": 397564268369.0,
+        "n_rca_ge_1": 224,
+        "mean_pci_rca": 0.0316929379036874
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2024,
+        "total_export_usd": 415915312804.0,
+        "n_rca_ge_1": 218,
+        "mean_pci_rca": 0.022404108523143743
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2015,
+        "total_export_usd": 93038687677.0,
+        "n_rca_ge_1": 195,
+        "mean_pci_rca": -0.19613222564080285
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2016,
+        "total_export_usd": 93209410371.0,
+        "n_rca_ge_1": 188,
+        "mean_pci_rca": -0.18840316613363173
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2017,
+        "total_export_usd": 109003138906.0,
+        "n_rca_ge_1": 189,
+        "mean_pci_rca": -0.11937889439680359
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2018,
+        "total_export_usd": 114125242230.0,
+        "n_rca_ge_1": 186,
+        "mean_pci_rca": -0.13513560994860135
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2019,
+        "total_export_usd": 117730926792.0,
+        "n_rca_ge_1": 175,
+        "mean_pci_rca": -0.16719367539207175
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2020,
+        "total_export_usd": 101385893359.0,
+        "n_rca_ge_1": 171,
+        "mean_pci_rca": -0.10083933718591219
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2021,
+        "total_export_usd": 117951024748.0,
+        "n_rca_ge_1": 183,
+        "mean_pci_rca": -0.07896861640857088
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2022,
+        "total_export_usd": 136747005516.0,
+        "n_rca_ge_1": 182,
+        "mean_pci_rca": -0.09595263012253866
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2023,
+        "total_export_usd": 153282163103.0,
+        "n_rca_ge_1": 170,
+        "mean_pci_rca": -0.14125579516060005
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2024,
+        "total_export_usd": 131106268913.0,
+        "n_rca_ge_1": 191,
+        "mean_pci_rca": -0.07950051429391716
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2015,
+        "total_export_usd": 394795689814.0,
+        "n_rca_ge_1": 169,
+        "mean_pci_rca": 0.38510288602938786
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2016,
+        "total_export_usd": 380530768283.0,
+        "n_rca_ge_1": 174,
+        "mean_pci_rca": 0.42262299140375303
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2017,
+        "total_export_usd": 428760479368.0,
+        "n_rca_ge_1": 173,
+        "mean_pci_rca": 0.40399043750320196
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2018,
+        "total_export_usd": 497810011694.0,
+        "n_rca_ge_1": 172,
+        "mean_pci_rca": 0.4904187893626022
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2019,
+        "total_export_usd": 499400165420.0,
+        "n_rca_ge_1": 169,
+        "mean_pci_rca": 0.4937499507260001
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2020,
+        "total_export_usd": 480711497008.0,
+        "n_rca_ge_1": 159,
+        "mean_pci_rca": 0.4766124375220775
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2021,
+        "total_export_usd": 601352144116.0,
+        "n_rca_ge_1": 150,
+        "mean_pci_rca": 0.46352098873078407
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2022,
+        "total_export_usd": 692310872809.0,
+        "n_rca_ge_1": 146,
+        "mean_pci_rca": 0.5060275487700925
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2023,
+        "total_export_usd": 672857693862.0,
+        "n_rca_ge_1": 156,
+        "mean_pci_rca": 0.46019209679591483
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2024,
+        "total_export_usd": 734933334269.0,
+        "n_rca_ge_1": 152,
+        "mean_pci_rca": 0.44093174996175316
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2015,
+        "total_export_usd": 273005776369.0,
+        "n_rca_ge_1": 326,
+        "mean_pci_rca": 0.024354619860616832
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2016,
+        "total_export_usd": 281290750470.0,
+        "n_rca_ge_1": 329,
+        "mean_pci_rca": 0.05551661913211743
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2017,
+        "total_export_usd": 308090517872.0,
+        "n_rca_ge_1": 325,
+        "mean_pci_rca": 0.04665232373005311
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2018,
+        "total_export_usd": 329775220763.0,
+        "n_rca_ge_1": 323,
+        "mean_pci_rca": 0.04742809811813169
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2019,
+        "total_export_usd": 330065930062.0,
+        "n_rca_ge_1": 328,
+        "mean_pci_rca": 0.03448372441604128
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2020,
+        "total_export_usd": 264588222979.0,
+        "n_rca_ge_1": 314,
+        "mean_pci_rca": 0.011433344769941988
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2021,
+        "total_export_usd": 300066863026.0,
+        "n_rca_ge_1": 324,
+        "mean_pci_rca": 0.03117095669364753
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2022,
+        "total_export_usd": 333373262371.0,
+        "n_rca_ge_1": 331,
+        "mean_pci_rca": 0.0131248312410542
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2023,
+        "total_export_usd": 346528840496.0,
+        "n_rca_ge_1": 319,
+        "mean_pci_rca": -0.01567664648029293
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2024,
+        "total_export_usd": 370689329921.0,
+        "n_rca_ge_1": 294,
+        "mean_pci_rca": -0.0042410540840679255
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2015,
+        "total_export_usd": 2084769302405.0,
+        "n_rca_ge_1": 457,
+        "mean_pci_rca": 0.2853588248736157
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2016,
+        "total_export_usd": 2037257905833.0,
+        "n_rca_ge_1": 436,
+        "mean_pci_rca": 0.27059649954856246
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2017,
+        "total_export_usd": 2162144044477.0,
+        "n_rca_ge_1": 435,
+        "mean_pci_rca": 0.26268132495057067
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2018,
+        "total_export_usd": 2302192474162.0,
+        "n_rca_ge_1": 424,
+        "mean_pci_rca": 0.24342437966609182
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2019,
+        "total_export_usd": 2303438653792.0,
+        "n_rca_ge_1": 413,
+        "mean_pci_rca": 0.26840614422425374
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2020,
+        "total_export_usd": 2001171307122.0,
+        "n_rca_ge_1": 410,
+        "mean_pci_rca": 0.28294028865690113
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2021,
+        "total_export_usd": 2395965105678.0,
+        "n_rca_ge_1": 388,
+        "mean_pci_rca": 0.25370790661110637
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2022,
+        "total_export_usd": 2821460395519.0,
+        "n_rca_ge_1": 383,
+        "mean_pci_rca": 0.3101159226108556
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2023,
+        "total_export_usd": 2831778279606.0,
+        "n_rca_ge_1": 384,
+        "mean_pci_rca": 0.2820026750010634
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2024,
+        "total_export_usd": 2984115360331.0,
+        "n_rca_ge_1": 375,
+        "mean_pci_rca": 0.2262680499568121
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2015,
+        "total_export_usd": 180637983848.0,
+        "n_rca_ge_1": 258,
+        "mean_pci_rca": -0.46858403386751135
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2016,
+        "total_export_usd": 198859791584.0,
+        "n_rca_ge_1": 260,
+        "mean_pci_rca": -0.46788108400890965
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2017,
+        "total_export_usd": 239209466620.0,
+        "n_rca_ge_1": 256,
+        "mean_pci_rca": -0.4068656798978295
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2018,
+        "total_export_usd": 270224653825.0,
+        "n_rca_ge_1": 262,
+        "mean_pci_rca": -0.41872344978481496
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2019,
+        "total_export_usd": 294046071471.0,
+        "n_rca_ge_1": 263,
+        "mean_pci_rca": -0.4000139374795531
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2020,
+        "total_export_usd": 309192017709.0,
+        "n_rca_ge_1": 257,
+        "mean_pci_rca": -0.3150090831759769
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2021,
+        "total_export_usd": 364917785787.0,
+        "n_rca_ge_1": 269,
+        "mean_pci_rca": -0.28256161270765306
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2022,
+        "total_export_usd": 410460674460.0,
+        "n_rca_ge_1": 275,
+        "mean_pci_rca": -0.3028346178666048
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2023,
+        "total_export_usd": 406827577438.0,
+        "n_rca_ge_1": 285,
+        "mean_pci_rca": -0.2342234938681375
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2024,
+        "total_export_usd": 445174198346.0,
+        "n_rca_ge_1": 239,
+        "mean_pci_rca": -0.16045878307973382
+      }
+    ],
+    "vietfin_sectors": [
+      {
+        "sector": NaN,
+        "industry": NaN,
+        "n_listed": 1970,
+        "exchanges": "HNX,HOSE,UPCOM"
+      }
+    ],
+    "intl_benchmarks": [
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2015,
+        "total_export_usd": 2454684876084.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 535,
+        "mean_cog_non_rca": 0.043942875197949,
+        "weighted_pci_rca": 0.2516935972771966
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2016,
+        "total_export_usd": 2311582534786.0,
+        "n_products_exported": 1246,
+        "n_rca_ge_1": 518,
+        "mean_cog_non_rca": 0.0518819298088674,
+        "weighted_pci_rca": 0.2180864205512954
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2017,
+        "total_export_usd": 2481661347223.0,
+        "n_products_exported": 1243,
+        "n_rca_ge_1": 527,
+        "mean_cog_non_rca": 0.0342088773667132,
+        "weighted_pci_rca": 0.2936080658183851
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2018,
+        "total_export_usd": 2694685765050.0,
+        "n_products_exported": 1244,
+        "n_rca_ge_1": 540,
+        "mean_cog_non_rca": 0.0314631784559686,
+        "weighted_pci_rca": 0.2920521872102431
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2019,
+        "total_export_usd": 2673012093177.0,
+        "n_products_exported": 1242,
+        "n_rca_ge_1": 543,
+        "mean_cog_non_rca": 0.026264674901404,
+        "weighted_pci_rca": 0.3425990109760095
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2020,
+        "total_export_usd": 2762455546773.0,
+        "n_products_exported": 1243,
+        "n_rca_ge_1": 524,
+        "mean_cog_non_rca": 0.0298803552362622,
+        "weighted_pci_rca": 0.3499211885227001
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2021,
+        "total_export_usd": 3465247682659.0,
+        "n_products_exported": 1242,
+        "n_rca_ge_1": 539,
+        "mean_cog_non_rca": 0.0013519704311697,
+        "weighted_pci_rca": 0.4912848708817695
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2022,
+        "total_export_usd": 3796648598390.0,
+        "n_products_exported": 1243,
+        "n_rca_ge_1": 591,
+        "mean_cog_non_rca": -0.0180046326192107,
+        "weighted_pci_rca": 0.3282327602459226
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2023,
+        "total_export_usd": 3535699410242.0,
+        "n_products_exported": 1242,
+        "n_rca_ge_1": 568,
+        "mean_cog_non_rca": -0.0162312096436255,
+        "weighted_pci_rca": 0.3513637598622057
+      },
+      {
+        "iso3": "CHN",
+        "countryName": "Trung Quốc",
+        "regionGroup": "Asia",
+        "year": 2024,
+        "total_export_usd": 3717554077825.0,
+        "n_products_exported": 1242,
+        "n_rca_ge_1": 561,
+        "mean_cog_non_rca": -0.0304161835197643,
+        "weighted_pci_rca": 0.3770662228192061
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2015,
+        "total_export_usd": 1478300664246.0,
+        "n_products_exported": 1243,
+        "n_rca_ge_1": 482,
+        "mean_cog_non_rca": -0.0888553767727499,
+        "weighted_pci_rca": 0.5708061201178761
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2016,
+        "total_export_usd": 1496349253490.0,
+        "n_products_exported": 1244,
+        "n_rca_ge_1": 489,
+        "mean_cog_non_rca": -0.0896334683516201,
+        "weighted_pci_rca": 0.5930925943448125
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2017,
+        "total_export_usd": 1639207691993.0,
+        "n_products_exported": 1244,
+        "n_rca_ge_1": 496,
+        "mean_cog_non_rca": -0.0916413225057774,
+        "weighted_pci_rca": 0.6163911629715716
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2018,
+        "total_export_usd": 1763094695477.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 491,
+        "mean_cog_non_rca": -0.0822560573086,
+        "weighted_pci_rca": 0.6100385124275548
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2019,
+        "total_export_usd": 1703077213097.0,
+        "n_products_exported": 1243,
+        "n_rca_ge_1": 501,
+        "mean_cog_non_rca": -0.0781630239569012,
+        "weighted_pci_rca": 0.6110662161171204
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2020,
+        "total_export_usd": 1584217749593.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 481,
+        "mean_cog_non_rca": -0.0779528841857894,
+        "weighted_pci_rca": 0.5975678403906747
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2021,
+        "total_export_usd": 1897251795001.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 500,
+        "mean_cog_non_rca": -0.0852677941893387,
+        "weighted_pci_rca": 0.5754207124334331
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2022,
+        "total_export_usd": 1938732538958.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 503,
+        "mean_cog_non_rca": -0.0859941492581029,
+        "weighted_pci_rca": 0.5909227873977578
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2023,
+        "total_export_usd": 1977282255587.0,
+        "n_products_exported": 1243,
+        "n_rca_ge_1": 484,
+        "mean_cog_non_rca": -0.0845418723230647,
+        "weighted_pci_rca": 0.6487525030835564
+      },
+      {
+        "iso3": "DEU",
+        "countryName": "Đức",
+        "regionGroup": "Global",
+        "year": 2024,
+        "total_export_usd": 1938903049637.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 499,
+        "mean_cog_non_rca": -0.0809246195927088,
+        "weighted_pci_rca": 0.6121970983251432
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2015,
+        "total_export_usd": 171095983800.0,
+        "n_products_exported": 1200,
+        "n_rca_ge_1": 270,
+        "mean_cog_non_rca": 0.2388575268532575,
+        "weighted_pci_rca": -1.278151263145157
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2016,
+        "total_export_usd": 166333852659.0,
+        "n_products_exported": 1185,
+        "n_rca_ge_1": 274,
+        "mean_cog_non_rca": 0.2482834917345675,
+        "weighted_pci_rca": -1.1587841184961427
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2017,
+        "total_export_usd": 191124852398.0,
+        "n_products_exported": 1188,
+        "n_rca_ge_1": 260,
+        "mean_cog_non_rca": 0.2322435385258751,
+        "weighted_pci_rca": -1.28724875386853
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2018,
+        "total_export_usd": 208356093373.0,
+        "n_products_exported": 1196,
+        "n_rca_ge_1": 261,
+        "mean_cog_non_rca": 0.2310507208687615,
+        "weighted_pci_rca": -1.13774905523027
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2019,
+        "total_export_usd": 198944117806.0,
+        "n_products_exported": 1198,
+        "n_rca_ge_1": 272,
+        "mean_cog_non_rca": 0.2381747299987551,
+        "weighted_pci_rca": -1.114713554647159
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2020,
+        "total_export_usd": 174118373783.0,
+        "n_products_exported": 1178,
+        "n_rca_ge_1": 266,
+        "mean_cog_non_rca": 0.2512897461045544,
+        "weighted_pci_rca": -1.2232092562630943
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2021,
+        "total_export_usd": 239746518550.0,
+        "n_products_exported": 1189,
+        "n_rca_ge_1": 249,
+        "mean_cog_non_rca": 0.235907543078079,
+        "weighted_pci_rca": -1.1443650621723729
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2022,
+        "total_export_usd": 314399156002.0,
+        "n_products_exported": 1194,
+        "n_rca_ge_1": 226,
+        "mean_cog_non_rca": 0.2266855345135084,
+        "weighted_pci_rca": -1.122519260919318
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2023,
+        "total_export_usd": 289965259827.0,
+        "n_products_exported": 1193,
+        "n_rca_ge_1": 233,
+        "mean_cog_non_rca": 0.2125420380895409,
+        "weighted_pci_rca": -1.1776786446571403
+      },
+      {
+        "iso3": "IDN",
+        "countryName": "Indonesia",
+        "regionGroup": "ASEAN",
+        "year": 2024,
+        "total_export_usd": 296388998048.0,
+        "n_products_exported": 1184,
+        "n_rca_ge_1": 248,
+        "mean_cog_non_rca": 0.1989833068460086,
+        "weighted_pci_rca": -1.2567058256123822
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2015,
+        "total_export_usd": 410685350641.0,
+        "n_products_exported": 1242,
+        "n_rca_ge_1": 373,
+        "mean_cog_non_rca": 0.2163713665972004,
+        "weighted_pci_rca": -0.8448844840852682
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2016,
+        "total_export_usd": 413036736525.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 373,
+        "mean_cog_non_rca": 0.2179029644582854,
+        "weighted_pci_rca": -0.7593487399032286
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2017,
+        "total_export_usd": 466045348538.0,
+        "n_products_exported": 1242,
+        "n_rca_ge_1": 372,
+        "mean_cog_non_rca": 0.2062274919756322,
+        "weighted_pci_rca": -0.7647117298857986
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2018,
+        "total_export_usd": 512626013553.0,
+        "n_products_exported": 1244,
+        "n_rca_ge_1": 377,
+        "mean_cog_non_rca": 0.1866134938720741,
+        "weighted_pci_rca": -0.6670752796183294
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2019,
+        "total_export_usd": 520304195334.0,
+        "n_products_exported": 1241,
+        "n_rca_ge_1": 378,
+        "mean_cog_non_rca": 0.1990677943646582,
+        "weighted_pci_rca": -0.6471308723790647
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2020,
+        "total_export_usd": 466800240406.0,
+        "n_products_exported": 1237,
+        "n_rca_ge_1": 388,
+        "mean_cog_non_rca": 0.1965067055529211,
+        "weighted_pci_rca": -0.652750285577486
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2021,
+        "total_export_usd": 617166389252.0,
+        "n_products_exported": 1242,
+        "n_rca_ge_1": 391,
+        "mean_cog_non_rca": 0.1921333174177305,
+        "weighted_pci_rca": -0.6938233744792404
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2022,
+        "total_export_usd": 736186617235.0,
+        "n_products_exported": 1237,
+        "n_rca_ge_1": 395,
+        "mean_cog_non_rca": 0.1852929622762277,
+        "weighted_pci_rca": -0.5766943845725148
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2023,
+        "total_export_usd": 747309714407.0,
+        "n_products_exported": 1240,
+        "n_rca_ge_1": 398,
+        "mean_cog_non_rca": 0.1723198474987324,
+        "weighted_pci_rca": -0.5946595937218817
+      },
+      {
+        "iso3": "IND",
+        "countryName": "Ấn Độ",
+        "regionGroup": "Asia",
+        "year": 2024,
+        "total_export_usd": 792084586546.0,
+        "n_products_exported": 1234,
+        "n_rca_ge_1": 407,
+        "mean_cog_non_rca": 0.1499934667834939,
+        "weighted_pci_rca": -0.5350720395946825
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2015,
+        "total_export_usd": 742848326516.0,
+        "n_products_exported": 1234,
+        "n_rca_ge_1": 342,
+        "mean_cog_non_rca": -0.0564411963378285,
+        "weighted_pci_rca": 0.7130029692204468
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2016,
+        "total_export_usd": 792192797155.0,
+        "n_products_exported": 1232,
+        "n_rca_ge_1": 334,
+        "mean_cog_non_rca": -0.0553266629941896,
+        "weighted_pci_rca": 0.7517254061969479
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2017,
+        "total_export_usd": 849339009340.0,
+        "n_products_exported": 1233,
+        "n_rca_ge_1": 337,
+        "mean_cog_non_rca": -0.0560947866274115,
+        "weighted_pci_rca": 0.7840258585221961
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2018,
+        "total_export_usd": 895073874657.0,
+        "n_products_exported": 1235,
+        "n_rca_ge_1": 337,
+        "mean_cog_non_rca": -0.056204768417184,
+        "weighted_pci_rca": 0.782363898723312
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2019,
+        "total_export_usd": 879559219920.0,
+        "n_products_exported": 1226,
+        "n_rca_ge_1": 341,
+        "mean_cog_non_rca": -0.0638865297093437,
+        "weighted_pci_rca": 0.8116701101294826
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2020,
+        "total_export_usd": 770788841086.0,
+        "n_products_exported": 1230,
+        "n_rca_ge_1": 336,
+        "mean_cog_non_rca": -0.0613389586510742,
+        "weighted_pci_rca": 0.78126546758959
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2021,
+        "total_export_usd": 881373916230.0,
+        "n_products_exported": 1235,
+        "n_rca_ge_1": 344,
+        "mean_cog_non_rca": -0.0641350064289855,
+        "weighted_pci_rca": 0.7959619521646132
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2022,
+        "total_export_usd": 847698531549.0,
+        "n_products_exported": 1231,
+        "n_rca_ge_1": 350,
+        "mean_cog_non_rca": -0.0705026950074494,
+        "weighted_pci_rca": 0.8083260598277195
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2023,
+        "total_export_usd": 882145260862.0,
+        "n_products_exported": 1232,
+        "n_rca_ge_1": 327,
+        "mean_cog_non_rca": -0.0556521943670536,
+        "weighted_pci_rca": 0.7847076349476115
+      },
+      {
+        "iso3": "JPN",
+        "countryName": "Nhật Bản",
+        "regionGroup": "Asia",
+        "year": 2024,
+        "total_export_usd": 863674965860.0,
+        "n_products_exported": 1231,
+        "n_rca_ge_1": 342,
+        "mean_cog_non_rca": -0.0555208427801337,
+        "weighted_pci_rca": 0.6217255312169326
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2015,
+        "total_export_usd": 611315541507.0,
+        "n_products_exported": 1229,
+        "n_rca_ge_1": 234,
+        "mean_cog_non_rca": 0.0525729438508474,
+        "weighted_pci_rca": 0.4939906609179199
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2016,
+        "total_export_usd": 581000931464.0,
+        "n_products_exported": 1227,
+        "n_rca_ge_1": 247,
+        "mean_cog_non_rca": 0.0388275921073027,
+        "weighted_pci_rca": 0.543527133208012
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2017,
+        "total_export_usd": 646331866977.0,
+        "n_products_exported": 1231,
+        "n_rca_ge_1": 236,
+        "mean_cog_non_rca": 0.0395865344268099,
+        "weighted_pci_rca": 0.5784499307161676
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2018,
+        "total_export_usd": 704363251428.0,
+        "n_products_exported": 1227,
+        "n_rca_ge_1": 235,
+        "mean_cog_non_rca": 0.0323043659107676,
+        "weighted_pci_rca": 0.6229739193811562
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2019,
+        "total_export_usd": 635572005014.0,
+        "n_products_exported": 1227,
+        "n_rca_ge_1": 257,
+        "mean_cog_non_rca": 0.0216396280830541,
+        "weighted_pci_rca": 0.6552028980245382
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2020,
+        "total_export_usd": 596531733659.0,
+        "n_products_exported": 1227,
+        "n_rca_ge_1": 242,
+        "mean_cog_non_rca": 0.0323663955514056,
+        "weighted_pci_rca": 0.6710797522060968
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2021,
+        "total_export_usd": 765933089670.0,
+        "n_products_exported": 1220,
+        "n_rca_ge_1": 231,
+        "mean_cog_non_rca": 0.0319944769901976,
+        "weighted_pci_rca": 0.6976673484865534
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2022,
+        "total_export_usd": 804784226834.0,
+        "n_products_exported": 1225,
+        "n_rca_ge_1": 236,
+        "mean_cog_non_rca": 0.0195714088748203,
+        "weighted_pci_rca": 0.6316386719688826
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2023,
+        "total_export_usd": 772958903426.0,
+        "n_products_exported": 1218,
+        "n_rca_ge_1": 253,
+        "mean_cog_non_rca": 0.0155624806862068,
+        "weighted_pci_rca": 0.5989282200923471
+      },
+      {
+        "iso3": "KOR",
+        "countryName": "Hàn Quốc",
+        "regionGroup": "Asia",
+        "year": 2024,
+        "total_export_usd": 821650825796.0,
+        "n_products_exported": 1217,
+        "n_rca_ge_1": 243,
+        "mean_cog_non_rca": 0.0115658934496797,
+        "weighted_pci_rca": 0.6580450860810558
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2015,
+        "total_export_usd": 394747309091.0,
+        "n_products_exported": 1195,
+        "n_rca_ge_1": 198,
+        "mean_cog_non_rca": 0.1372951438387404,
+        "weighted_pci_rca": 0.2029162323185444
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2016,
+        "total_export_usd": 391349441177.0,
+        "n_products_exported": 1193,
+        "n_rca_ge_1": 195,
+        "mean_cog_non_rca": 0.1515502373885057,
+        "weighted_pci_rca": 0.1497991191950566
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2017,
+        "total_export_usd": 424981263677.0,
+        "n_products_exported": 1203,
+        "n_rca_ge_1": 188,
+        "mean_cog_non_rca": 0.1493520686835434,
+        "weighted_pci_rca": 0.2174818884942948
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2018,
+        "total_export_usd": 466409967216.0,
+        "n_products_exported": 1199,
+        "n_rca_ge_1": 198,
+        "mean_cog_non_rca": 0.149960771782358,
+        "weighted_pci_rca": 0.4472537994073423
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2019,
+        "total_export_usd": 481350672518.0,
+        "n_products_exported": 1199,
+        "n_rca_ge_1": 187,
+        "mean_cog_non_rca": 0.146228865950286,
+        "weighted_pci_rca": 0.4705758015091542
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2020,
+        "total_export_usd": 424773929608.0,
+        "n_products_exported": 1198,
+        "n_rca_ge_1": 189,
+        "mean_cog_non_rca": 0.1505608173088398,
+        "weighted_pci_rca": 0.4229113546834731
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2021,
+        "total_export_usd": 487554422536.0,
+        "n_products_exported": 1195,
+        "n_rca_ge_1": 196,
+        "mean_cog_non_rca": 0.145366677100158,
+        "weighted_pci_rca": 0.3778433501136893
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2022,
+        "total_export_usd": 552082701737.0,
+        "n_products_exported": 1204,
+        "n_rca_ge_1": 205,
+        "mean_cog_non_rca": 0.141614583182677,
+        "weighted_pci_rca": 0.4015547391222153
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2023,
+        "total_export_usd": 597185002882.0,
+        "n_products_exported": 1200,
+        "n_rca_ge_1": 189,
+        "mean_cog_non_rca": 0.1288874073860305,
+        "weighted_pci_rca": 0.4299209599893417
+      },
+      {
+        "iso3": "MEX",
+        "countryName": "Mexico",
+        "regionGroup": "Global",
+        "year": 2024,
+        "total_export_usd": 637801989202.0,
+        "n_products_exported": 1201,
+        "n_rca_ge_1": 185,
+        "mean_cog_non_rca": 0.1057709687546952,
+        "weighted_pci_rca": 0.4353781160476217
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2015,
+        "total_export_usd": 262261864351.0,
+        "n_products_exported": 1225,
+        "n_rca_ge_1": 257,
+        "mean_cog_non_rca": 0.1261627332332723,
+        "weighted_pci_rca": -0.2970516363724605
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2016,
+        "total_export_usd": 253104042097.0,
+        "n_products_exported": 1220,
+        "n_rca_ge_1": 258,
+        "mean_cog_non_rca": 0.1337379062525993,
+        "weighted_pci_rca": -0.2992555201277829
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2017,
+        "total_export_usd": 281561584265.0,
+        "n_products_exported": 1225,
+        "n_rca_ge_1": 242,
+        "mean_cog_non_rca": 0.125841999771012,
+        "weighted_pci_rca": -0.2094119929877551
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2018,
+        "total_export_usd": 315625135537.0,
+        "n_products_exported": 1224,
+        "n_rca_ge_1": 240,
+        "mean_cog_non_rca": 0.11930746638266,
+        "weighted_pci_rca": -0.1218354637164008
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2019,
+        "total_export_usd": 314550781731.0,
+        "n_products_exported": 1224,
+        "n_rca_ge_1": 250,
+        "mean_cog_non_rca": 0.1155836987461581,
+        "weighted_pci_rca": -0.0838825314107116
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2020,
+        "total_export_usd": 289163320531.0,
+        "n_products_exported": 1214,
+        "n_rca_ge_1": 213,
+        "mean_cog_non_rca": 0.1179657833010088,
+        "weighted_pci_rca": -0.0817519572968647
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2021,
+        "total_export_usd": 364948892493.0,
+        "n_products_exported": 1218,
+        "n_rca_ge_1": 226,
+        "mean_cog_non_rca": 0.1069190565313181,
+        "weighted_pci_rca": -0.1874977832943216
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2022,
+        "total_export_usd": 424586994797.0,
+        "n_products_exported": 1216,
+        "n_rca_ge_1": 208,
+        "mean_cog_non_rca": 0.1087407632041812,
+        "weighted_pci_rca": -0.1112003838698599
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2023,
+        "total_export_usd": 397564268369.0,
+        "n_products_exported": 1222,
+        "n_rca_ge_1": 224,
+        "mean_cog_non_rca": 0.1171541893199605,
+        "weighted_pci_rca": -0.1057550381496313
+      },
+      {
+        "iso3": "MYS",
+        "countryName": "Malaysia",
+        "regionGroup": "ASEAN",
+        "year": 2024,
+        "total_export_usd": 415915312804.0,
+        "n_products_exported": 1214,
+        "n_rca_ge_1": 218,
+        "mean_cog_non_rca": 0.1076388998200588,
+        "weighted_pci_rca": -0.0519229893175374
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2015,
+        "total_export_usd": 93038687677.0,
+        "n_products_exported": 1115,
+        "n_rca_ge_1": 195,
+        "mean_cog_non_rca": 0.1718087022240891,
+        "weighted_pci_rca": 0.1405861533145471
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2016,
+        "total_export_usd": 93209410371.0,
+        "n_products_exported": 1091,
+        "n_rca_ge_1": 188,
+        "mean_cog_non_rca": 0.1760209069425115,
+        "weighted_pci_rca": 0.1552265895114294
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2017,
+        "total_export_usd": 109003138906.0,
+        "n_products_exported": 1100,
+        "n_rca_ge_1": 189,
+        "mean_cog_non_rca": 0.1593250669986346,
+        "weighted_pci_rca": 0.2240958138296507
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2018,
+        "total_export_usd": 114125242230.0,
+        "n_products_exported": 1114,
+        "n_rca_ge_1": 186,
+        "mean_cog_non_rca": 0.1603894781819789,
+        "weighted_pci_rca": 0.1892107226397675
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2019,
+        "total_export_usd": 117730926792.0,
+        "n_products_exported": 1108,
+        "n_rca_ge_1": 175,
+        "mean_cog_non_rca": 0.1643492459923295,
+        "weighted_pci_rca": 0.2945937204570825
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2020,
+        "total_export_usd": 101385893359.0,
+        "n_products_exported": 1077,
+        "n_rca_ge_1": 171,
+        "mean_cog_non_rca": 0.1628116615590246,
+        "weighted_pci_rca": 0.3847692888311257
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2021,
+        "total_export_usd": 117951024748.0,
+        "n_products_exported": 1076,
+        "n_rca_ge_1": 183,
+        "mean_cog_non_rca": 0.1532645446404602,
+        "weighted_pci_rca": 0.2802038970985187
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2022,
+        "total_export_usd": 136747005516.0,
+        "n_products_exported": 1098,
+        "n_rca_ge_1": 182,
+        "mean_cog_non_rca": 0.1506026796595606,
+        "weighted_pci_rca": 0.0425303974437699
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2023,
+        "total_export_usd": 153282163103.0,
+        "n_products_exported": 1107,
+        "n_rca_ge_1": 170,
+        "mean_cog_non_rca": 0.1497992451384834,
+        "weighted_pci_rca": 0.4367088837993335
+      },
+      {
+        "iso3": "PHL",
+        "countryName": "Philippines",
+        "regionGroup": "ASEAN",
+        "year": 2024,
+        "total_export_usd": 131106268913.0,
+        "n_products_exported": 1078,
+        "n_rca_ge_1": 191,
+        "mean_cog_non_rca": 0.1205526727175748,
+        "weighted_pci_rca": 0.1941675851625627
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2015,
+        "total_export_usd": 394795689814.0,
+        "n_products_exported": 1230,
+        "n_rca_ge_1": 169,
+        "mean_cog_non_rca": 0.086652824548785,
+        "weighted_pci_rca": 0.3789451595973103
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2016,
+        "total_export_usd": 380530768283.0,
+        "n_products_exported": 1229,
+        "n_rca_ge_1": 174,
+        "mean_cog_non_rca": 0.0877768646946704,
+        "weighted_pci_rca": 0.4392407215161492
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2017,
+        "total_export_usd": 428760479368.0,
+        "n_products_exported": 1220,
+        "n_rca_ge_1": 173,
+        "mean_cog_non_rca": 0.0813929898958529,
+        "weighted_pci_rca": 0.431148049461418
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2018,
+        "total_export_usd": 497810011694.0,
+        "n_products_exported": 1219,
+        "n_rca_ge_1": 172,
+        "mean_cog_non_rca": 0.0708575874193791,
+        "weighted_pci_rca": 0.3835973822565086
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2019,
+        "total_export_usd": 499400165420.0,
+        "n_products_exported": 1217,
+        "n_rca_ge_1": 169,
+        "mean_cog_non_rca": 0.0737067520276879,
+        "weighted_pci_rca": 0.465745407197232
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2020,
+        "total_export_usd": 480711497008.0,
+        "n_products_exported": 1217,
+        "n_rca_ge_1": 159,
+        "mean_cog_non_rca": 0.0825784104033317,
+        "weighted_pci_rca": 0.4965189631804215
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2021,
+        "total_export_usd": 601352144116.0,
+        "n_products_exported": 1214,
+        "n_rca_ge_1": 150,
+        "mean_cog_non_rca": 0.0830641919672125,
+        "weighted_pci_rca": 0.6154116465583124
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2022,
+        "total_export_usd": 692310872809.0,
+        "n_products_exported": 1217,
+        "n_rca_ge_1": 146,
+        "mean_cog_non_rca": 0.0805380621374401,
+        "weighted_pci_rca": 0.5126728902145827
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2023,
+        "total_export_usd": 672857693862.0,
+        "n_products_exported": 1213,
+        "n_rca_ge_1": 156,
+        "mean_cog_non_rca": 0.0746905767046182,
+        "weighted_pci_rca": 0.5358014725880392
+      },
+      {
+        "iso3": "SGP",
+        "countryName": "Singapore",
+        "regionGroup": "ASEAN",
+        "year": 2024,
+        "total_export_usd": 734933334269.0,
+        "n_products_exported": 1220,
+        "n_rca_ge_1": 152,
+        "mean_cog_non_rca": 0.0639741391871534,
+        "weighted_pci_rca": 0.5308036819250921
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2015,
+        "total_export_usd": 273005776369.0,
+        "n_products_exported": 1226,
+        "n_rca_ge_1": 326,
+        "mean_cog_non_rca": 0.1226466096312322,
+        "weighted_pci_rca": -0.0074329519683736
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2016,
+        "total_export_usd": 281290750470.0,
+        "n_products_exported": 1225,
+        "n_rca_ge_1": 329,
+        "mean_cog_non_rca": 0.1224772048342857,
+        "weighted_pci_rca": -0.0712594157314383
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2017,
+        "total_export_usd": 308090517872.0,
+        "n_products_exported": 1228,
+        "n_rca_ge_1": 325,
+        "mean_cog_non_rca": 0.1164790820843886,
+        "weighted_pci_rca": 0.0224070515483492
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2018,
+        "total_export_usd": 329775220763.0,
+        "n_products_exported": 1229,
+        "n_rca_ge_1": 323,
+        "mean_cog_non_rca": 0.1173913383723144,
+        "weighted_pci_rca": 0.0682424323897455
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2019,
+        "total_export_usd": 330065930062.0,
+        "n_products_exported": 1229,
+        "n_rca_ge_1": 328,
+        "mean_cog_non_rca": 0.1209337870475877,
+        "weighted_pci_rca": -0.0848852134640736
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2020,
+        "total_export_usd": 264588222979.0,
+        "n_products_exported": 1226,
+        "n_rca_ge_1": 314,
+        "mean_cog_non_rca": 0.1300751247137297,
+        "weighted_pci_rca": -0.2429483756906637
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2021,
+        "total_export_usd": 300066863026.0,
+        "n_products_exported": 1233,
+        "n_rca_ge_1": 324,
+        "mean_cog_non_rca": 0.1184025357790481,
+        "weighted_pci_rca": -0.0282616708891907
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2022,
+        "total_export_usd": 333373262371.0,
+        "n_products_exported": 1229,
+        "n_rca_ge_1": 331,
+        "mean_cog_non_rca": 0.1125688670174532,
+        "weighted_pci_rca": -0.1106020619122091
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2023,
+        "total_export_usd": 346528840496.0,
+        "n_products_exported": 1231,
+        "n_rca_ge_1": 319,
+        "mean_cog_non_rca": 0.1234295815268403,
+        "weighted_pci_rca": 0.0468929659966971
+      },
+      {
+        "iso3": "THA",
+        "countryName": "Thái Lan",
+        "regionGroup": "ASEAN",
+        "year": 2024,
+        "total_export_usd": 370689329921.0,
+        "n_products_exported": 1228,
+        "n_rca_ge_1": 294,
+        "mean_cog_non_rca": 0.1054607966320444,
+        "weighted_pci_rca": -0.0699893191897683
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2015,
+        "total_export_usd": 2084769302405.0,
+        "n_products_exported": 1246,
+        "n_rca_ge_1": 457,
+        "mean_cog_non_rca": 0.0040759728475414,
+        "weighted_pci_rca": 0.2301534890282485
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2016,
+        "total_export_usd": 2037257905833.0,
+        "n_products_exported": 1246,
+        "n_rca_ge_1": 436,
+        "mean_cog_non_rca": 0.0191683419723759,
+        "weighted_pci_rca": 0.2142657172369878
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2017,
+        "total_export_usd": 2162144044477.0,
+        "n_products_exported": 1246,
+        "n_rca_ge_1": 435,
+        "mean_cog_non_rca": 0.0198017066958153,
+        "weighted_pci_rca": 0.108733986633507
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2018,
+        "total_export_usd": 2302192474162.0,
+        "n_products_exported": 1247,
+        "n_rca_ge_1": 424,
+        "mean_cog_non_rca": 0.0289467917096943,
+        "weighted_pci_rca": 0.0542138821993715
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2019,
+        "total_export_usd": 2303438653792.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 413,
+        "mean_cog_non_rca": 0.0256190637273429,
+        "weighted_pci_rca": 0.0685836368079222
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2020,
+        "total_export_usd": 2001171307122.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 410,
+        "mean_cog_non_rca": 0.0203785406276774,
+        "weighted_pci_rca": -0.0481414739218528
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2021,
+        "total_export_usd": 2395965105678.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 388,
+        "mean_cog_non_rca": 0.036434408115463,
+        "weighted_pci_rca": -0.1668153350000598
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2022,
+        "total_export_usd": 2821460395519.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 383,
+        "mean_cog_non_rca": 0.0190610029091258,
+        "weighted_pci_rca": -0.3415930635605133
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2023,
+        "total_export_usd": 2831778279606.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 384,
+        "mean_cog_non_rca": 0.0195945009499766,
+        "weighted_pci_rca": -0.2967842677353339
+      },
+      {
+        "iso3": "USA",
+        "countryName": "Hoa Kỳ",
+        "regionGroup": "Global",
+        "year": 2024,
+        "total_export_usd": 2984115360331.0,
+        "n_products_exported": 1245,
+        "n_rca_ge_1": 375,
+        "mean_cog_non_rca": 0.0300244897862009,
+        "weighted_pci_rca": -0.3203684336867631
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2015,
+        "total_export_usd": 180637983848.0,
+        "n_products_exported": 1178,
+        "n_rca_ge_1": 258,
+        "mean_cog_non_rca": 0.2348607430218413,
+        "weighted_pci_rca": -0.521822629824154
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2016,
+        "total_export_usd": 198859791584.0,
+        "n_products_exported": 1175,
+        "n_rca_ge_1": 260,
+        "mean_cog_non_rca": 0.2441486273648265,
+        "weighted_pci_rca": -0.539502876192411
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2017,
+        "total_export_usd": 239209466620.0,
+        "n_products_exported": 1196,
+        "n_rca_ge_1": 256,
+        "mean_cog_non_rca": 0.2199179457306517,
+        "weighted_pci_rca": -0.3965395139058739
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2018,
+        "total_export_usd": 270224653825.0,
+        "n_products_exported": 1194,
+        "n_rca_ge_1": 262,
+        "mean_cog_non_rca": 0.2242001546373593,
+        "weighted_pci_rca": -0.4428181079018455
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2019,
+        "total_export_usd": 294046071471.0,
+        "n_products_exported": 1195,
+        "n_rca_ge_1": 263,
+        "mean_cog_non_rca": 0.2198875541436205,
+        "weighted_pci_rca": -0.2845409723182319
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2020,
+        "total_export_usd": 309192017709.0,
+        "n_products_exported": 1178,
+        "n_rca_ge_1": 257,
+        "mean_cog_non_rca": 0.2098097543233435,
+        "weighted_pci_rca": -0.2173131138257707
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2021,
+        "total_export_usd": 364917785787.0,
+        "n_products_exported": 1185,
+        "n_rca_ge_1": 269,
+        "mean_cog_non_rca": 0.1997712980629783,
+        "weighted_pci_rca": -0.1863129503800335
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2022,
+        "total_export_usd": 410460674460.0,
+        "n_products_exported": 1197,
+        "n_rca_ge_1": 275,
+        "mean_cog_non_rca": 0.1999628154975051,
+        "weighted_pci_rca": -0.1427537121596612
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2023,
+        "total_export_usd": 406827577438.0,
+        "n_products_exported": 1201,
+        "n_rca_ge_1": 285,
+        "mean_cog_non_rca": 0.1760930058495798,
+        "weighted_pci_rca": -0.1304150837713249
+      },
+      {
+        "iso3": "VNM",
+        "countryName": "Việt Nam",
+        "regionGroup": "Target",
+        "year": 2024,
+        "total_export_usd": 445174198346.0,
+        "n_products_exported": 1161,
+        "n_rca_ge_1": 239,
+        "mean_cog_non_rca": 0.137139825647723,
+        "weighted_pci_rca": 0.3737241925320325
+      }
+    ]
+  }
+}
