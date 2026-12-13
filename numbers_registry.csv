@@ -37,7 +37,7 @@ gmm_k3_bic,8074.57,BIC,data/processed/ml/ml_clustering_comparison.csv,2026-12-13
 gmm_k3_sil,0.3021,score,data/processed/ml/ml_clustering_comparison.csv,2026-12-13,Silhouette at k=3
 gmm_k4_sil,0.3382,score,data/processed/ml/ml_clustering_comparison.csv,2026-12-13,Maximum Silhouette at k=4
 shap_cog_mean,0.1633,SHAP,data/processed/ml/shap_cluster_summary.csv,2026-12-13,Top SHAP feature for clusters
-ves_obs_total_20261214,5482723,firm-years,data/processed/02_extract_ves_agg.log,2026-12-14,"Sum n_obs before aggregation, excl 2020"
+ves_obs_total_20261214,5481198,firm-years,data/processed/ves_industry_region_year.csv,2026-12-14,"Sum n_firms, 4059 rows (analysis sample). Raw pre-aggregation total 5482723 (02_extract_ves_agg.log); gap 1525 rows dropped by !is.na(vsic2) & !is.na(region)"
 vietfin_match_unmatched,1491,firms,data/processed/03b_vietfin_vsic_crosswalk.log,2026-12-14,"MST-matched to VES, out of 1970 listed firms"
 vietfin_match_pct_valid_mst,97.83,pct,data/processed/03b_vietfin_vsic_crosswalk.log,2026-12-14,1491/1524 firms with valid 10-digit MST
 vietfin_ratio_cells_k3,396,cells,data/processed/vietfin_vsic2_year.csv,2026-12-14,VSIC-2 x year cells after k>=3 filter
