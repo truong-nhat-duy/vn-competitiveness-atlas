@@ -6,6 +6,8 @@
 
 Interactive Dashboard: **[https://truong-nhat-duy.github.io/vn-competitiveness-atlas/](https://truong-nhat-duy.github.io/vn-competitiveness-atlas/)**  
 Full Academic Paper: **[https://truong-nhat-duy.github.io/vn-competitiveness-atlas/paper.html](https://truong-nhat-duy.github.io/vn-competitiveness-atlas/paper.html)**  
+
+<sub>Tài liệu công bố trên GitHub Pages: `paper.html` là trang Toàn văn bài báo; trực tiếp dashboard tại `/web/index.html` (trang gốc `/`) để nội dung đọc được trên GitHub.</sub>
 Detailed Research Design & Econometric Specification: **[PROJECT_PROPOSAL.md](PROJECT_PROPOSAL.md)**  
 Literature Review & Theoretical Synthesis: **[LITERATURE_REVIEW.md](LITERATURE_REVIEW.md)**
 
