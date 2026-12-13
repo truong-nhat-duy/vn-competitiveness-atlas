@@ -37,10 +37,10 @@
   <div class="wrap reader">
     <article>
       <div class="banner">
-        <strong class="vi-only">Bản thảo nghiên cứu (Working Paper) — cập nhật 13/12/2026.</strong>
-        <strong class="en-only">Working Paper — revised 13 December 2026.</strong>
-        <span class="vi-only">Mọi con số đều truy ngược được về tệp kết quả của lần chạy ngày 13/12/2026 và được đối chiếu qua <code>numbers_registry.csv</code>. Các hệ số là <em>liên hệ có điều kiện</em>, không phải hiệu ứng nhân quả.</span>
-        <span class="en-only">Every figure traces to outputs from the 2026-12-13 run and is cross-checked against <code>numbers_registry.csv</code>. Estimates are <em>conditional associations</em>, not causal effects.</span>
+        <strong class="vi-only">Bản thảo nghiên cứu (Working Paper) — cập nhật 14/12/2026.</strong>
+        <strong class="en-only">Working Paper — revised 14 December 2026.</strong>
+        <span class="vi-only">Mọi con số đều truy ngược được về tệp kết quả của lần chạy ngày 14/12/2026 và được đối chiếu qua <code>numbers_registry.csv</code>. Các hệ số là <em>liên hệ có điều kiện</em>, không phải hiệu ứng nhân quả.</span>
+        <span class="en-only">Every figure traces to outputs from the 2026-12-14 run and is cross-checked against <code>numbers_registry.csv</code>. Estimates are <em>conditional associations</em>, not causal effects.</span>
       </div>
 
       <h1 class="vi-only">Định vị Năng lực Cạnh tranh Ngành, Sản phẩm và Vùng Kinh tế của Việt Nam (2015–2024): Không gian Sản phẩm, Nền tảng Doanh nghiệp và Nâng cấp Chuỗi Giá trị</h1>
@@ -227,7 +227,38 @@
           <figcaption><strong>Hình 4.</strong> <span class="vi-only">Phân bổ doanh nghiệp và tỷ trọng FDI theo sáu vùng kinh tế (VES).</span><span class="en-only">Firm counts and FDI share across six economic regions (VES).</span></figcaption>
         </figure>
 
-        <h3><span class="vi-only">4.3. Phân cụm không giám sát</span><span class="en-only">4.3. Unsupervised clustering</span></h3>
+        
+        <h3><span class="vi-only">4.3. Mô hình đa tầng: Năng lực tài chính doanh nghiệp niêm yết (Vietfin)</span><span class="en-only">4.3. Multilevel Model: Financial Ratios of Listed Domestic Firms (Vietfin)</span></h3>
+        <p class="vi-only">Bằng cách ghép nối <strong>1.491/1.970</strong> doanh nghiệp niêm yết theo Mã số thuế (MST) và phân loại mã ngành VSIC-2, nghiên cứu bổ sung ba tỷ số tài chính trung vị ngành—ROA, biên lợi nhuận gộp và nợ/vốn chủ sở hữu—vào mô hình đa dạng hóa không gian sản phẩm ($N = 1.488$ quan sát ghép nối trên 32 cụm HS2). Kết quả kiểm định Wald đồng thời ($F = 0{,}180$, $p = 0{,}9101$) cho thấy ba tỷ số tài chính <strong>không</strong> có ý nghĩa thống kê ở các mức chuẩn (ROA: $p = 0{,}526$; Biên LN gộp: $p = 0{,}937$; Nợ/VCSH: $p = 0{,}747$).</p>
+        <p class="en-only">By matching <strong>1,491 / 1,970</strong> listed firms via tax IDs to VSIC-2 sector codes, we incorporate three sector-median financial ratios—ROA, gross margin, and debt-to-equity—into the product-space model ($N = 1,488$ matched observations across 32 HS2 clusters). A joint Wald test ($F = 0.180$, $p = 0.9101$) confirms that these financial metrics are <strong>not</strong> statistically significant (ROA: $p = 0.526$; Gross margin: $p = 0.937$; Debt/Equity: $p = 0.747$).</p>
+        <p class="vi-only">Phân tích công suất cho thấy ngưỡng phát hiện tối thiểu (MDE) ở công suất 80% và mức ý nghĩa 5% là $	ext{MDE}_{	ext{ROA}} = 1{,}92$, $	ext{MDE}_{	ext{GrossMargin}} = 1{,}90$, và $	ext{MDE}_{	ext{D/E}} = 0{,}059$. Do MDE của ROA gấp khoảng 122 lần độ lệch chuẩn mẫu ($0{,}0157$), kết quả này phản ánh mẫu niêm yết chưa đủ công suất để phát hiện các mối liên hệ quy mô nhỏ, thay vì bác bỏ vai trò tài chính nội địa.</p>
+        <p class="en-only">Power analysis indicates minimum detectable effect sizes (MDE at 80% power, 5% alpha) of $\text{MDE}_{\text{ROA}} = 1.92$, $\text{MDE}_{\text{GrossMargin}} = 1.90$, and $\text{MDE}_{\text{D/E}} = 0.059$. Because the MDE for ROA is roughly 12 times the sample standard deviation ($0.0157$), non-significance reflects low statistical power in the listed sub-sample rather than proof of zero effect.</p>
+
+        <div class="card scroll">
+          <h4><span class="vi-only">Bảng 3b. Mô hình 3 — Đa tầng bổ sung chỉ số tài chính Vietfin (N = 1.488)</span><span class="en-only">Table 3b. Model 3 — Multilevel Model with Vietfin Financial Ratios (N = 1,488)</span></h4>
+          <table class="data-table">
+            <thead><tr>
+              <th><span class="vi-only">Biến giải thích</span><span class="en-only">Regressor</span></th>
+              <th><span class="vi-only">Hệ số</span><span class="en-only">Coefficient</span></th>
+              <th>SE</th><th>t</th><th>p</th>
+              <th><span class="vi-only">Mức ý nghĩa</span><span class="en-only">Significance</span></th>
+            </tr></thead>
+            <tbody>
+              <tr><td><code>density</code><br><span class="desc"><span class="vi-only">Mật độ năng lực liên quan</span><span class="en-only">Relatedness density</span></span></td><td class="num">+0,8875</td><td class="num">0,3336</td><td class="num">2,66</td><td class="num">0,0122</td><td><span class="sig-hi">5%</span></td></tr>
+              <tr><td><code>normalizedPci</code><br><span class="desc"><span class="vi-only">Độ phức tạp sản phẩm</span><span class="en-only">Product complexity</span></span></td><td class="num">+0,0398</td><td class="num">0,0128</td><td class="num">3,11</td><td class="num">0,0040</td><td><span class="sig-hi">1%</span></td></tr>
+              <tr><td><code>max_lq_region</code><br><span class="desc"><span class="vi-only">Kết tụ vùng cao nhất</span><span class="en-only">Peak regional agglomeration</span></span></td><td class="num">+0,0393</td><td class="num">0,0329</td><td class="num">1,20</td><td class="num">0,2404</td><td><span class="sig-no"><span class="vi-only">Không</span><span class="en-only">None</span></span></td></tr>
+              <tr><td><code>med_roa</code><br><span class="desc"><span class="vi-only">ROA trung vị ngành (%)</span><span class="en-only">Sector median ROA (%)</span></span></td><td class="num">+0,4388</td><td class="num">0,6850</td><td class="num">0,64</td><td class="num">0,5265</td><td><span class="sig-no"><span class="vi-only">Không</span><span class="en-only">None</span></span></td></tr>
+              <tr><td><code>med_gross_margin</code><br><span class="desc"><span class="vi-only">Biên LN gộp trung vị (%)</span><span class="en-only">Sector median gross margin (%)</span></span></td><td class="num">−0,0537</td><td class="num">0,6777</td><td class="num">−0,08</td><td class="num">0,9373</td><td><span class="sig-no"><span class="vi-only">Không</span><span class="en-only">None</span></span></td></tr>
+              <tr><td><code>med_debt_to_equity</code><br><span class="desc"><span class="vi-only">Nợ/VCSH trung vị (lần)</span><span class="en-only">Sector median debt-to-equity</span></span></td><td class="num">+0,0069</td><td class="num">0,0212</td><td class="num">0,33</td><td class="num">0,7470</td><td><span class="sig-no"><span class="vi-only">Không</span><span class="en-only">None</span></span></td></tr>
+            </tbody>
+          </table>
+          <p class="desc" style="margin-top:10px">
+            <span class="vi-only">Kiểm định Wald đồng thời 3 biến tài chính: F(3, 1446) = 0,180, p = 0,9101. Adj R² = 0,0578; Within R² = 0,0144. Nguồn: <code>model_vietfin_multilevel.csv</code>.</span>
+            <span class="en-only">Joint Wald test on 3 financial ratios: F(3, 1446) = 0.180, p = 0.9101. Adj R² = 0.0578; Within R² = 0.0144. Source: <code>model_vietfin_multilevel.csv</code>.</span>
+          </p>
+        </div>
+
+        <h3><span class="vi-only">4.4. Phân cụm không giám sát</span><span class="en-only">4.4. Unsupervised clustering</span></h3>
         <p class="vi-only">Trên 1.160 sản phẩm HS4 của năm 2024, DBSCAN loại 39 sản phẩm ngoại lai (3,4%) và Birch dựng 128 cụm con. Quét GMM cho kết quả không đồng thuận: BIC đạt cực tiểu tại <span class="eq">k = 3</span> (8.074,57) trong khi Silhouette đạt cực đại tại <span class="eq">k = 4</span> (0,3382 so với 0,3021 tại <span class="eq">k = 3</span>). Nghiên cứu báo cáo cả hai và chọn <span class="eq">k = 3</span> theo tiêu chí BIC cho phần phân loại cuối cùng, vì BIC phạt độ phức tạp mô hình một cách tường minh.</p>
         <p class="en-only">Across 1,160 HS4 products in 2024, DBSCAN flags 39 density outliers (3.4%) and Birch builds 128 subclusters. The GMM scan is not unanimous: BIC is minimised at <span class="eq">k = 3</span> (8,074.57) while the Silhouette score peaks at <span class="eq">k = 4</span> (0.3382 versus 0.3021 at <span class="eq">k = 3</span>). Both are reported; the final classification uses <span class="eq">k = 3</span> on the BIC criterion, since BIC penalises model complexity explicitly.</p>
 
@@ -236,7 +267,7 @@
           <figcaption><strong>Hình 5.</strong> <span class="vi-only">Quét số cụm GMM: BIC cực tiểu tại k = 3, Silhouette cực đại tại k = 4.</span><span class="en-only">GMM cluster scan: BIC minimised at k = 3, Silhouette maximised at k = 4.</span></figcaption>
         </figure>
 
-        <h3><span class="vi-only">4.4. Dự báo bằng học máy</span><span class="en-only">4.4. Machine-learning prediction</span></h3>
+        <h3><span class="vi-only">4.5. Dự báo bằng học máy</span><span class="en-only">4.5. Machine-learning prediction</span></h3>
         <p class="vi-only">Gradient Boosting cho kết quả tốt nhất nhưng khoảng cách giữa ba mô hình rất hẹp. Điểm cần nhấn mạnh: với tỷ lệ dương chỉ 5,11%, chỉ số ROC-AUC dễ gây lạc quan quá mức, trong khi PR-AUC 0,2719 mới phản ánh đúng khó khăn của bài toán mất cân bằng lớp.</p>
         <p class="en-only">Gradient Boosting performs best, but the three models are nearly indistinguishable. The key caveat: with a positive rate of only 5.11%, ROC-AUC flatters performance, whereas the 0.2719 PR-AUC reflects the true difficulty of this imbalanced problem.</p>
 
