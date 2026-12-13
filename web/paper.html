@@ -25,6 +25,7 @@
       <div class="ctrl">
         <button id="bvi" class="on" type="button">VI</button>
         <button id="ben" type="button">EN</button>
+        <button id="bimg" class="on" type="button" aria-label="Toggle images" title="Ẩn/Hiện hình ảnh / Hide/Show images">🖼️</button>
         <button id="bth" type="button" aria-label="theme">◐</button>
       </div>
     </div>
@@ -69,13 +70,40 @@
               <div class="fd-box good"><strong>Product Space & Complexity (Meso)</strong><br>Revealed Comparative Advantage (RCA) · PCI · Density · COG</div>
               <div class="fd-box warn"><strong>Cụm Ngành & Không gian Vùng (Spatial)</strong><br>Location Quotient (LQ) · 4 Vùng Kinh tế Trọng điểm (KEZ)</div>
             </div>
-            <div class="fd-arrow">↓ <em>tác động vi mô & sự lan tỏa năng suất</em></div>
+            <div class="fd-arrow">↓ <em>liên hệ vi mô &amp; năng suất vùng</em></div>
             <div class="fd-row">
               <div class="fd-box sub"><strong>Khối FDI (VES Census)</strong><br>Lắp ráp công nghệ cao, thâm dụng vốn/lao động</div>
               <div class="fd-h">↔</div>
               <div class="fd-box sub"><strong>DN Tư nhân Nội địa (Vietfin)</strong><br>Ràng buộc đòn bẩy, thanh khoản, liên kết Tier-1/2</div>
             </div>
           </div>
+        </figure>
+
+        <!-- HÌNH 2: MINH HỌA CỤM NGÀNH VÀ CHUỖI GIÁ TRỊ (GVC) -->
+        <figure class="paper-fig">
+          <img src="assets/figures/Gemini_Generated_Image_cva87gcva87gcva8 (6).png" alt="Minh họa Cụm ngành, Chuỗi giá trị và nâng cấp" loading="lazy">
+          <figcaption>
+            <strong>Hình 2.</strong> Minh họa Cụm ngành công nghiệp &amp; Chuỗi giá trị toàn cầu (GVC): vòng lặp từ lắp ráp gia công (Nhóm B) đến nâng cấp lên Nhóm C qua tích lũy năng lực sản phẩm.
+            <span class="source-credit">Minh họa do AI tạo (Gemini), chỉ dùng để trình bày trực quan, không phải dữ liệu đo.</span>
+          </figcaption>
+        </figure>
+
+        <!-- HÌNH 3: MINH HỌA KẾT TỤ VÙNG KINH TẾ -->
+        <figure class="paper-fig">
+          <img src="assets/figures/Gemini_Generated_Image_iks5psiks5psiks5 (10).png" alt="Minh họa Năng lực vùng và Kết tụ" loading="lazy">
+          <figcaption>
+            <strong>Hình 3.</strong> Minh họa Kết tụ ngành &amp; vùng kinh tế: 4 KEZ Việt Nam (Bắc Bộ – Miền Trung – Nam Bộ – ĐBSCL) với liên kết vi mô (VES) và tài chính doanh nghiệp niêm yết (Vietfin).
+            <span class="source-credit">Minh họa do AI tạo (Gemini), chỉ dùng để trình bày trực quan, không phải dữ liệu đo.</span>
+          </figcaption>
+        </figure>
+
+        <!-- HÌNH 4: MINH HỌA ĐỊNH VỊ NĂNG LỰC CẠNH TRANH -->
+        <figure class="paper-fig">
+          <img src="assets/pictures/Gemini_Generated_Image_iks5psiks5psiks5.png" alt="Năng lực cạnh tranh và không gian sản phẩm" loading="lazy">
+          <figcaption>
+            <strong>Hình 4.</strong> Minh họa Định vị năng lực cạnh tranh: nhánh sản phẩm RCA ≥ 1 và phức tạp hóa không gian sản phẩm theo năm.
+            <span class="source-credit">Minh họa do AI tạo (Gemini), chỉ dùng để trình bày trực quan, không phải dữ liệu đo.</span>
+          </figcaption>
         </figure>
       </section>
 
@@ -102,6 +130,8 @@
               <tr><td><strong>Năng suất lao động nội địa (\ln(Prod))</strong></td><td>+0.0018</td><td>0.0103</td><td>0.17</td><td>0.8663</td><td>Không có ý nghĩa</td></tr>
             </tbody>
           </table>
+          <p class="vi-only" style="margin-top:10px;font-size:.9rem;color:var(--muted,#475569)"><strong>Lưu ý nhận dạng &amp; độ bền:</strong> Các hệ số phản ánh <em>liên hệ có điều kiện</em> ($N = 2.041$, FE: HS2 + Năm). Chỉ <code>density</code> và <code>normalizedPci</code> bền vững qua cả 5 kiểm định (bao gồm loại giai đoạn COVID 2020–2021 và FE Logit); <code>fdi_share</code> và <code>max_lq_region</code> mất ý nghĩa thống kê khi loại 2020–2021 ($N = 1.026$). Ở cấp vùng VES ($N = 3.040$), <code>ln_lq</code> có $\text{MDE} \approx 0.74$ log points ở công suất 80%. Danh sách dự báo Gradient Boosting ($\text{ROC-AUC} = 0.8394$) cần lọc kèm $\text{COG} &gt; 0$ để ưu tiên công nghệ cao thay vì nông–khoáng sản thô.</p>
+          <p class="en-only" style="margin-top:10px;font-size:.9rem;color:var(--muted,#475569)"><strong>Identification &amp; Robustness Note:</strong> Estimates represent <em>conditional associations</em> ($N = 2,041$, HS2 + Year FE). Only <code>density</code> and <code>normalizedPci</code> remain robust across all 5 checks (including excluding 2020–2021 and FE Logit); <code>fdi_share</code> and <code>max_lq_region</code> lose significance when excluding COVID years ($N = 1,026$). In the VES regional model ($N = 3,040$), <code>ln_lq</code> has $\text{MDE} \approx 0.74$ log points at 80% power. Gradient Boosting candidates ($\text{ROC-AUC} = 0.8394$) should be filtered by $\text{COG} &gt; 0$.</p>
         </div>
       </div>
       </section>

@@ -1,8 +1,9 @@
-// Theme & Language Controls (modeled after truong-nhat-duy.github.io academic sites)
+// Theme, Language & Image Visibility Controls
 const htmlEl = document.documentElement;
 const bvi = document.getElementById("bvi");
 const ben = document.getElementById("ben");
 const bth = document.getElementById("bth");
+const bimg = document.getElementById("bimg");
 
 function setLang(lang) {
   htmlEl.setAttribute("lang", lang);
@@ -19,6 +20,21 @@ bth?.addEventListener("click", () => {
   htmlEl.setAttribute("data-theme", next);
   try { localStorage.setItem("vca_theme", next); } catch {}
   applyChartTheme();
+});
+
+function setImageVisibility(show) {
+  document.body.classList.toggle("hide-images", !show);
+  bimg?.classList.toggle("on", show);
+  if (bimg) {
+    bimg.setAttribute("aria-label", show ? "Hide Images" : "Show Images");
+    bimg.title = show ? "Ẩn hình ảnh / Hide images" : "Hiện hình ảnh / Show images";
+  }
+  try { localStorage.setItem("vca_show_img", show ? "1" : "0"); } catch {}
+}
+
+bimg?.addEventListener("click", () => {
+  const isHidden = document.body.classList.contains("hide-images");
+  setImageVisibility(isHidden);
 });
 
 function isDarkTheme() {
@@ -66,7 +82,7 @@ bttEl?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smoo
 // Image Lightbox
 const imgDlg = document.getElementById("img-dlg");
 const dlgImg = document.getElementById("dlg-img");
-document.querySelectorAll(".gallery-grid img").forEach((img) => {
+document.querySelectorAll(".gallery-grid img, figure img, figure.paper-fig img").forEach((img) => {
   img.addEventListener("click", () => {
     if (imgDlg && dlgImg) {
       dlgImg.src = img.src;
@@ -80,6 +96,9 @@ try {
   if (savedLang === "en" || savedLang === "vi") setLang(savedLang);
   const savedTheme = localStorage.getItem("vca_theme");
   if (savedTheme === "dark" || savedTheme === "light") htmlEl.setAttribute("data-theme", savedTheme);
+  const savedImg = localStorage.getItem("vca_show_img");
+  if (savedImg === "0") setImageVisibility(false);
+  else setImageVisibility(true);
 } catch {}
 
 // Verified Static Data from 02. Trade_project (2015-2024)

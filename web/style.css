@@ -140,6 +140,8 @@ button, select {
 }
 button:hover { border-color: var(--acc); }
 button.on { background: var(--acc); color: #fff; border-color: var(--acc); }
+#bimg.on { background: var(--pos); border-color: var(--pos); }
+.gallery-grid figcaption .credit { display: block; font-size: 11px; font-style: italic; margin-top: 4px; }
 .ctrl { display: flex; gap: 6px; align-items: center; }
 
 .hero {
@@ -349,12 +351,22 @@ h3 { font-size: 16px; margin: 12px 0 8px; font-weight: 600; }
 .fd-arrow em { font-size: 12px; color: var(--mut); font-weight: normal; }
 .fd-h { font-size: 18px; color: var(--mut); align-self: center; }
 
-/* Gallery & Lightbox */
+/* Gallery & Lightbox & Paper Figures */
 .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 10px; }
-.gallery-grid figure { margin: 0; border: 1px solid var(--bd); border-radius: var(--radius); padding: 10px; background: var(--card); transition: transform 0.15s ease; }
-.gallery-grid figure:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
-.gallery-grid img { width: 100%; height: auto; border-radius: 8px; display: block; cursor: zoom-in; }
-.gallery-grid figcaption { font-size: 12.5px; color: var(--mut); margin-top: 8px; text-align: center; }
+.gallery-grid figure, figure.paper-fig { margin: 16px 0; border: 1px solid var(--bd); border-radius: var(--radius); padding: 12px; background: var(--card); transition: transform 0.15s ease, opacity 0.2s ease; }
+.gallery-grid figure:hover, figure.paper-fig:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+.gallery-grid img, figure.paper-fig img { width: 100%; height: auto; border-radius: 8px; display: block; cursor: zoom-in; }
+.gallery-grid figcaption, figure.paper-fig figcaption { font-size: 13px; color: var(--mut); margin-top: 10px; text-align: center; line-height: 1.45; }
+figure.paper-fig figcaption .source-credit { display: block; font-size: 11.5px; color: var(--mut); margin-top: 4px; font-style: italic; }
+figure.paper-fig figcaption .source-credit a { color: var(--acc); text-decoration: none; }
+figure.paper-fig figcaption .source-credit a:hover { text-decoration: underline; }
+
+/* Hide Images Toggle */
+body.hide-images .gallery-grid,
+body.hide-images figure.paper-fig,
+body.hide-images figure.card.diag {
+  display: none !important;
+}
 
 dialog#img-dlg {
   border: none;
