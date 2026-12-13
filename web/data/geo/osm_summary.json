@@ -1,0 +1,42 @@
+{
+  "note": "OSM la du lieu cong dong; so lieu dung de minh hoa, khong phai thong ke chinh thuc.",
+  "industrial_by_region6": {
+    "Southeast": {
+      "n": 775,
+      "km2": 389.78
+    },
+    "North Central & Central Coast": {
+      "n": 443,
+      "km2": 187.48
+    },
+    "Red River Delta": {
+      "n": 944,
+      "km2": 278.38
+    },
+    "ngoai ranh gioi": {
+      "n": 49,
+      "km2": 28.84
+    },
+    "Mekong River Delta": {
+      "n": 281,
+      "km2": 103.48
+    },
+    "Northern Midlands & Mountains": {
+      "n": 144,
+      "km2": 63.28
+    },
+    "Central Highlands": {
+      "n": 28,
+      "km2": 12.78
+    }
+  },
+  "counts": {
+    "industrial_polygons_all": 2664,
+    "industrial_polygons_kept": 700,
+    "industrial_km2_all": 1064.2,
+    "ports": 2,
+    "airports": 38,
+    "rail_ways": 2189,
+    "motorway_ways": 6952
+  }
+}

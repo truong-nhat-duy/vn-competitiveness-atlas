@@ -1609,10 +1609,794 @@
     ],
     "vietfin_sectors": [
       {
-        "sector": null,
-        "industry": null,
-        "n_listed": 1970,
-        "exchanges": "HNX,HOSE,UPCOM"
+        "vsic2": "01",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 19,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "01",
+        "sector_vi": "01 - Nông nghiệp & DV liên quan",
+        "sector_en": "01 - Crop & animal production",
+        "sector": "01 - Nông nghiệp & DV liên quan"
+      },
+      {
+        "vsic2": "04",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 1,
+        "exchanges": "UPCOM",
+        "vsic2_clean": "04",
+        "sector_vi": "Ngành 04",
+        "sector_en": "Sector 04",
+        "sector": "Ngành 04"
+      },
+      {
+        "vsic2": "05",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 8,
+        "exchanges": "HNX,UPCOM",
+        "vsic2_clean": "05",
+        "sector_vi": "05 - Khai thác than cứng & than non",
+        "sector_en": "05 - Mining of coal & lignite",
+        "sector": "05 - Khai thác than cứng & than non"
+      },
+      {
+        "vsic2": "06",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 1,
+        "exchanges": "HOSE",
+        "vsic2_clean": "06",
+        "sector_vi": "06 - Khai thác dầu thô & khí tự nhiên",
+        "sector_en": "06 - Extraction of crude petroleum & gas",
+        "sector": "06 - Khai thác dầu thô & khí tự nhiên"
+      },
+      {
+        "vsic2": "07",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 8,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "07",
+        "sector_vi": "07 - Khai thác quặng kim loại",
+        "sector_en": "07 - Mining of metal ores",
+        "sector": "07 - Khai thác quặng kim loại"
+      },
+      {
+        "vsic2": "08",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 12,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "08",
+        "sector_vi": "08 - Khai thác khoáng sản khác",
+        "sector_en": "08 - Other mining & quarrying",
+        "sector": "08 - Khai thác khoáng sản khác"
+      },
+      {
+        "vsic2": "09",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 2,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "09",
+        "sector_vi": "09 - Hoạt động dịch vụ hỗ trợ khai khoáng",
+        "sector_en": "09 - Mining support services",
+        "sector": "09 - Hoạt động dịch vụ hỗ trợ khai khoáng"
+      },
+      {
+        "vsic2": "10",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 71,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "10",
+        "sector_vi": "10 - Chế biến thực phẩm",
+        "sector_en": "10 - Manufacture of food products",
+        "sector": "10 - Chế biến thực phẩm"
+      },
+      {
+        "vsic2": "11",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 30,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "11",
+        "sector_vi": "11 - Sản xuất đồ uống",
+        "sector_en": "11 - Manufacture of beverages",
+        "sector": "11 - Sản xuất đồ uống"
+      },
+      {
+        "vsic2": "12",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 2,
+        "exchanges": "HNX,UPCOM",
+        "vsic2_clean": "12",
+        "sector_vi": "12 - Sản xuất sản phẩm thuốc lá",
+        "sector_en": "12 - Manufacture of tobacco products",
+        "sector": "12 - Sản xuất sản phẩm thuốc lá"
+      },
+      {
+        "vsic2": "13",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 18,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "13",
+        "sector_vi": "13 - Dệt",
+        "sector_en": "13 - Manufacture of textiles",
+        "sector": "13 - Dệt"
+      },
+      {
+        "vsic2": "14",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 24,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "14",
+        "sector_vi": "14 - Sản xuất trang phục",
+        "sector_en": "14 - Manufacture of wearing apparel",
+        "sector": "14 - Sản xuất trang phục"
+      },
+      {
+        "vsic2": "15",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 4,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "15",
+        "sector_vi": "15 - Sản xuất da & sản phẩm liên quan",
+        "sector_en": "15 - Leather & related products",
+        "sector": "15 - Sản xuất da & sản phẩm liên quan"
+      },
+      {
+        "vsic2": "16",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 7,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "16",
+        "sector_vi": "16 - Chế biến gỗ & sản phẩm từ gỗ",
+        "sector_en": "16 - Wood & cork products",
+        "sector": "16 - Chế biến gỗ & sản phẩm từ gỗ"
+      },
+      {
+        "vsic2": "17",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 13,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "17",
+        "sector_vi": "17 - Sản xuất giấy & sản phẩm từ giấy",
+        "sector_en": "17 - Paper & paper products",
+        "sector": "17 - Sản xuất giấy & sản phẩm từ giấy"
+      },
+      {
+        "vsic2": "18",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 6,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "18",
+        "sector_vi": "18 - In, sao chép bản ghi",
+        "sector_en": "18 - Printing & reproduction",
+        "sector": "18 - In, sao chép bản ghi"
+      },
+      {
+        "vsic2": "19",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 4,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "19",
+        "sector_vi": "19 - Than cốc & dầu mỏ tinh chế",
+        "sector_en": "19 - Coke & refined petroleum",
+        "sector": "19 - Than cốc & dầu mỏ tinh chế"
+      },
+      {
+        "vsic2": "20",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 34,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "20",
+        "sector_vi": "20 - Sản xuất hóa chất & sản phẩm hóa chất",
+        "sector_en": "20 - Chemicals & chemical products",
+        "sector": "20 - Sản xuất hóa chất & sản phẩm hóa chất"
+      },
+      {
+        "vsic2": "21",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 33,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "21",
+        "sector_vi": "21 - Sản xuất thuốc, hóa dược & dược liệu",
+        "sector_en": "21 - Pharmaceuticals",
+        "sector": "21 - Sản xuất thuốc, hóa dược & dược liệu"
+      },
+      {
+        "vsic2": "22",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 27,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "22",
+        "sector_vi": "22 - Sản xuất sản phẩm từ cao su & plastic",
+        "sector_en": "22 - Rubber & plastics products",
+        "sector": "22 - Sản xuất sản phẩm từ cao su & plastic"
+      },
+      {
+        "vsic2": "23",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 67,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "23",
+        "sector_vi": "23 - Sản xuất sản phẩm từ khoáng phi kim loại",
+        "sector_en": "23 - Non-metallic mineral products",
+        "sector": "23 - Sản xuất sản phẩm từ khoáng phi kim loại"
+      },
+      {
+        "vsic2": "24",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 14,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "24",
+        "sector_vi": "24 - Sản xuất kim loại",
+        "sector_en": "24 - Manufacture of basic metals",
+        "sector": "24 - Sản xuất kim loại"
+      },
+      {
+        "vsic2": "25",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 30,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "25",
+        "sector_vi": "25 - Sản xuất sản phẩm từ kim loại đúc sẵn",
+        "sector_en": "25 - Fabricated metal products",
+        "sector": "25 - Sản xuất sản phẩm từ kim loại đúc sẵn"
+      },
+      {
+        "vsic2": "26",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 6,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "26",
+        "sector_vi": "26 - Sản phẩm điện tử, máy vi tính & quang học",
+        "sector_en": "26 - Computer, electronic & optical",
+        "sector": "26 - Sản phẩm điện tử, máy vi tính & quang học"
+      },
+      {
+        "vsic2": "27",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 15,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "27",
+        "sector_vi": "27 - Sản xuất thiết bị điện",
+        "sector_en": "27 - Manufacture of electrical equipment",
+        "sector": "27 - Sản xuất thiết bị điện"
+      },
+      {
+        "vsic2": "28",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 4,
+        "exchanges": "HNX,UPCOM",
+        "vsic2_clean": "28",
+        "sector_vi": "28 - Sản xuất máy móc, thiết bị chưa phân vào đâu",
+        "sector_en": "28 - Machinery & equipment n.e.c.",
+        "sector": "28 - Sản xuất máy móc, thiết bị chưa phân vào đâu"
+      },
+      {
+        "vsic2": "29",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 5,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "29",
+        "sector_vi": "29 - Sản xuất xe có động cơ, rơ moóc",
+        "sector_en": "29 - Motor vehicles & trailers",
+        "sector": "29 - Sản xuất xe có động cơ, rơ moóc"
+      },
+      {
+        "vsic2": "30",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 5,
+        "exchanges": "UPCOM",
+        "vsic2_clean": "30",
+        "sector_vi": "30 - Sản xuất phương tiện vận tải khác",
+        "sector_en": "30 - Other transport equipment",
+        "sector": "30 - Sản xuất phương tiện vận tải khác"
+      },
+      {
+        "vsic2": "31",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 10,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "31",
+        "sector_vi": "31 - Sản xuất giường, tủ, bàn, ghế",
+        "sector_en": "31 - Manufacture of furniture",
+        "sector": "31 - Sản xuất giường, tủ, bàn, ghế"
+      },
+      {
+        "vsic2": "32",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 5,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "32",
+        "sector_vi": "32 - Công nghiệp chế biến, chế tạo khác",
+        "sector_en": "32 - Other manufacturing",
+        "sector": "32 - Công nghiệp chế biến, chế tạo khác"
+      },
+      {
+        "vsic2": "33",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 8,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "33",
+        "sector_vi": "33 - Sửa chữa, bảo dưỡng & lắp đặt máy móc",
+        "sector_en": "33 - Repair & installation of machinery",
+        "sector": "33 - Sửa chữa, bảo dưỡng & lắp đặt máy móc"
+      },
+      {
+        "vsic2": "35",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 54,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "35",
+        "sector_vi": "35 - Sản xuất & phân phối điện, khí đốt",
+        "sector_en": "35 - Electricity, gas, steam supply",
+        "sector": "35 - Sản xuất & phân phối điện, khí đốt"
+      },
+      {
+        "vsic2": "36",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 52,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "36",
+        "sector_vi": "36 - Khai thác, xử lý & cung cấp nước",
+        "sector_en": "36 - Water collection & supply",
+        "sector": "36 - Khai thác, xử lý & cung cấp nước"
+      },
+      {
+        "vsic2": "37",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 1,
+        "exchanges": "UPCOM",
+        "vsic2_clean": "37",
+        "sector_vi": "37 - Thoát nước & xử lý nước thải",
+        "sector_en": "37 - Sewerage",
+        "sector": "37 - Thoát nước & xử lý nước thải"
+      },
+      {
+        "vsic2": "38",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 27,
+        "exchanges": "UPCOM",
+        "vsic2_clean": "38",
+        "sector_vi": "38 - Thu gom, xử lý & tái chế phế liệu",
+        "sector_en": "38 - Waste collection & recovery",
+        "sector": "38 - Thu gom, xử lý & tái chế phế liệu"
+      },
+      {
+        "vsic2": "41",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 64,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "41",
+        "sector_vi": "41 - Xây dựng nhà các loại",
+        "sector_en": "41 - Construction of buildings",
+        "sector": "41 - Xây dựng nhà các loại"
+      },
+      {
+        "vsic2": "42",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 1,
+        "exchanges": "UPCOM",
+        "vsic2_clean": "42",
+        "sector_vi": "42 - Xây dựng công trình kỹ thuật dân dụng",
+        "sector_en": "42 - Civil engineering",
+        "sector": "42 - Xây dựng công trình kỹ thuật dân dụng"
+      },
+      {
+        "vsic2": "42",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 94,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "42",
+        "sector_vi": "42 - Xây dựng công trình kỹ thuật dân dụng",
+        "sector_en": "42 - Civil engineering",
+        "sector": "42 - Xây dựng công trình kỹ thuật dân dụng"
+      },
+      {
+        "vsic2": "43",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 2,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "43",
+        "sector_vi": "43 - Hoạt động xây dựng chuyên dụng",
+        "sector_en": "43 - Specialised construction",
+        "sector": "43 - Hoạt động xây dựng chuyên dụng"
+      },
+      {
+        "vsic2": "43",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 21,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "43",
+        "sector_vi": "43 - Hoạt động xây dựng chuyên dụng",
+        "sector_en": "43 - Specialised construction",
+        "sector": "43 - Hoạt động xây dựng chuyên dụng"
+      },
+      {
+        "vsic2": "45",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 8,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "45",
+        "sector_vi": "45 - Bán, sửa chữa ô tô, mô tô",
+        "sector_en": "45 - Wholesale & retail of motor vehicles",
+        "sector": "45 - Bán, sửa chữa ô tô, mô tô"
+      },
+      {
+        "vsic2": "46",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 195,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "46",
+        "sector_vi": "46 - Bán buôn (trừ ô tô, mô tô)",
+        "sector_en": "46 - Wholesale trade",
+        "sector": "46 - Bán buôn (trừ ô tô, mô tô)"
+      },
+      {
+        "vsic2": "47",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 1,
+        "exchanges": "UPCOM",
+        "vsic2_clean": "47",
+        "sector_vi": "47 - Bán lẻ (trừ ô tô, mô tô)",
+        "sector_en": "47 - Retail trade",
+        "sector": "47 - Bán lẻ (trừ ô tô, mô tô)"
+      },
+      {
+        "vsic2": "47",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 30,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "47",
+        "sector_vi": "47 - Bán lẻ (trừ ô tô, mô tô)",
+        "sector_en": "47 - Retail trade",
+        "sector": "47 - Bán lẻ (trừ ô tô, mô tô)"
+      },
+      {
+        "vsic2": "49",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 24,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "49",
+        "sector_vi": "49 - Vận tải đường sắt, đường bộ & ống",
+        "sector_en": "49 - Land & pipeline transport",
+        "sector": "49 - Vận tải đường sắt, đường bộ & ống"
+      },
+      {
+        "vsic2": "50",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 28,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "50",
+        "sector_vi": "50 - Vận tải đường thủy",
+        "sector_en": "50 - Water transport",
+        "sector": "50 - Vận tải đường thủy"
+      },
+      {
+        "vsic2": "51",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 2,
+        "exchanges": "HOSE",
+        "vsic2_clean": "51",
+        "sector_vi": "51 - Vận tải hàng không",
+        "sector_en": "51 - Air transport",
+        "sector": "51 - Vận tải hàng không"
+      },
+      {
+        "vsic2": "52",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 71,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "52",
+        "sector_vi": "52 - Kho bãi & các hoạt động hỗ trợ vận tải",
+        "sector_en": "52 - Warehousing & support activities",
+        "sector": "52 - Kho bãi & các hoạt động hỗ trợ vận tải"
+      },
+      {
+        "vsic2": "53",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 1,
+        "exchanges": "HOSE",
+        "vsic2_clean": "53",
+        "sector_vi": "53 - Bưu chính & chuyển phát",
+        "sector_en": "53 - Postal & courier activities",
+        "sector": "53 - Bưu chính & chuyển phát"
+      },
+      {
+        "vsic2": "55",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 11,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "55",
+        "sector_vi": "55 - Dịch vụ lưu trú",
+        "sector_en": "55 - Accommodation",
+        "sector": "55 - Dịch vụ lưu trú"
+      },
+      {
+        "vsic2": "56",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 5,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "56",
+        "sector_vi": "56 - Dịch vụ ăn uống",
+        "sector_en": "56 - Food & beverage service",
+        "sector": "56 - Dịch vụ ăn uống"
+      },
+      {
+        "vsic2": "58",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 4,
+        "exchanges": "HNX",
+        "vsic2_clean": "58",
+        "sector_vi": "58 - Hoạt động xuất bản",
+        "sector_en": "58 - Publishing activities",
+        "sector": "58 - Hoạt động xuất bản"
+      },
+      {
+        "vsic2": "61",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 1,
+        "exchanges": "HOSE",
+        "vsic2_clean": "61",
+        "sector_vi": "61 - Viễn thông",
+        "sector_en": "61 - Telecommunications",
+        "sector": "61 - Viễn thông"
+      },
+      {
+        "vsic2": "61",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 4,
+        "exchanges": "UPCOM",
+        "vsic2_clean": "61",
+        "sector_vi": "61 - Viễn thông",
+        "sector_en": "61 - Telecommunications",
+        "sector": "61 - Viễn thông"
+      },
+      {
+        "vsic2": "62",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 4,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "62",
+        "sector_vi": "62 - Lập trình máy vi tính & tư vấn CNTT",
+        "sector_en": "62 - Computer programming & consultancy",
+        "sector": "62 - Lập trình máy vi tính & tư vấn CNTT"
+      },
+      {
+        "vsic2": "64",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 1,
+        "exchanges": "HOSE",
+        "vsic2_clean": "64",
+        "sector_vi": "64 - Hoạt động dịch vụ tài chính",
+        "sector_en": "64 - Financial service activities",
+        "sector": "64 - Hoạt động dịch vụ tài chính"
+      },
+      {
+        "vsic2": "64",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 36,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "64",
+        "sector_vi": "64 - Hoạt động dịch vụ tài chính",
+        "sector_en": "64 - Financial service activities",
+        "sector": "64 - Hoạt động dịch vụ tài chính"
+      },
+      {
+        "vsic2": "65",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 10,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "65",
+        "sector_vi": "65 - Bảo hiểm, tái bảo hiểm & bảo hiểm XH",
+        "sector_en": "65 - Insurance & pension funding",
+        "sector": "65 - Bảo hiểm, tái bảo hiểm & bảo hiểm XH"
+      },
+      {
+        "vsic2": "66",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 47,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "66",
+        "sector_vi": "66 - Hoạt động tài chính khác",
+        "sector_en": "66 - Auxiliary financial activities",
+        "sector": "66 - Hoạt động tài chính khác"
+      },
+      {
+        "vsic2": "68",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 118,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "68",
+        "sector_vi": "68 - Hoạt động kinh doanh bất động sản",
+        "sector_en": "68 - Real estate activities",
+        "sector": "68 - Hoạt động kinh doanh bất động sản"
+      },
+      {
+        "vsic2": "69",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 1,
+        "exchanges": "HNX",
+        "vsic2_clean": "69",
+        "sector_vi": "69 - Hoạt động pháp luật, kế toán & kiểm toán",
+        "sector_en": "69 - Legal & accounting activities",
+        "sector": "69 - Hoạt động pháp luật, kế toán & kiểm toán"
+      },
+      {
+        "vsic2": "70",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 9,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "70",
+        "sector_vi": "70 - Trụ sở văn phòng & tư vấn quản lý",
+        "sector_en": "70 - Head offices & management consultancy",
+        "sector": "70 - Trụ sở văn phòng & tư vấn quản lý"
+      },
+      {
+        "vsic2": "71",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 31,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "71",
+        "sector_vi": "71 - Kiến trúc, kiểm tra & phân tích kỹ thuật",
+        "sector_en": "71 - Architecture, engineering & testing",
+        "sector": "71 - Kiến trúc, kiểm tra & phân tích kỹ thuật"
+      },
+      {
+        "vsic2": "72",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 1,
+        "exchanges": "HOSE",
+        "vsic2_clean": "72",
+        "sector_vi": "72 - Nghiên cứu khoa học & phát triển",
+        "sector_en": "72 - Scientific R&D",
+        "sector": "72 - Nghiên cứu khoa học & phát triển"
+      },
+      {
+        "vsic2": "72",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 1,
+        "exchanges": "UPCOM",
+        "vsic2_clean": "72",
+        "sector_vi": "72 - Nghiên cứu khoa học & phát triển",
+        "sector_en": "72 - Scientific R&D",
+        "sector": "72 - Nghiên cứu khoa học & phát triển"
+      },
+      {
+        "vsic2": "73",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 4,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "73",
+        "sector_vi": "73 - Quảng cáo & nghiên cứu thị trường",
+        "sector_en": "73 - Advertising & market research",
+        "sector": "73 - Quảng cáo & nghiên cứu thị trường"
+      },
+      {
+        "vsic2": "74",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 3,
+        "exchanges": "HNX,UPCOM",
+        "vsic2_clean": "74",
+        "sector_vi": "74 - Hoạt động chuyên môn, KH&CN khác",
+        "sector_en": "74 - Other professional activities",
+        "sector": "74 - Hoạt động chuyên môn, KH&CN khác"
+      },
+      {
+        "vsic2": "78",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 3,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "78",
+        "sector_vi": "78 - Hoạt động dịch vụ lao động & việc làm",
+        "sector_en": "78 - Employment activities",
+        "sector": "78 - Hoạt động dịch vụ lao động & việc làm"
+      },
+      {
+        "vsic2": "79",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 6,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "79",
+        "sector_vi": "79 - Đại lý du lịch & tua du lịch",
+        "sector_en": "79 - Travel agency & tour operator",
+        "sector": "79 - Đại lý du lịch & tua du lịch"
+      },
+      {
+        "vsic2": "81",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 1,
+        "exchanges": "UPCOM",
+        "vsic2_clean": "81",
+        "sector_vi": "81 - Dịch vụ vệ sinh nhà cửa & cảnh quan",
+        "sector_en": "81 - Services to buildings & landscape",
+        "sector": "81 - Dịch vụ vệ sinh nhà cửa & cảnh quan"
+      },
+      {
+        "vsic2": "81",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 3,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "81",
+        "sector_vi": "81 - Dịch vụ vệ sinh nhà cửa & cảnh quan",
+        "sector_en": "81 - Services to buildings & landscape",
+        "sector": "81 - Dịch vụ vệ sinh nhà cửa & cảnh quan"
+      },
+      {
+        "vsic2": "82",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 1,
+        "exchanges": "UPCOM",
+        "vsic2_clean": "82",
+        "sector_vi": "82 - Hành chính, hỗ trợ văn phòng",
+        "sector_en": "82 - Office administrative & support",
+        "sector": "82 - Hành chính, hỗ trợ văn phòng"
+      },
+      {
+        "vsic2": "82",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 3,
+        "exchanges": "UPCOM",
+        "vsic2_clean": "82",
+        "sector_vi": "82 - Hành chính, hỗ trợ văn phòng",
+        "sector_en": "82 - Office administrative & support",
+        "sector": "82 - Hành chính, hỗ trợ văn phòng"
+      },
+      {
+        "vsic2": "85",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 5,
+        "exchanges": "HNX,UPCOM",
+        "vsic2_clean": "85",
+        "sector_vi": "85 - Giáo dục & đào tạo",
+        "sector_en": "85 - Education",
+        "sector": "85 - Giáo dục & đào tạo"
+      },
+      {
+        "vsic2": "86",
+        "match_source": "VES_dn2015_2018",
+        "n_listed": 2,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "86",
+        "sector_vi": "86 - Hoạt động y tế",
+        "sector_en": "86 - Human health activities",
+        "sector": "86 - Hoạt động y tế"
+      },
+      {
+        "vsic2": "93",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 6,
+        "exchanges": "HOSE,UPCOM",
+        "vsic2_clean": "93",
+        "sector_vi": "93 - Hoạt động thể thao, vui chơi giải trí",
+        "sector_en": "93 - Sports & amusement",
+        "sector": "93 - Hoạt động thể thao, vui chơi giải trí"
+      },
+      {
+        "vsic2": "96",
+        "match_source": "VES_est_2018_2024",
+        "n_listed": 1,
+        "exchanges": "UPCOM",
+        "vsic2_clean": "96",
+        "sector_vi": "96 - Hoạt động dịch vụ phục vụ cá nhân khác",
+        "sector_en": "96 - Other personal service activities",
+        "sector": "96 - Hoạt động dịch vụ phục vụ cá nhân khác"
+      },
+      {
+        "vsic2": null,
+        "match_source": "no_tax_id",
+        "n_listed": 446,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "nan",
+        "sector_vi": "Chưa phân loại ngành",
+        "sector_en": "Unclassified",
+        "sector": "Chưa phân loại ngành"
+      },
+      {
+        "vsic2": null,
+        "match_source": "unmatched_in_VES",
+        "n_listed": 33,
+        "exchanges": "HNX,HOSE,UPCOM",
+        "vsic2_clean": "nan",
+        "sector_vi": "Chưa phân loại ngành",
+        "sector_en": "Unclassified",
+        "sector": "Chưa phân loại ngành"
       }
     ],
     "intl_benchmarks": [

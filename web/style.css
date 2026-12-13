@@ -314,7 +314,7 @@ h3 { font-size: 16px; margin: 12px 0 8px; font-weight: 600; }
 .scroll { overflow-x: auto; max-height: 520px; }
 
 /* JS-injected tables can exceed phone width; let their panel scroll instead of the page. */
-#eda-panel, #ml-metrics-panel, #cluster-scan-panel, #econometrics-panel { overflow-x: auto; }
+#eda-panel, #ml-metrics-panel, #cluster-scan-panel, #econometrics-panel, #vietfin-summary-panel { overflow-x: auto; }
 
 .table-header {
   display: flex;

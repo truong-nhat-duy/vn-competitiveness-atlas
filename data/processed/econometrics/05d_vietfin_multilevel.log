@@ -1,0 +1,74 @@
+Run started: 2026-12-13 22:53:32 
+Baseline obs: 3203 (40 HS2 clusters, years: 2015,2016,2017,2018,2019,2021)
+Vietfin-matched obs: 1489 (33 HS2 clusters, 18 VSIC2, years: 2018,2019,2021)
+
+=== (1) Baseline toan mau ===
+OLS estimation, Dep. Var.: gain_rca_lead3
+Observations: 3,203
+Fixed-effects: hs2: 40,  year: 6
+Standard-errors: Clustered (hs2) 
+               Estimate Std. Error   t value   Pr(>|t|)    
+density        1.284880   0.297675  4.316381 0.00010515 ***
+normalizedPci  0.039654   0.009533  4.159457 0.00016950 ***
+fdi_share     -0.447847   0.414581 -1.080240 0.28667046    
+ln_prod        0.002425   0.007416  0.327040 0.74538632    
+max_lq_region  0.047383   0.015875  2.984726 0.00488061 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.20582     Adj. R2: 0.082635
+                Within R2: 0.026295
+
+=== (2) Baseline cung mau Vietfin ===
+OLS estimation, Dep. Var.: gain_rca_lead3
+Observations: 1,488
+Fixed-effects: hs2: 32,  year: 3
+Standard-errors: Clustered (hs2) 
+               Estimate Std. Error   t value  Pr(>|t|)    
+density        0.887851   0.330972  2.682557 0.0116102 *  
+normalizedPci  0.039822   0.012720  3.130740 0.0037862 ** 
+fdi_share     -0.542864   0.897587 -0.604804 0.5497110    
+ln_prod        0.024224   0.043083  0.562255 0.5779855    
+max_lq_region  0.035622   0.027363  1.301833 0.2025646    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.212063     Adj. R2: 0.059499
+                 Within R2: 0.014078
+
+=== (3) Mo rong Vietfin ===
+OLS estimation, Dep. Var.: gain_rca_lead3
+Observations: 1,488
+Fixed-effects: hs2: 32,  year: 3
+Standard-errors: Clustered (hs2) 
+                    Estimate Std. Error   t value  Pr(>|t|)    
+density             0.887526   0.333590  2.660527 0.0122437 *  
+normalizedPci       0.039822   0.012796  3.111999 0.0039734 ** 
+fdi_share          -0.442691   0.915649 -0.483472 0.6321582    
+ln_prod             0.023846   0.041412  0.575816 0.5688964    
+max_lq_region       0.039346   0.032870  1.197011 0.2403761    
+med_roa             0.438837   0.684980  0.640656 0.5264540    
+med_gross_margin   -0.053704   0.677677 -0.079247 0.9373459    
+med_debt_to_equity  0.006902   0.021206  0.325478 0.7470057    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.212032     Adj. R2: 0.05782 
+                 Within R2: 0.014363
+Wald test, H0: joint nullity of med_roa, med_gross_margin and med_debt_to_equity
+ stat = 0.179841, p-value = 0.910107, on 3 and 1,446 DoF, VCOV: Clustered (hs2).
+Wald test (joint significance of Vietfin financial ratios):
+$stat
+[1] 0.1798413
+
+$p
+[1] 0.910107
+
+$df1
+[1] 3
+
+$df2
+[1] 1446
+
+$vcov
+[1] "Clustered (hs2)"
+
+Saved: D:/01. HOC HANH/04. Cac du an hop tac NC/21. thay Nam_phan tich bctc/02. Trade_project/vn_competitiveness_atlas/data/processed/econometrics/model_vietfin_multilevel.csv 
+Exported tab_vietfin_multilevel.tex

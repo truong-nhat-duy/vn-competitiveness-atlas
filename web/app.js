@@ -150,6 +150,22 @@ const VN_CLUSTERS = [
     desc: "Cụm Chế biến sâu Thủy sản, Gạo & Năng lượng tái tạo ven biển (HS 03, 1006, 16). Định hướng nâng cấp chuỗi giá trị nông sản." },
 ];
 
+const VN_REGION_COORDS = {
+  "Red River Delta": [20.95, 106.10, "Đồng bằng sông Hồng"],
+  "Northern Midlands & Mountains": [21.75, 104.85, "Trung du & Miền núi phía Bắc"],
+  "North Central & Central Coast": [16.45, 107.60, "Bắc Trung Bộ & Duyên hải miền Trung"],
+  "Central Highlands": [12.90, 108.15, "Tây Nguyên"],
+  "Southeast": [10.95, 106.85, "Đông Nam Bộ"],
+  "Mekong River Delta": [9.95, 105.45, "Đồng bằng sông Cửu Long"],
+};
+
+const VN_PORTS = [
+  { name: "Cảng Lạch Huyện – Hải Phòng", lat: 20.82, lng: 106.89, desc: "Cửa ngõ xuất khẩu điện tử – cơ khí miền Bắc (KEZ Bắc Bộ)" },
+  { name: "Cảng Liên Chiểu – Đà Nẵng & Chu Lai", lat: 16.12, lng: 108.15, desc: "Hành lang logistics miền Trung, cơ khí ô tô (KEZ Miền Trung)" },
+  { name: "Cụm cảng Cái Mép – Thị Vải (BR-VT)", lat: 10.52, lng: 107.03, desc: "Cảng nước sâu đón tàu mẹ đi Mỹ/EU (KEZ Nam Bộ)" },
+  { name: "Cảng Cần Thơ – Trần Đề", lat: 9.75, lng: 106.05, desc: "Trung tâm xuất khẩu thủy sản, lúa gạo & năng lượng ĐBSCL" },
+];
+
 const charts = {};
 const renderPlaceholder = (id, msg) => {
   const el = document.getElementById(id);
@@ -159,13 +175,41 @@ const renderPlaceholder = (id, msg) => {
   charts[id] = ch;
 };
 
-function initGISMaps(intlLatest) {
+// Nền bản đồ miễn phí, KHÔNG cần API key. (CARTO basemaps đã chuyển sang yêu cầu key:
+// tile trả về hình mờ "API KEY REQUIRED" nên không dùng nữa.)
+const ESRI = "https://server.arcgisonline.com/ArcGIS/rest/services";
+const ESRI_ATTR = "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, OpenStreetMap contributors";
+
+function makeBaseTiles() {
+  const esri = (path, opts = {}) =>
+    L.tileLayer(`${ESRI}/${path}/MapServer/tile/{z}/{y}/{x}`, { attribution: ESRI_ATTR, maxZoom: 16, ...opts });
+  return {
+    "Esri Xám nhạt + nhãn": L.layerGroup([
+      esri("Canvas/World_Light_Gray_Base"),
+      esri("Canvas/World_Light_Gray_Reference", { maxZoom: 16 }),
+    ]),
+    "Esri Xám tối + nhãn": L.layerGroup([
+      esri("Canvas/World_Dark_Gray_Base"),
+      esri("Canvas/World_Dark_Gray_Reference", { maxZoom: 16 }),
+    ]),
+    "Esri Đường phố": esri("World_Street_Map", { maxZoom: 18 }),
+    "Esri Địa hình": esri("World_Topo_Map", { maxZoom: 18 }),
+    "Esri Ảnh vệ tinh": esri("World_Imagery", { maxZoom: 18 }),
+    "OpenTopoMap": L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; OpenStreetMap contributors, SRTM | &copy; OpenTopoMap (CC-BY-SA)", maxZoom: 17,
+    }),
+  };
+}
+const DEFAULT_BASE = "Esri Xám nhạt + nhãn";
+
+function initGISMaps(intlLatest, wbLatest, vesLatest) {
   if (typeof L === "undefined") return;
 
-  const mapGlobal = L.map("map-global", { scrollWheelZoom: false }).setView([20, 45], 2);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
-    attribution: "&copy; OpenStreetMap &copy; CARTO",
-  }).addTo(mapGlobal);
+  // --- 1. BẢN ĐỒ GIS TOÀN CẦU ---
+  const baseGlobal = makeBaseTiles();
+  const layerTrade = L.layerGroup();
+  const layerWDI = L.layerGroup();
+  const layerCorridors = L.layerGroup();
 
   const blocColor = { Target: "#dc2626", ASEAN: "#0284c7", Asia: "#0f766e", Global: "#475569" };
   Object.entries(COUNTRY_COORDS).forEach(([iso3, [lat, lng, note]]) => {
@@ -183,26 +227,205 @@ function initGISMaps(intlLatest) {
       fillOpacity: 0.72,
       weight: 2,
     })
-      .addTo(mapGlobal)
-      .bindPopup(`<strong>${rec ? rec.countryName : iso3} (${iso3})</strong><br/>Xuất khẩu: $${expBn} tỷ<br/>Sản phẩm RCA ≥ 1: ${rcaN} | PCI: ${pci}<br/><em>${note}</em>`);
+      .bindPopup(`<strong>${rec ? rec.countryName : iso3} (${iso3})</strong><br/>Xuất khẩu: $${expBn} tỷ<br/>Sản phẩm RCA ≥ 1: ${rcaN} | PCI: ${pci}<br/><em>${note}</em>`)
+      .addTo(layerTrade);
+
+    const wRec = (wbLatest || []).find((w) => w.iso3 === iso3);
+    if (wRec && wRec.renew_energy_pct != null) {
+      L.circleMarker([lat, lng], {
+        radius: Math.max(6, Math.min(20, wRec.renew_energy_pct * 0.45)),
+        color: "#15803d",
+        fillColor: "#22c55e",
+        fillOpacity: 0.45,
+        weight: 2,
+        dashArray: "3,3",
+      })
+        .bindPopup(`<strong>${iso3} — Năng lượng & Hạ tầng (WDI ${wRec.year})</strong><br/>Năng lượng tái tạo: ${wRec.renew_energy_pct.toFixed(1)}%${wRec.lpi_score != null ? `<br/>LPI Logistics: ${wRec.lpi_score.toFixed(2)}` : ""}`)
+        .addTo(layerWDI);
+    }
   });
 
-  const mapVN = L.map("map-vietnam", { scrollWheelZoom: false }).setView([16.0, 106.5], 5);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
-    attribution: "&copy; OpenStreetMap &copy; CARTO",
-  }).addTo(mapVN);
+  // Hành lang rủi ro thuế quan (US Anti-circumvention) & EU CBAM
+  L.polyline([[14.06, 108.28], [37.09, -95.71]], { color: "#dc2626", weight: 2, dashArray: "6,6", opacity: 0.8 })
+    .bindPopup("<strong>Hành lang XK sang Hoa Kỳ</strong><br/>Rủi ro rà soát xuất xứ (ROO) & thuế đối ứng đối với nhóm điện tử lắp ráp (Nhóm B).")
+    .addTo(layerCorridors);
+  L.polyline([[14.06, 108.28], [51.17, 10.45]], { color: "#d97706", weight: 2, dashArray: "6,6", opacity: 0.85 })
+    .bindPopup("<strong>Hành lang XK sang EU (EVFTA / CBAM)</strong><br/>Cơ chế điều chỉnh biên giới Carbon tác động lên Thép (HS 7208/7210) & Nhôm (HS 7616).")
+    .addTo(layerCorridors);
+  L.polyline([[14.06, 108.28], [35.91, 127.77]], { color: "#0f766e", weight: 1.8, dashArray: "4,4", opacity: 0.75 })
+    .bindPopup("<strong>Chuỗi cung ứng Đông Á (Hàn Quốc / Nhật Bản / Trung Quốc)</strong><br/>Nguồn cung linh kiện trung gian cho cụm điện tử Bắc Bộ & cơ khí Nam Bộ.")
+    .addTo(layerCorridors);
+
+  const mapGlobal = L.map("map-global", {
+    scrollWheelZoom: false,
+    layers: [baseGlobal[DEFAULT_BASE], layerTrade, layerCorridors],
+  }).setView([20, 45], 2);
+
+  L.control.layers(baseGlobal, {
+    "Xuất khẩu & RCA/PCI": layerTrade,
+    "Rủi ro Thuế quan & CBAM": layerCorridors,
+    "Năng lượng Tái tạo (WDI)": layerWDI,
+  }, { collapsed: true }).addTo(mapGlobal);
+
+  // --- 2. BẢN ĐỒ GIS VIỆT NAM ---
+  const baseVN = makeBaseTiles();
+  const layerKEZ = L.layerGroup();
+  const layerVES = L.layerGroup();
+  const layerPorts = L.layerGroup();
 
   VN_CLUSTERS.forEach((c) => {
     L.circleMarker([c.lat, c.lng], {
-      radius: 13,
+      radius: 15,
       color: c.color,
       fillColor: c.color,
-      fillOpacity: 0.75,
+      fillOpacity: 0.65,
       weight: 2,
     })
-      .addTo(mapVN)
-      .bindPopup(`<strong>${c.name}</strong><br/>${c.desc}`);
+      .bindPopup(`<strong>${c.name}</strong><br/>${c.desc}`)
+      .addTo(layerKEZ);
   });
+
+  (vesLatest || []).forEach((v) => {
+    const coord = VN_REGION_COORDS[v.region];
+    if (!coord) return;
+    const fdiPct = v.n_firms ? ((v.n_fdi / v.n_firms) * 100).toFixed(2) : "0";
+    L.circleMarker([coord[0], coord[1]], {
+      radius: Math.max(8, Math.min(22, Math.sqrt(v.n_firms / 1000) * 0.9)),
+      color: "#0284c7",
+      fillColor: "#38bdf8",
+      fillOpacity: 0.45,
+      weight: 2,
+      dashArray: "3,3",
+    })
+      .bindPopup(`<strong>${coord[2]} (${v.year})</strong><br/>Tổng DN VES: ${Number(v.n_firms).toLocaleString("vi-VN")}<br/>DN FDI: ${Number(v.n_fdi).toLocaleString("vi-VN")} (${fdiPct}%)<br/>Lao động: ${Number(v.total_labor).toLocaleString("vi-VN")}`)
+      .addTo(layerVES);
+  });
+
+  VN_PORTS.forEach((pt) => {
+    L.circleMarker([pt.lat, pt.lng], {
+      radius: 6,
+      color: "#7c3aed",
+      fillColor: "#a855f7",
+      fillOpacity: 0.9,
+      weight: 2,
+    })
+      .bindPopup(`<strong>⚓ ${pt.name}</strong><br/>${pt.desc}`)
+      .addTo(layerPorts);
+  });
+  L.polyline(VN_PORTS.map((p) => [p.lat, p.lng]), { color: "#7c3aed", weight: 2, dashArray: "5,5", opacity: 0.75 })
+    .bindPopup("<strong>Hành lang Logistics & Cảng biển Ven biển Việt Nam</strong>")
+    .addTo(layerPorts);
+
+  // Ranh giới thật (GADM 4.1, trước sắp xếp 34 tỉnh) được nạp bất đồng bộ; thiếu file thì
+  // bản đồ vẫn chạy với các lớp điểm ở trên.
+  const layerProv = L.layerGroup();
+  const layerReg6 = L.layerGroup();
+  const layerKezPoly = L.layerGroup();
+
+  const mapVN = L.map("map-vietnam", {
+    scrollWheelZoom: false,
+    layers: [baseVN[DEFAULT_BASE], layerReg6, layerKEZ, layerPorts],
+  });
+  // Ôm trọn lãnh thổ từ Quảng Ninh đến Cà Mau thay vì tâm/zoom cố định
+  mapVN.fitBounds([[8.4, 102.1], [23.4, 109.6]], { padding: [10, 10] });
+
+  const vesByRegion = {};
+  (vesLatest || []).forEach((v) => { vesByRegion[v.region] = v; });
+  const maxFirms = Math.max(1, ...Object.values(vesByRegion).map((v) => Number(v.n_firms) || 0));
+  const KEZ_COLOR = { "Northern KEZ": "#0b5cab", "Central KEZ": "#0f766e", "Southern KEZ": "#c0504d", "Mekong KEZ": "#a65f00" };
+  const fmt = (n) => Number(n).toLocaleString("vi-VN");
+
+  fetch("data/geo/vn_regions6.geojson").then((r) => (r.ok ? r.json() : null)).then((gj) => {
+    if (!gj) return;
+    L.geoJSON(gj, {
+      style: (f) => {
+        const v = vesByRegion[f.properties.region];
+        const share = v ? (Number(v.n_firms) || 0) / maxFirms : 0;
+        return { color: "#334155", weight: 1.2, fillColor: "#0284c7", fillOpacity: 0.08 + 0.5 * share };
+      },
+      onEachFeature: (f, layer) => {
+        const v = vesByRegion[f.properties.region];
+        const fdiPct = v && v.n_firms ? ((v.n_fdi / v.n_firms) * 100).toFixed(2) : "–";
+        layer.bindPopup(
+          `<strong>${f.properties.region_vi}</strong><br/>${f.properties.n_provinces} tỉnh/thành` +
+          (v ? `<br/>Doanh nghiệp VES ${v.year}: ${fmt(v.n_firms)}<br/>DN FDI: ${fmt(v.n_fdi)} (${fdiPct}%)<br/>Lao động: ${fmt(v.total_labor)}` : "")
+        );
+        layer.on({
+          mouseover: (e) => e.target.setStyle({ weight: 2.5 }),
+          mouseout: (e) => e.target.setStyle({ weight: 1.2 }),
+        });
+      },
+    }).addTo(layerReg6);
+  }).catch(() => {});
+
+  fetch("data/geo/vn_kez.geojson").then((r) => (r.ok ? r.json() : null)).then((gj) => {
+    if (!gj) return;
+    L.geoJSON(gj, {
+      style: (f) => ({ color: KEZ_COLOR[f.properties.kez] || "#475569", weight: 2.5, fillColor: KEZ_COLOR[f.properties.kez] || "#475569", fillOpacity: 0.18 }),
+      onEachFeature: (f, layer) => layer.bindPopup(`<strong>${f.properties.kez_vi}</strong><br/>${f.properties.n_provinces} tỉnh/thành (phân vùng theo 00_regions.R)`),
+    }).addTo(layerKezPoly);
+  }).catch(() => {});
+
+  fetch("data/geo/vn_provinces.geojson").then((r) => (r.ok ? r.json() : null)).then((gj) => {
+    if (!gj) return;
+    L.geoJSON(gj, {
+      style: () => ({ color: "#64748b", weight: 0.8, fillColor: "#94a3b8", fillOpacity: 0.04 }),
+      onEachFeature: (f, layer) => {
+        const p = f.properties;
+        layer.bindTooltip(p.name, { sticky: true });
+        layer.bindPopup(`<strong>${p.name}</strong> (mã GSO ${p.gso})<br/>Vùng KT-XH: ${p.region6_vi}${p.kez_vi ? `<br/>${p.kez_vi}` : ""}`);
+      },
+    }).addTo(layerProv);
+  }).catch(() => {});
+
+  // Hạ tầng & cảng biển thực tế từ OSM Geofabrik (tỷ trọng: đường cao tốc, đường sắt, khu công nghiệp, sân bay).
+  // OSM là dữ liệu cộng đồng: chỉ dùng để minh họa phân bổ không gian, không phải thống kê chính thức.
+  const osmLayerGroup = L.layerGroup();
+  // 4 file GeoJSON: lay tu dong roi them vao group khi co du lieu.
+  const OSM_STYLE = {
+    motorway: { color: "#d97706", weight: 2.2, opacity: 0.9 },
+    rail: { color: "#475569", weight: 1.8, opacity: 0.85 },
+    airports: { color: "#9d174d", weight: 0, radius: 5, fillColor: "#9d174d", fillOpacity: 0.95 },
+  };
+  fetch("data/geo/osm_motorway.geojson").then((r) => (r.ok ? r.json() : null)).then((gj) => {
+    if (!gj) return;
+    osmLayerGroup.addLayer(L.geoJSON(gj, { style: OSM_STYLE.motorway }));
+  }).catch(() => {});
+  fetch("data/geo/osm_rail.geojson").then((r) => (r.ok ? r.json() : null)).then((gj) => {
+    if (!gj) return;
+    osmLayerGroup.addLayer(L.geoJSON(gj, { style: OSM_STYLE.rail }));
+  }).catch(() => {});
+  fetch("data/geo/osm_industrial.geojson").then((r) => (r.ok ? r.json() : null)).then((gj) => {
+    if (!gj) return;
+    osmLayerGroup.addLayer(L.geoJSON(gj, {
+      style: () => ({ color: "#15803d", weight: 1.4, fillColor: "#16a34a", fillOpacity: 0.55 }),
+      onEachFeature: (f, layer) => {
+        const p = f.properties;
+        layer.bindTooltip(p.name || "Khu công nghiệp", { sticky: true });
+        layer.bindPopup(`<strong>${p.name || "Khu công nghiệp"}</strong><br/>Diện tích: ${Number(p.km2 || 0).toFixed(2)} km²<br/>Tỉnh: ${p.province || "–"}<br/>Vùng: ${p.region6 || "–"}`);
+      },
+    }));
+  }).catch(() => {});
+  fetch("data/geo/osm_airports.geojson").then((r) => (r.ok ? r.json() : null)).then((gj) => {
+    if (!gj) return;
+    osmLayerGroup.addLayer(L.geoJSON(gj, {
+      pointToLayer: (f, latlng) => L.circleMarker(latlng, OSM_STYLE.airports),
+      onEachFeature: (f, layer) => {
+        const p = f.properties;
+        layer.bindTooltip(`${p.iata ? p.iata + " " : ""}${p.name}`, { sticky: true });
+        layer.bindPopup(`<strong>${p.iata ? p.iata + " — " : ""}${p.name}</strong><br/>Tỉnh: ${p.province || "–"}<br/>Vùng: ${p.region6 || "–"}`);
+      },
+    }));
+  }).catch(() => {});
+  L.control.layers(baseVN, {
+    "6 Vùng KT-XH — tô màu theo số DN (VES)": layerReg6,
+    "Ranh giới 63 tỉnh/thành": layerProv,
+    "4 Vùng KTTĐ — ranh giới": layerKezPoly,
+    "4 Vùng KTTĐ — cụm ngành": layerKEZ,
+    "Tâm 6 vùng — quy mô DN & FDI": layerVES,
+    "Cảng biển & Hành lang GVC": layerPorts,
+    "Cao tốc & đường sắt (OSM)": osmLayerGroup,
+  }, { collapsed: true }).addTo(mapVN);
 }
 
 function initCharts() {
@@ -256,8 +479,15 @@ function initCharts() {
       const intl = bundle?.sources?.intl_benchmarks || bundle?.sources?.atlas_intl || [];
       const yMax = intl.length ? Math.max(...intl.map((d) => d.year)) : 2024;
       const latest = intl.filter((d) => d.year === yMax);
+      const wbRows = bundle?.sources?.wb_macro || [];
+      const wbValid = wbRows.filter((d) => d.renew_energy_pct != null);
+      const yWbMax = wbValid.length ? Math.max(...wbValid.map((d) => d.year)) : 2021;
+      const wbLatest = wbRows.filter((d) => d.year === yWbMax);
+      const vesRows = bundle?.sources?.ves_regions || [];
+      const yVesMax = vesRows.length ? Math.max(...vesRows.map((d) => d.year)) : 2024;
+      const vesLatest = vesRows.filter((d) => d.year === yVesMax);
 
-      initGISMaps(latest);
+      initGISMaps(latest, wbLatest, vesLatest);
 
       if (latest.length) {
         const colors = { Target: "#dc2626", ASEAN: "#0284c7", Asia: "#0f766e", Global: "#64748b" };
@@ -361,20 +591,61 @@ function initCharts() {
       }
 
       if (bundle?.sources?.vietfin_sectors?.length) {
+        const vfRows = bundle.sources.vietfin_sectors;
         const secMap = {};
-        bundle.sources.vietfin_sectors.forEach((r) => {
-          const s = r.sector || "Khác";
-          secMap[s] = (secMap[s] || 0) + (r.n_listed || 0);
+        let totalListed = 0;
+        let matchedListed = 0;
+        const sourceMap = {};
+
+        vfRows.forEach((r) => {
+          const s = r.sector || "Chưa phân loại ngành";
+          const cnt = Number(r.n_listed) || 0;
+          secMap[s] = (secMap[s] || 0) + cnt;
+          totalListed += cnt;
+          if (r.vsic2 && r.vsic2 !== "nan" && !String(r.sector).includes("Chưa phân loại")) {
+            matchedListed += cnt;
+          }
+          const src = r.match_source || "Khác";
+          sourceMap[src] = (sourceMap[src] || 0) + cnt;
         });
+
+        // Chỉ hiển thị top 15 ngành lớn nhất để biểu đồ nằm ngang vừa vặn, trực quan
         const entries = Object.entries(secMap).sort((a, b) => a[1] - b[1]);
+        const hasUnknown = entries.some(([k]) => String(k).includes("Chưa phân loại"));
+        const top15 = entries.slice(-15);
+        // Nhóm "Chưa phân loại ngành" chỉ chiếm danh mục của (có thể) nhiều nhất và kéo biểu đồ lệch trục:
+        // hiển thị riêng ở bảng tóm tắt, chỉ giữ trong biểu đồ khi nó lọt vào top 15.
+        const chartEntries = hasUnknown && top15[0][0] !== undefined && top15.length < entries.length
+          ? top15.filter(([k]) => !String(k).includes("Chưa phân loại"))
+          : top15;
         charts["chart-vietfin"].setOption({
           title: { show: false },
           tooltip: { trigger: "axis" },
-          grid: { left: 160, right: 20, top: 20, bottom: 30 },
+          grid: { left: 10, right: 30, top: 15, bottom: 30, containLabel: true },
           xAxis: { type: "value", name: "Số DN niêm yết" },
-          yAxis: { type: "category", data: entries.map((e) => e[0]) },
-          series: [{ type: "bar", data: entries.map((e) => e[1]), itemStyle: { color: "#0f766e" } }],
+          yAxis: { type: "category", data: chartEntries.map((e) => e[0]), axisLabel: { fontSize: 11, width: 200, overflow: "truncate" } },
+          series: [{ type: "bar", data: chartEntries.map((e) => e[1]), itemStyle: { color: "#0f766e" } }],
         }, true);
+
+        // Bảng tóm tắt kết quả kiểm tra ghép nối MST & mã ngành chính
+        const vfSummaryEl = document.getElementById("vietfin-summary-panel");
+        if (vfSummaryEl) {
+          const pctMatched = totalListed > 0 ? ((matchedListed / totalListed) * 100).toFixed(1) : "0";
+          vfSummaryEl.innerHTML = `
+            <div style="margin-bottom:10px;font-size:13.5px;">
+              <strong>Quy trình ghép nối MST:</strong> Dùng MST (<code>tax_id</code>) của 1.970 DN niêm yết từ Vietfin Platform ghép nối 1:1 với Điều tra Doanh nghiệp (VES 2018–2024 &amp; 2015–2018) để truy xuất mã ngành chính VSIC-2 &amp; VSIC-5 thực tế.
+              Kết quả: <strong>${matchedListed.toLocaleString("vi-VN")} / ${totalListed.toLocaleString("vi-VN")}</strong> DN được xác định ngành chính chính xác (tỷ lệ ghép thành công <strong>${pctMatched}%</strong>).
+            </div>
+            <table class="data-table">
+              <thead><tr><th>Nguồn ghép nối qua MST</th><th>Số DN Niêm yết</th><th>Tỷ trọng (%)</th><th>Ý nghĩa phương pháp</th></tr></thead>
+              <tbody>
+                <tr><td><strong>VES Panel 2018–2024</strong> (chính khóa)</td><td class="num">${(sourceMap["VES_est_2018_2024"] || 0).toLocaleString("vi-VN")}</td><td class="num">${totalListed ? (((sourceMap["VES_est_2018_2024"] || 0) / totalListed) * 100).toFixed(1) : 0}%</td><td>Truy xuất mã ngành chính <code>vsic5_base</code> và tỉnh <code>prov_base</code> từ điều tra mới nhất</td></tr>
+                <tr><td><strong>VES Bổ sung 2015–2018</strong></td><td class="num">${(sourceMap["VES_dn2015_2018"] || 0).toLocaleString("vi-VN")}</td><td class="num">${totalListed ? (((sourceMap["VES_dn2015_2018"] || 0) / totalListed) * 100).toFixed(1) : 0}%</td><td>Khôi phục ngành chính cho các DN niêm yết giai đoạn sớm từ trường <code>nganh_kd</code></td></tr>
+                <tr><td><strong>Chưa ghép nối được</strong> (no tax ID / unmatched)</td><td class="num">${((sourceMap["unmatched_in_VES"] || 0) + (sourceMap["no_tax_id"] || 0)).toLocaleString("vi-VN")}</td><td class="num">${totalListed ? ((((sourceMap["unmatched_in_VES"] || 0) + (sourceMap["no_tax_id"] || 0)) / totalListed) * 100).toFixed(1) : 0}%</td><td>DN thiếu MST hoặc MST mới thành lập chưa cập nhật kỳ điều tra</td></tr>
+              </tbody>
+            </table>
+          `;
+        }
       }
 
       const econEl = document.getElementById("econometrics-panel");

@@ -1,0 +1,52 @@
+Run started: 2026-12-14 00:28:30 
+Mau Vietfin: N=2134, 38 cacm HS2, nam: 2018,2019,2020,2021
+
+--- (3) Mo rong Vietfin ---
+OLS estimation, Dep. Var.: gain_rca_lead3
+Observations: 1,488
+Fixed-effects: hs2: 32,  year: 3
+Standard-errors: Clustered (hs2) 
+                    Estimate Std. Error   t value  Pr(>|t|)    
+density             0.887526   0.333590  2.660527 0.0122437 *  
+normalizedPci       0.039822   0.012796  3.111999 0.0039734 ** 
+fdi_share          -0.442691   0.915649 -0.483472 0.6321582    
+ln_prod             0.023846   0.041412  0.575816 0.5688964    
+max_lq_region       0.039346   0.032870  1.197011 0.2403761    
+med_roa             0.438837   0.684980  0.640656 0.5264540    
+med_gross_margin   -0.053704   0.677677 -0.079247 0.9373459    
+med_debt_to_equity  0.006902   0.021206  0.325478 0.7470057    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.212032     Adj. R2: 0.05782 
+                 Within R2: 0.014363
+
+--- (2) Baseline cung mau ---
+OLS estimation, Dep. Var.: gain_rca_lead3
+Observations: 1,488
+Fixed-effects: hs2: 32,  year: 3
+Standard-errors: Clustered (hs2) 
+               Estimate Std. Error   t value  Pr(>|t|)    
+density        0.887851   0.330972  2.682557 0.0116102 *  
+normalizedPci  0.039822   0.012720  3.130740 0.0037862 ** 
+fdi_share     -0.542864   0.897587 -0.604804 0.5497110    
+ln_prod        0.024224   0.043083  0.562255 0.5779855    
+max_lq_region  0.035622   0.027363  1.301833 0.2025646    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.212063     Adj. R2: 0.059499
+                 Within R2: 0.014078
+
+MDE (1.96+0.8416)*SE, moi bien:
+                 bien     estimate         se        mde
+               <char>        <num>      <num>      <num>
+1:            med_roa  0.438836675 0.68498003 1.91904005
+2:   med_gross_margin -0.053703538 0.67767697 1.89857981
+3: med_debt_to_equity  0.006902144 0.02120615 0.05941115
+
+Sigma residual: 3 bien = 0.2121 ; 1 bien = 0.2121
+SD med_roa trong mau: 0.01566225 
+SD med_gross_margin trong mau: 0.04241515 
+SD med_debt_to_equity trong mau: 0.6552229 
+Di lan tinh moi bien (IQR-based, 1.349*IQR):
+           med_roa   med_gross_margin med_debt_to_equity 
+        0.02162714         0.06411070         1.11543190 
