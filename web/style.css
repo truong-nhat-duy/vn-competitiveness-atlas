@@ -257,10 +257,13 @@ h3 { font-size: 16px; margin: 12px 0 8px; font-weight: 600; }
 
 .grid-2 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  /* min() keeps the track from forcing a 360px floor on narrow phones,
+     which otherwise pushes cards past the viewport and scrolls the page sideways. */
+  grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
   gap: 16px;
   margin-bottom: 16px;
 }
+.grid-2 > * { min-width: 0; }
 
 .banner {
   background: var(--warnbg);
@@ -309,6 +312,9 @@ h3 { font-size: 16px; margin: 12px 0 8px; font-weight: 600; }
 }
 .data-table tbody tr:hover { background: var(--acc-soft); }
 .scroll { overflow-x: auto; max-height: 520px; }
+
+/* JS-injected tables can exceed phone width; let their panel scroll instead of the page. */
+#eda-panel, #ml-metrics-panel, #cluster-scan-panel, #econometrics-panel { overflow-x: auto; }
 
 .table-header {
   display: flex;
@@ -379,6 +385,28 @@ dialog#img-dlg {
 }
 dialog#img-dlg img { max-width: 100%; max-height: 82vh; border-radius: 8px; display: block; }
 dialog#img-dlg::backdrop { background: rgba(15, 23, 42, 0.75); backdrop-filter: blur(4px); }
+
+/* Paper typography & result tables */
+.reader article h3 { font-size: 17px; margin: 26px 0 8px; color: var(--fg); }
+.reader article h4 { font-size: 14.5px; margin: 0 0 10px; color: var(--acc); font-weight: 600; }
+.reader article p { margin: 0 0 14px; }
+.reader article section > p { max-width: 74ch; }
+.eq { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.data-table td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.data-table td.num .se { display: block; font-size: 11.5px; color: var(--mut); }
+.data-table td.num sup { color: var(--acc); font-weight: 700; }
+.data-table td .desc { display: block; font-size: 11.5px; margin: 2px 0 0; }
+.data-table td.flag { background: var(--warnbg); color: var(--warn); font-weight: 600; border-radius: 4px; }
+tr.row-fragile > td:first-child { border-left: 3px solid var(--warn); }
+tr.row-stat td { color: var(--mut); font-size: 12.5px; border-top: 1px solid var(--bd); }
+.sig-hi, .sig-mid, .sig-lo, .sig-no { font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 99px; white-space: nowrap; }
+.sig-hi { background: color-mix(in srgb, var(--pos) 16%, transparent); color: var(--pos); }
+.sig-mid { background: var(--acc-soft); color: var(--acc); }
+.sig-lo { background: color-mix(in srgb, var(--warn) 16%, transparent); color: var(--warn); }
+.sig-no { background: color-mix(in srgb, var(--mut) 14%, transparent); color: var(--mut); }
+ol.limits-list { padding-left: 20px; max-width: 74ch; }
+ol.limits-list li { margin: 0 0 14px; }
+ol.limits-list strong { display: block; margin-bottom: 2px; color: var(--fg); }
 
 /* Paper Reader Layout */
 .reader article { max-width: 82ch; margin: 0 auto; }

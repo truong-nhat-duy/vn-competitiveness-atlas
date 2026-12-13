@@ -6,12 +6,14 @@ $LatexDir = Join-Path (Split-Path -Parent $AtlasDir) "Latex"
 
 Set-Location $LatexDir
 
-Write-Host "=== Biên dịch luan_van_hoan_thien_20261213.tex ===" -ForegroundColor Cyan
-& xelatex -interaction=nonstopmode luan_van_hoan_thien_20261213.tex | Out-Null
-& xelatex -interaction=nonstopmode luan_van_hoan_thien_20261213.tex | Out-Null
+Write-Host "=== Biên dịch luan_an_toan_dien_2015_2024.tex ===" -ForegroundColor Cyan
+& xelatex -interaction=nonstopmode luan_an_toan_dien_2015_2024.tex | Out-Null
+& biber luan_an_toan_dien_2015_2024
+& xelatex -interaction=nonstopmode luan_an_toan_dien_2015_2024.tex | Out-Null
+& xelatex -interaction=nonstopmode luan_an_toan_dien_2015_2024.tex | Out-Null
 
-if (Test-Path "luan_van_hoan_thien_20261213.pdf") {
-    Write-Host "Biên dịch thành công: luan_van_hoan_thien_20261213.pdf" -ForegroundColor Green
+if (Test-Path "luan_an_toan_dien_2015_2024.pdf") {
+    Write-Host "Biên dịch thành công: luan_an_toan_dien_2015_2024.pdf" -ForegroundColor Green
 } else {
     Write-Host "Biên dịch thất bại!" -ForegroundColor Red
 }

@@ -1,5 +1,6 @@
 """06_build_web_data.py: Đóng gói dữ liệu sạch đã tổng hợp thành JSON nhẹ cho website tĩnh (web/data/atlas_bundle.json)."""
 import json
+import math
 import os
 import pandas as pd
 
@@ -8,6 +9,17 @@ PROC = os.path.join(BASE, "data", "processed")
 RAW_PUB = os.path.join(BASE, "data", "raw_public")
 OUT_JSON = os.path.join(BASE, "web", "data", "atlas_bundle.json")
 os.makedirs(os.path.dirname(OUT_JSON), exist_ok=True)
+
+
+def _json_safe(obj):
+    """Replace NaN/Infinity with None so the output is valid JSON for browsers."""
+    if isinstance(obj, dict):
+        return {k: _json_safe(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [_json_safe(v) for v in obj]
+    if isinstance(obj, float) and not math.isfinite(obj):
+        return None
+    return obj
 
 
 def main() -> None:
@@ -83,8 +95,17 @@ def main() -> None:
     if all(k in bundle["sources"] for k in ("atlas_intl", "ves_regions", "vietfin_sectors")):
         bundle["status"] = "complete"
 
+    # NaN/Infinity are valid Python but NOT valid JSON: json.parse() in the browser
+    # throws on them and kills the whole .then() chain, leaving dashboard panels
+    # stuck on their loading placeholders. Convert to null before writing.
+    bundle = _json_safe(bundle)
+
     with open(OUT_JSON, "w", encoding="utf-8") as f:
-        json.dump(bundle, f, ensure_ascii=False, indent=2)
+        json.dump(bundle, f, ensure_ascii=False, indent=2, allow_nan=False)
+
+    # Fail loudly here rather than silently shipping a broken dashboard.
+    with open(OUT_JSON, encoding="utf-8") as f:
+        json.load(f)
     print("Wrote", OUT_JSON)
 
 

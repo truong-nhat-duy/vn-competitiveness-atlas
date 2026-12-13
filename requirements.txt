@@ -1,0 +1,13 @@
+# Vietnam Competitiveness Atlas - Python pipeline dependencies
+# Versions pinned to the 2026-12-13 run that produced the committed outputs.
+# R dependencies (scripts 02, 05, 05c): data.table, fixest, haven, bit64
+
+pandas==2.3.2
+numpy==2.2.6
+scikit-learn==1.9.0
+matplotlib==3.11.1
+requests==2.34.2
+PyYAML==6.0.2
+duckdb==1.5.5
+shap==0.52.0
+pyarrow==22.0.0

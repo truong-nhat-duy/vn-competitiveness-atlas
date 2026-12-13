@@ -1,4 +1,4 @@
 ﻿model,n_obs,pos_rate,cv_roc_auc,cv_pr_auc
-LogisticRegression,6826,0.0511,0.8217,0.2384
-RandomForest,6826,0.0511,0.8351,0.2301
-GradientBoosting,6826,0.0511,0.8394,0.2579
+LogisticRegression,6826,0.0511,0.8213,0.2439
+RandomForest,6826,0.0511,0.8375,0.2403
+GradientBoosting,6826,0.0511,0.8383,0.2719

@@ -392,7 +392,14 @@ function initCharts() {
         }
       }
     })
-    .catch(() => {
+    .catch((err) => {
+      // Surface the failure instead of leaving panels stuck on "loading" forever.
+      console.error("atlas_bundle.json failed to load:", err);
+      const msg = `[Không nạp được dữ liệu: ${err && err.message ? err.message : err}]`;
+      ["eda-panel", "ml-metrics-panel", "cluster-scan-panel", "econometrics-panel"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = msg;
+      });
       initGISMaps([]);
     });
 }

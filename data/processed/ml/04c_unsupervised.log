@@ -158,3 +158,67 @@ normalizedPci         0.0668
    log_export         0.0600
      distance         0.0508
 2026-12-13 08:47:15,796 [INFO] Saved vn_products_unsupervised_classified.csv (1160 rows)
+2026-12-13 18:16:13,926 [INFO] Running unsupervised discovery for year 2024 on 1160 HS4 products
+2026-12-13 18:16:13,929 [INFO] Saved eda_summary.csv (6 features)
+2026-12-13 18:16:14,083 [INFO] Factor Analysis loadings:
+               Factor1  Factor2  Factor3
+log_export     -0.8850  -0.2951   0.1787
+exportRca      -0.6324   0.0175  -0.3436
+log_gms        -0.8756  -0.1830  -0.0693
+distance        0.7341  -0.3406   0.3600
+cog             0.4092  -0.7745  -0.0002
+normalizedPci   0.2771  -0.7732  -0.3114
+2026-12-13 18:16:14,123 [INFO] DBSCAN (eps=1.1, min=8): 1 clusters, 39 density outliers (3.4%)
+2026-12-13 18:16:14,156 [INFO] BIRCH discovered 128 natural sub-clusters
+2026-12-13 18:16:18,494 [INFO] Best GMM by BIC: k=3 (BIC=8074.57)
+ k     BIC     AIC  Silhouette  Calinski_Harabasz  Davies_Bouldin
+ 2 8114.18 8018.77      0.2642             386.46          1.5232
+ 3 8074.57 7928.93      0.3021             505.45          1.1497
+ 4 8096.56 7900.70      0.3382             582.08          0.9704
+ 5 8104.78 7858.70      0.2909             493.60          1.1729
+ 6 8113.32 7817.03      0.2747             473.91          1.1316
+ 7 8159.43 7812.92      0.2486             418.83          1.2937
+ 8 8210.05 7813.31      0.2452             417.29          1.2645
+ 9 8270.63 7823.68      0.2190             382.30          1.3614
+10 8323.76 7826.58      0.2316             390.12          1.3091
+2026-12-13 18:16:28,599 [INFO] Computed SHAP values successfully:
+      feature  mean_abs_shap
+          cog         0.1633
+    exportRca         0.0697
+      log_gms         0.0688
+normalizedPci         0.0668
+   log_export         0.0600
+     distance         0.0508
+2026-12-13 18:16:28,616 [INFO] Saved vn_products_unsupervised_classified.csv (1160 rows)
+2026-12-13 18:17:31,079 [INFO] Running unsupervised discovery for year 2024 on 1160 HS4 products
+2026-12-13 18:17:31,093 [INFO] Saved eda_summary.csv (6 features)
+2026-12-13 18:17:31,192 [INFO] Factor Analysis loadings:
+               Factor1  Factor2  Factor3
+log_export     -0.8850  -0.2951   0.1787
+exportRca      -0.6324   0.0175  -0.3436
+log_gms        -0.8756  -0.1830  -0.0693
+distance        0.7341  -0.3406   0.3600
+cog             0.4092  -0.7745  -0.0002
+normalizedPci   0.2771  -0.7732  -0.3114
+2026-12-13 18:17:31,225 [INFO] DBSCAN (eps=1.1, min=8): 1 clusters, 39 density outliers (3.4%)
+2026-12-13 18:17:31,258 [INFO] BIRCH discovered 128 natural sub-clusters
+2026-12-13 18:17:35,765 [INFO] Best GMM by BIC: k=3 (BIC=8074.57)
+ k     BIC     AIC  Silhouette  Calinski_Harabasz  Davies_Bouldin
+ 2 8114.18 8018.77      0.2642             386.46          1.5232
+ 3 8074.57 7928.93      0.3021             505.45          1.1497
+ 4 8096.56 7900.70      0.3382             582.08          0.9704
+ 5 8104.78 7858.70      0.2909             493.60          1.1729
+ 6 8113.32 7817.03      0.2747             473.91          1.1316
+ 7 8159.43 7812.92      0.2486             418.83          1.2937
+ 8 8210.05 7813.31      0.2452             417.29          1.2645
+ 9 8270.63 7823.68      0.2190             382.30          1.3614
+10 8323.76 7826.58      0.2316             390.12          1.3091
+2026-12-13 18:17:39,722 [INFO] Computed SHAP values successfully:
+      feature  mean_abs_shap
+          cog         0.1633
+    exportRca         0.0697
+      log_gms         0.0688
+normalizedPci         0.0668
+   log_export         0.0600
+     distance         0.0508
+2026-12-13 18:17:39,739 [INFO] Saved vn_products_unsupervised_classified.csv (1160 rows)

@@ -28,3 +28,13 @@
 2026-12-13 08:46:02,353 [INFO] RandomForest -> CV ROC-AUC=0.8351 | PR-AUC=0.2301
 2026-12-13 08:46:25,483 [INFO] GradientBoosting -> CV ROC-AUC=0.8394 | PR-AUC=0.2579
 2026-12-13 08:46:33,026 [INFO] Saved top 20 ML upgrading predictions for 2024 using GradientBoosting
+2026-12-13 18:15:47,821 [INFO] ML dataset: n=6826, positive_rate=0.051, features=['exportRca', 'density', 'cog', 'normalizedPci', 'log_export', 'log_gms', 'fdi_share', 'ln_prod', 'max_lq_region']
+2026-12-13 18:15:48,980 [INFO] LogisticRegression -> CV ROC-AUC=0.8213 | PR-AUC=0.2439
+2026-12-13 18:15:54,791 [INFO] RandomForest -> CV ROC-AUC=0.8375 | PR-AUC=0.2403
+2026-12-13 18:16:07,422 [INFO] GradientBoosting -> CV ROC-AUC=0.8383 | PR-AUC=0.2719
+2026-12-13 18:16:10,604 [INFO] Saved top 20 ML upgrading predictions for 2024 using GradientBoosting
+2026-12-13 18:17:04,660 [INFO] ML dataset: n=6826, positive_rate=0.051, features=['exportRca', 'density', 'cog', 'normalizedPci', 'log_export', 'log_gms', 'fdi_share', 'ln_prod', 'max_lq_region']
+2026-12-13 18:17:04,796 [INFO] LogisticRegression -> CV ROC-AUC=0.8213 | PR-AUC=0.2439
+2026-12-13 18:17:09,772 [INFO] RandomForest -> CV ROC-AUC=0.8375 | PR-AUC=0.2403
+2026-12-13 18:17:24,354 [INFO] GradientBoosting -> CV ROC-AUC=0.8383 | PR-AUC=0.2719
+2026-12-13 18:17:27,790 [INFO] Saved top 20 ML upgrading predictions for 2024 using GradientBoosting

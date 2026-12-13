@@ -1,0 +1,22 @@
+Run started: 2026-12-13 17:59:21 
+[2015] raw=455296 | kept_unique_mst=449941
+[2016] raw=517695 | kept_unique_mst=513386
+[2017] raw=574831 | kept_unique_mst=569980
+Dang doc panel VES 2018-2024: D:/01. HOC HANH/13. UEH/05. MON HOC/HOC KY LUAN VAN/02. data & code pipeline/03. replication_output/VES_est_2018_2024.rds 
+Da loai nam 2020 (427506 dong) vi trung 99.9996% MST voi nam 2015.
+
+=== TONG HOP CHUOI VES 2015-2024 (LOAI 2020) ===
+Tong quan sat (firm-years): 5482723 
+So doanh nghiep duy nhat (unique MST): 1076926 
+    year  n_obs n_fdi n_soe
+   <int>  <int> <int> <int>
+1:  2015 449941  1389  2499
+2:  2016 513386  1318  2293
+3:  2017 569980  1164  2262
+4:  2018 585352  9351  2196
+5:  2019 641586 10776  2162
+6:  2021 719496 13420   442
+7:  2022 624027 11120  2076
+8:  2023 715334 13955  2116
+9:  2024 663621 12730  2106
+Da ghi tong hop VES: D:/01. HOC HANH/04. Cac du an hop tac NC/21. thay Nam_phan tich bctc/02. Trade_project/vn_competitiveness_atlas/data/processed/ves_industry_region_year.csv | So dong: 4059 

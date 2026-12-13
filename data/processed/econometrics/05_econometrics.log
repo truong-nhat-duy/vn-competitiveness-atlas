@@ -1,28 +1,28 @@
-Run started: 2026-12-13 08:47:26 
+Run started: 2026-12-13 18:17:41 
 OLS estimation, Dep. Var.: gain_rca_lead3
-Observations: 2,041
-Fixed-effects: hs2: 33,  year: 4
+Observations: 3,203
+Fixed-effects: hs2: 40,  year: 6
 Standard-errors: Clustered (hs2) 
-               Estimate Std. Error   t value  Pr(>|t|)    
-density        0.916730   0.315041  2.909873 0.0065291 ** 
-normalizedPci  0.036727   0.012817  2.865504 0.0072988 ** 
-fdi_share     -1.253314   0.639148 -1.960912 0.0586417 .  
-ln_prod        0.001757   0.010348  0.169741 0.8662828    
-max_lq_region  0.065774   0.027526  2.389527 0.0229325 *  
+               Estimate Std. Error   t value   Pr(>|t|)    
+density        1.284880   0.297675  4.316381 0.00010515 ***
+normalizedPci  0.039654   0.009533  4.159457 0.00016950 ***
+fdi_share     -0.447847   0.414581 -1.080240 0.28667046    
+ln_prod        0.002425   0.007416  0.327040 0.74538632    
+max_lq_region  0.047383   0.015875  2.984726 0.00488061 ** 
 ---
 Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
-RMSE: 0.216143     Adj. R2: 0.057384
-                 Within R2: 0.01489 
+RMSE: 0.20582     Adj. R2: 0.082635
+                Within R2: 0.026295
 OLS estimation, Dep. Var.: ln_prod
-Observations: 3,040
-Fixed-effects: reg_ind: 438,  year: 7
+Observations: 4,054
+Fixed-effects: reg_ind: 502,  year: 9
 Standard-errors: Clustered (reg_ind) 
-               Estimate Std. Error t value Pr(>|t|) 
-fdi_firm_share 1.234709   1.152361 1.07146  0.28455 
-ln_lq          0.414430   0.265373 1.56169  0.11909 
-soe_firm_share 2.854022   1.790537 1.59395  0.11167 
+               Estimate Std. Error t value  Pr(>|t|)    
+fdi_firm_share 2.418293   0.750943 3.22034 0.0013635 ** 
+ln_lq          0.664712   0.220249 3.01800 0.0026741 ** 
+soe_firm_share 2.636882   1.155304 2.28241 0.0228832 *  
 ---
 Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
-RMSE: 0.974432     Adj. R2: 0.665357
-                 Within R2: 0.038131
-Run finished: 2026-12-13 08:47:27 
+RMSE: 1.15791     Adj. R2: 0.595455
+                Within R2: 0.068793
+Run finished: 2026-12-13 18:17:42 
