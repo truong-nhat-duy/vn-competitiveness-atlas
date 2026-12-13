@@ -137,7 +137,19 @@ Scripts are numbered by pipeline stage and each writes its own `.log` next to it
 | `05_econometrics.R` | Estimate both TWFE models |
 | `05b_export_paper_assets.py` | Export LaTeX tables and figures |
 | `05c_robustness_econometrics.R` | Run the five robustness specifications |
+| `05d_vietfin_multilevel.R` | Vietfin-matched subsample models + financial-ratio Wald tests |
 | `06_build_web_data.py` | Bundle results into `web/data/atlas_bundle.json` |
+| `07_build_vn_geo.py` | Build GADM 4.1 geo layers for the dashboard (63 provinces, 6 regions, 4 KEZ; pre-NQ2022 boundaries) |
+| `07b_extract_osm.py` | Extract OSM infrastructure (motorway, rail, industrial landuse, airports) from the Geofabrik PBF into `web/data/geo/` |
+
+### Map layers and data caveats
+
+The dashboard's Vietnam map loads GeoJSON from `web/data/geo/`: `vn_provinces.geojson`
+(63 GADM provinces), `vn_regions6.geojson` (6 KT-XH regions, choropleth by VES firm
+count), `vn_kez.geojson` (4 KEZ polygons) and `osm_*.geojson` (motorway, rail,
+industrial zones, airports). The GADM/OSM files are illustrative geography, not
+official statistics. GADM 4.1 reflects the **pre-Nghị quyết 202/2025/QH15** 63-province
+system, so the map differs from the 34 current administrative units.
 
 ### Number traceability
 
