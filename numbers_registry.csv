@@ -45,3 +45,22 @@ vietfin_vsic2_industries,57,industries,data/processed/vietfin_vsic2_year.csv,202
 model3_n_vf,1488,firm-years,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Model 3 sample with financial ratios
 model3_wald_p,0.9101,p,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Joint Wald test of 3 ratio coefficients
 model3_n_clusters,32,clusters,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,"HS2 clusters, Model 3"
+mde_roa,1.919,effect units,data/processed/econometrics/05e_mde_vietfin.log,2026-12-14,"MDE 80% power, 5% alpha, med_roa"
+mde_gross_margin,1.8986,effect units,data/processed/econometrics/05e_mde_vietfin.log,2026-12-14,"MDE 80% power, 5% alpha, med_gross_margin"
+mde_debt_to_equity,0.0594,ratio,data/processed/econometrics/05e_mde_vietfin.log,2026-12-14,"MDE 80% power, 5% alpha, med_debt_to_equity"
+model3_adj_r2,0.05782,R2,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Adjusted R2 Model 3
+model3_within_r2,0.014363,R2,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Within R2 Model 3
+model3_density,0.887526,coef,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Model 3 density coefficient
+model3_pci,0.039822,coef,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Model 3 normalizedPci coefficient
+model3_max_lq,0.039346,coef,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Model 3 max_lq_region coefficient
+model3_med_roa,0.438837,coef,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Model 3 med_roa coefficient
+model3_med_gross_margin,-0.053704,coef,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Model 3 med_gross_margin coefficient
+model3_med_debt_to_equity,0.006902,coef,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Model 3 med_debt_to_equity coefficient
+model3_roa_p,0.526454,p,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Model 3 med_roa p-value
+model3_gross_margin_p,0.937346,p,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Model 3 med_gross_margin p-value
+model3_debt_p,0.747006,p,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Model 3 med_debt_to_equity p-value
+model3_f_stat,0.1798,F,data/processed/econometrics/05d_vietfin_multilevel.log,2026-12-14,Joint Wald F-statistic (3 ratios)
+model3_df_resid,1446,df,data/processed/econometrics/model_vietfin_multilevel.csv,2026-12-14,Residual degrees of freedom Model 3
+sd_med_roa,0.015662,effect units,data/processed/merged_hs4_ves_panel.csv,2026-12-14,SD of med_roa in Vietfin-matched sample
+vietfin_match_pct,75.69,pct,data/processed/03b_vietfin_vsic_crosswalk.log,2026-12-14,1491/1970 listed firms matched
+vietfin_match_pct_valid,97.83,pct,data/processed/03b_vietfin_vsic_crosswalk.log,2026-12-14,1491/1524 valid MST firms
