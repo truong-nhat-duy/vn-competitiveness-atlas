@@ -42,6 +42,10 @@ Write-Host "=== [4c/8] Unsupervised discovery: EDA, Factor Analysis, DBSCAN, BIR
 
 Write-Host "=== [5/8] Run econometrics (fixest) ===" -ForegroundColor Cyan
 & $RExe scripts/05_econometrics.R
+& $RExe scripts/05c_robustness_econometrics.R
+
+Write-Host "=== [5b/8] Export 300-DPI figures & LaTeX tables ===" -ForegroundColor Cyan
+& $PyExe scripts/05b_export_paper_assets.py
 
 Write-Host "=== [6/8] Build web JSON bundle ===" -ForegroundColor Cyan
 & $PyExe scripts/06_build_web_data.py

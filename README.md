@@ -55,7 +55,7 @@ The empirical design synthesizes five pillars from the regional development and 
 ## 3. Summary of Verified Findings
 
 ### 3.1 Structural Shift in Vietnam's Export Capabilities (2015–2024)
-Using Principal Component Analysis (PCA) and Gaussian Mixture Modeling (GMM) on `log_export`, `exportRca`, `log_gms`, `distance`, `cog`, and `normalizedPci` from the Harvard Atlas (`02. Trade_project`), Vietnam's HS4 export basket divides into four capability clusters:
+Using Factor Analysis, DBSCAN outlier filtering (`39` outliers, `3.4%`), Birch (`128` subclusters), Gaussian Mixture Modeling (`k = 3` minimum BIC `8,074.57`, `k = 4` max Silhouette `0.3382`), and SHAP (`cog` top driver at `0.1633`) on `log_export`, `exportRca`, `log_gms`, `distance`, `cog`, and `normalizedPci` from the Harvard Atlas (`02. Trade_project`), Vietnam's HS4 export basket divides into four capability clusters:
 
 | Capability Cluster | Products (2015 → 2024) | Export Share (2015 → 2024) | Representative HS4 Industries |
 |---|---:|---:|---|
@@ -77,7 +77,7 @@ Ranking Cluster C products with `RCA` in `[0.5, 1.0)` and latest exports `≥ US
 
 ### 3.3 International Benchmarking, Regional Agglomeration & Econometrics
 - **International Benchmarks (`intl_country_year_benchmarks.csv`):** Computed across **13 economies** (Vietnam, Thailand, Malaysia, Indonesia, Philippines, Singapore, China, South Korea, Japan, India, USA, Germany, Mexico) for 2015–2024 (`130` country-year rows).
-- **Regional VES Aggregation & Econometric Models (`02_extract_ves_agg.R`, `05_econometrics.R`):** `[Pending re-execution of updated 02_extract_ves_agg.R on VES_est_2018_2024.rds and 05_econometrics.R to populate regional LQ, FDI spillover, and product-space diversification estimates]`.
+- **Regional VES Aggregation & Econometric Models (`02_extract_ves_agg.R`, `05_econometrics.R`, `05c_robustness_econometrics.R`):** On `N = 2,041` non-RCA HS4 observations (HS2 + Year FE), `density` (`+0.9167`, `p = 0.0065`) and `normalizedPci` (`+0.0367`, `p = 0.0073`) show robust positive conditional associations with reaching `RCA >= 1` in 3 years across all 5 specifications (including 2-way cluster, FE Logit, excluding 2020–2021, and `RCA >= 0.3`). `fdi_share` (`-1.2533`, `p = 0.0586`) and `max_lq_region` (`+0.0658`, `p = 0.0229`) are suggestive in the full sample but lose significance when excluding COVID-19 years (`2020–2021`). In the VES regional model (`N = 3,040`), `ln_lq` (`+0.4144`, `SE = 0.2654`, `p = 0.1191`) is statistically insignificant (`MDE ≈ 0.74` log points at 80% power). Gradient Boosting (`ROC-AUC = 0.8394`) highlights Group C upgrading candidates when filtered by `COG > 0` (`HS 9029, 9028, 8536, 8202, 8512, 8507`). All frozen figures are indexed in `numbers_registry.csv`.
 
 ---
 
