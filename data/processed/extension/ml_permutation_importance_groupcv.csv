@@ -1,0 +1,10 @@
+feature,perm_auc_drop
+exportRca,0.2526
+log_export,0.0208
+normalizedPci,0.0149
+density,0.0145
+log_gms,0.0083
+cog,0.003
+fdi_share,0.0016
+ln_prod,0.0006
+max_lq_region,-0.0007

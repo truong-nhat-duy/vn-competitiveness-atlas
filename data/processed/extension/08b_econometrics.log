@@ -1,0 +1,128 @@
+Run started: 2026-12-14 13:57:29 
+Full RCA<1: N=6826 | Matched VES: N=3203 (46.9%)
+
+=== A. Selection: matched vs unmatched (density+PCI only) ===
+   matched     n   pos_rate mean_density    mean_pci  mean_rca
+    <lgcl> <int>      <num>        <num>       <num>     <num>
+1:    TRUE  3203 0.04932875    0.1918778  0.30890774 0.2127721
+2:   FALSE  3623 0.05271874    0.1984370 -0.07358537 0.1928623
+Test chênh lệch tỷ lệ chuyển đổi (matched vs not), cluster HS2:
+OLS estimation, Dep. Var.: gain_rca_lead3
+Observations: 6,826
+Fixed-effects: year: 7
+Standard-errors: Clustered (hs2) 
+             Estimate Std. Error   t value Pr(>|t|) 
+matchedTRUE -0.002169   0.012156 -0.178452  0.85875 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.220121     Adj. R2: 2.229e-4
+                 Within R2: 2.058e-5
+
+=== B. LPM vs Logit FE (average marginal effects, base sample) ===
+Logit N used = 2546 (LPM N = 3203); mean p(1-p) = 0.0517
+            term  logit_beta         ame     lpm_beta
+          <char>       <num>       <num>        <num>
+1:       density  29.9058650  1.54469936  1.284880015
+2: normalizedPci   1.0444009  0.05394545  0.039654106
+3:     fdi_share -17.1297628 -0.88478744 -0.447846780
+4:       ln_prod   0.5022792  0.02594375  0.002425255
+5: max_lq_region   1.1494729  0.05937263  0.047383184
+
+=== C. Jackknife leave-one-HS2-out ===
+            term          min         max share_p05
+          <char>        <num>       <num>     <num>
+1:       density  1.144528655  1.41093326         1
+2: normalizedPci  0.035099339  0.04430015         1
+3:     fdi_share -0.609878843 -0.21224046         0
+4:       ln_prod -0.001769039  0.01158754         0
+5: max_lq_region  0.037317575  0.05650207         1
+Density thấp nhất khi bỏ HS2 = 72 : 1.1445 
+
+=== D. Heterogeneity ===
+     year          term        est            lo         hi     n
+    <int>        <char>      <num>         <num>      <num> <int>
+ 1:  2015       density 1.83909596  0.5963628069 3.08182912   557
+ 2:  2015 normalizedPci 0.02879734 -0.0140834349 0.07167812   557
+ 3:  2016       density 1.28535833  0.3687148588 2.20200180   555
+ 4:  2016 normalizedPci 0.03803035  0.0006387667 0.07542192   555
+ 5:  2017       density 1.84425414  0.9489644073 2.73954388   555
+ 6:  2017 normalizedPci 0.06095270  0.0314294188 0.09047598   555
+ 7:  2018       density 0.94336512  0.2441465048 1.64258374   515
+ 8:  2018 normalizedPci 0.03751185  0.0120975338 0.06292617   515
+ 9:  2019       density 0.99633186  0.4279812145 1.56468251   511
+10:  2019 normalizedPci 0.03305979  0.0037296831 0.06238990   511
+11:  2021       density 0.49209617 -0.7577004315 1.74189278   505
+12:  2021 normalizedPci 0.03659203  0.0011065349 0.07207753   505
+Tương tác theo dải RCA (toàn mẫu):
+OLS estimation, Dep. Var.: gain_rca_lead3
+Observations: 6,826
+Fixed-effects: hs2: 95,  year: 7
+Standard-errors: Clustered (hs2) 
+                              Estimate Std. Error   t value   Pr(>|t|)    
+rca_c::0.3-0.7:density        0.309063   0.059174  5.222911 1.0542e-06 ***
+rca_c::0.7-1.0:density        1.100744   0.162532  6.772489 1.0863e-09 ***
+rca_c::0.3-0.7:normalizedPci  0.011568   0.010654  1.085796 2.8035e-01    
+rca_c::0.7-1.0:normalizedPci -0.009934   0.037079 -0.267904 7.8936e-01    
+density                       0.422600   0.164688  2.566069 1.1866e-02 *  
+normalizedPci                 0.024476   0.007556  3.239255 1.6572e-03 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.202039     Adj. R2: 0.145326
+                 Within R2: 0.088433
+Tương tác density x PCI:
+OLS estimation, Dep. Var.: gain_rca_lead3
+Observations: 6,826
+Fixed-effects: hs2: 95,  year: 7
+Standard-errors: Clustered (hs2) 
+                       Estimate Std. Error   t value   Pr(>|t|)    
+density                1.073133   0.182188  5.890251 5.9561e-08 ***
+normalizedPci          0.040934   0.020273  2.019122 4.6323e-02 *  
+density:normalizedPci -0.042458   0.093639 -0.453421 6.5129e-01    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.209963     Adj. R2: 0.077378
+                 Within R2: 0.015524
+Kiểm soát RCA hiện tại (mean reversion/ngưỡng):
+OLS estimation, Dep. Var.: gain_rca_lead3
+Observations: 6,826
+Fixed-effects: hs2: 95,  year: 7
+Standard-errors: Clustered (hs2) 
+                   Estimate Std. Error   t value   Pr(>|t|)    
+density            0.427485   0.166410  2.568868 1.1777e-02 *  
+normalizedPci      0.023844   0.007462  3.195404 1.9016e-03 ** 
+exportRca         -0.021549   0.062487 -0.344855 7.3097e-01    
+I(I(exportRca^2))  0.383517   0.091475  4.192606 6.2346e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.200675     Adj. R2: 0.157079
+                 Within R2: 0.100701
+
+=== Mô hình có kiểm soát RCA trên mẫu khớp VES ===
+OLS estimation, Dep. Var.: gain_rca_lead3
+Observations: 3,203
+Fixed-effects: hs2: 40,  year: 6
+Standard-errors: Clustered (hs2) 
+                   Estimate Std. Error  t value   Pr(>|t|)    
+density            0.680410   0.293216  2.32051 2.5635e-02 *  
+normalizedPci      0.029583   0.009558  3.09520 3.6315e-03 ** 
+exportRca         -0.167209   0.067644 -2.47190 1.7910e-02 *  
+I(I(exportRca^2))  0.559753   0.120577  4.64227 3.8452e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.195686     Adj. R2: 0.171008
+                 Within R2: 0.119816
+
+=== E. Diagnostics ===
+              density normalizedPci fdi_share ln_prod max_lq_region
+density         1.000        -0.619     0.059  -0.174         0.183
+normalizedPci  -0.619         1.000     0.042   0.118        -0.316
+fdi_share       0.059         0.042     1.000   0.062         0.071
+ln_prod        -0.174         0.118     0.062   1.000        -0.211
+max_lq_region   0.183        -0.316     0.071  -0.211         1.000
+VIF:
+      density normalizedPci     fdi_share       ln_prod max_lq_region 
+         1.68          1.77          1.03          1.08          1.17 
+Số HS2 cluster: 40 | số năm: 6 (2022-24 không có lead3; 2020 loại do VES trùng)
+Fitted LPM ngoài [0,1]: 587 / 3203 
+Breusch-Pagan-like: cor(r^2, fit) = 0.255  => cluster SE cần thiết
+Run finished: 2026-12-14 13:57:41 

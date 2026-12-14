@@ -1,0 +1,16 @@
+﻿scheme,model,n_eval,pos_rate,roc_auc,pr_auc,brier
+"Stratified (cũ, rò rỉ)",GB: toàn bộ,6826,0.0511,0.8383,0.2719,0.0428
+"Stratified (cũ, rò rỉ)",GB: bỏ exportRca,6826,0.0511,0.8295,0.2419,0.0437
+"Stratified (cũ, rò rỉ)","GB: chỉ cấu trúc (density,cog,PCI)",6826,0.0511,0.6768,0.1,0.0482
+"Stratified (cũ, rò rỉ)",LR: chỉ exportRca,6826,0.0511,0.8173,0.2436,0.1667
+"Stratified (cũ, rò rỉ)",LR: toàn bộ,6826,0.0511,0.8213,0.2439,0.1693
+GroupKFold theo HS4,GB: toàn bộ,6826,0.0511,0.8175,0.2289,0.0445
+GroupKFold theo HS4,GB: bỏ exportRca,6826,0.0511,0.8125,0.2227,0.0444
+GroupKFold theo HS4,"GB: chỉ cấu trúc (density,cog,PCI)",6826,0.0511,0.6448,0.0834,0.0499
+GroupKFold theo HS4,LR: chỉ exportRca,6826,0.0511,0.8145,0.2392,0.1669
+GroupKFold theo HS4,LR: toàn bộ,6826,0.0511,0.8156,0.2329,0.1704
+Temporal expanding,GB: toàn bộ,3883,0.051,0.8155,0.2193,0.0467
+Temporal expanding,GB: bỏ exportRca,3883,0.051,0.803,0.2135,0.0484
+Temporal expanding,"GB: chỉ cấu trúc (density,cog,PCI)",3883,0.051,0.6279,0.086,0.0493
+Temporal expanding,LR: chỉ exportRca,3883,0.051,0.8329,0.2568,0.1785
+Temporal expanding,LR: toàn bộ,3883,0.051,0.8167,0.2255,0.1737
