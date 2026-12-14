@@ -115,6 +115,37 @@ def compute_ves_regional_metrics() -> None:
         ves_nat["prod_mVND_worker"] = (ves_nat["nat_rev_bVND"] * 1000) / ves_nat["nat_labor"].replace(0, np.nan)
 
         merged = vn_vsic2.merge(ves_nat, on=["vsic2", "year"], how="left")
+
+        # ---- Ghep ty so tai chinh DN niem yet (Vietfin) theo (vsic2, year), quan he m:1 ----
+        vf_fp = os.path.join(PROC, "vietfin_vsic2_year.csv")
+        if os.path.exists(vf_fp):
+            vf = pd.read_csv(vf_fp, dtype={"vsic2": str})
+            vf["vsic2"] = vf["vsic2"].str.zfill(2)
+            vf["year"] = vf["year"].astype(int)
+            # Khoa ben phai phai duy nhat -> dam bao m:1 (khong nhan dong)
+            assert not vf.duplicated(subset=["vsic2", "year"]).any(), "vietfin_vsic2_year trung khoa"
+            vf_cols = [c for c in vf.columns if c.startswith("med_")] + ["n_firms_listed"]
+
+            n_before = len(merged)
+            merged = merged.merge(vf[["vsic2", "year"] + vf_cols], on=["vsic2", "year"], how="left")
+            assert len(merged) == n_before, "merge Vietfin lam nhan dong (phai la m:1)"
+
+            unm = merged["med_roa"].isna().mean()
+            logging.info(
+                "Vietfin VSIC2xYear -> merged_hs4_ves_panel: unmatched %.2f%% (%d/%d dong); "
+                "matched %d dong tren %d nganh VSIC-2",
+                100 * unm, int(merged["med_roa"].isna().sum()), len(merged),
+                int(merged["med_roa"].notna().sum()),
+                merged.loc[merged["med_roa"].notna(), "vsic2"].nunique(),
+            )
+        else:
+            logging.warning("Thieu %s; bo qua buoc ghep ty so Vietfin.", vf_fp)
+
+        # Khong pha vo cac cot hien co
+        for c in ["density", "normalizedPci", "fdi_share", "max_lq_region",
+                  "gain_rca_lead3", "exportRca"]:
+            assert c in merged.columns, f"Mat cot bat buoc sau khi ghep: {c}"
+
         merged.to_parquet(os.path.join(PROC, "merged_hs4_ves_panel.parquet"), index=False)
         merged.to_csv(os.path.join(PROC, "merged_hs4_ves_panel.csv"), index=False, encoding="utf-8-sig")
         logging.info("Saved merged_hs4_ves_panel.parquet & .csv (%d rows)", len(merged))

@@ -1,0 +1,71 @@
+Run started: 2026-12-13 18:51:58 
+Seed: 20261213
+
+DN niem yet trong company_master: 1970
+Co tax_id tho (dim_company): 1525
+MST hop le sau fix_mst (10 chu so): 1524 (77.36% tren 1970)
+
+VES_est_2018_2024.rds: 4376922 dong, 1019607 MST duy nhat
+  -> bang tra (uu tien): 1019607 MST duy nhat co vsic5
+
+Doc nguon bo sung dn2015-2018_fin.rds:
+  [2015] raw=455296 | mst+vsic5 hop le=450783
+  [2016] raw=517695 | mst+vsic5 hop le=514282
+  [2017] raw=574831 | mst+vsic5 hop le=569493
+  [2018] raw=622388 | mst+vsic5 hop le=619586
+  -> bang tra (bo sung): 741949 MST duy nhat co vsic5
+
+=== TY LE KHOP MST -> VSIC-2 ===
+Khop / 1970 DN niem yet       : 1491 (75.69%)
+Khop / 1524 DN co MST hop le  : 1491 (97.83%)
+
+Phan theo nguon khop:
+        match_source     N
+              <char> <int>
+1: VES_est_2018_2024  1367
+2:         no_tax_id   446
+3:   VES_dn2015_2018   124
+4:  unmatched_in_VES    33
+
+Phan bo VSIC-2 (top 20):
+     vsic2     N
+    <char> <int>
+ 1:     46   195
+ 2:     68   118
+ 3:     42    95
+ 4:     10    71
+ 5:     52    71
+ 6:     23    67
+ 7:     41    64
+ 8:     35    54
+ 9:     36    52
+10:     66    47
+11:     64    37
+12:     20    34
+13:     21    33
+14:     71    31
+15:     47    31
+16:     11    30
+17:     25    30
+18:     50    28
+19:     22    27
+20:     38    27
+     vsic2     N
+    <char> <int>
+
+Tong so nganh VSIC-2 khac nhau: 69
+
+Phan bo vung (region):
+                          region     N
+                          <char> <int>
+1:               Red River Delta   603
+2:                     Southeast   498
+3:                          <NA>   489
+4: North Central & Central Coast   180
+5:            Mekong River Delta    91
+6: Northern Midlands & Mountains    69
+7:             Central Highlands    40
+
+Da ghi crosswalk: D:/01. HOC HANH/04. Cac du an hop tac NC/21. thay Nam_phan tich bctc/02. Trade_project/vn_competitiveness_atlas/data/processed/vietfin_vsic2_crosswalk.csv | So dong: 1970 
+Da xoa tep tam chua MST: D:/01. HOC HANH/04. Cac du an hop tac NC/21. thay Nam_phan tich bctc/02. Trade_project/vn_competitiveness_atlas/data/processed/_tmp/company_master_taxid.csv 
+Run finished: 2026-12-13 18:54:52 

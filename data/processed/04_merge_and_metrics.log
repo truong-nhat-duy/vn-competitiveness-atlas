@@ -49,3 +49,9 @@
 2026-12-13 18:08:31,903 [INFO] Saved ves_region_vsic2_lq.csv (4059 rows)
 2026-12-13 18:08:31,950 [INFO] Crosswalk HS2->VSIC2 unmatched rate on VN HS4 rows: 42.16%
 2026-12-13 18:08:32,350 [INFO] Saved merged_hs4_ves_panel.parquet & .csv (12426 rows)
+2026-12-13 22:53:00,573 [INFO] Saved intl_country_year_benchmarks.csv (130 rows)
+2026-12-13 22:53:00,701 [INFO] Saved vn_hs4_panel_2015_2024.parquet (12426 rows)
+2026-12-13 22:53:00,854 [INFO] Saved ves_region_vsic2_lq.csv (4059 rows)
+2026-12-13 22:53:00,885 [INFO] Crosswalk HS2->VSIC2 unmatched rate on VN HS4 rows: 42.16%
+2026-12-13 22:53:00,932 [INFO] Vietfin VSIC2xYear -> merged_hs4_ves_panel: unmatched 60.82% (7557/12426 dong); matched 4869 dong tren 19 nganh VSIC-2
+2026-12-13 22:53:01,414 [INFO] Saved merged_hs4_ves_panel.parquet & .csv (12426 rows)

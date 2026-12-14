@@ -1,0 +1,8 @@
+2026-12-13 18:56:11,711 [INFO] Crosswalk: 1970 ticker, 1491 co vsic2 (75.69%)
+2026-12-13 18:56:11,749 [INFO] company_master: 1970 dong | sector non-null=0 | industry non-null=0
+2026-12-13 18:56:11,789 [INFO] Da ghi D:\01. HOC HANH\04. Cac du an hop tac NC\21. thay Nam_phan tich bctc\02. Trade_project\vn_competitiveness_atlas\data\processed\vietfin_industry_master.csv (79 dong)
+2026-12-13 18:56:11,867 [INFO] fact_ratio_summary RATIO_YEAR 2018-2024: 9831 dong, 1482 ticker, 7 nam
+2026-12-13 18:56:11,879 [INFO] Ty le dong ratio khong co vsic2: 1.99% (196/9831 dong)
+2026-12-13 18:56:11,909 [INFO] Tong hop vsic2 x year: 483 o, con 396 o sau loc k-anonymity (n >= 3)
+2026-12-13 18:56:11,925 [INFO] Da ghi D:\01. HOC HANH\04. Cac du an hop tac NC\21. thay Nam_phan tich bctc\02. Trade_project\vn_competitiveness_atlas\data\processed\vietfin_vsic2_year.csv (396 dong, 57 nganh VSIC-2, nam 2018-2024)
+2026-12-13 18:56:46,528 [INFO] Da ghi 88020 dong ratio (1525 ticker) -> D:\01. HOC HANH\04. Cac du an hop tac NC\21. thay Nam_phan tich bctc\02. Trade_project\vn_competitiveness_atlas\data\processed\vietfin_ratios_raw_merged.parquet
