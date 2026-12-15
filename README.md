@@ -192,4 +192,4 @@ They are presentational only and carry no data content.
 
 - [Harvard Growth Lab Atlas](https://growthlab.app/) · [Growth Lab API docs](https://github.com/harvard-growth-lab/api-docs)
 - [Vietfin Analytics](https://github.com/truong-nhat-duy/vietfin-analytics)
-- [VAT Reduction Impact, Post-COVID Vietnam (VES)](https://github.com/truong-nhat-duy/vat-reduction-impact-post-covid19-vietnam)
+- [VAT Reduction Impact, Post-COVID Vietnam (VES)](https://truong-nhat-duy.github.io/vat-reduction-impact-post-covid19-vietnam-web/)
