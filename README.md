@@ -4,15 +4,17 @@
 
 [![Deploy static web to GitHub Pages](https://github.com/truong-nhat-duy/vn-competitiveness-atlas/actions/workflows/pages.yml/badge.svg)](https://github.com/truong-nhat-duy/vn-competitiveness-atlas/actions/workflows/pages.yml)
 
-| | |
+**Language:** **English** | [Tiếng Việt](README.vi.md)
+
+| Portal & Documents | Link |
 |---|---|
-| **Interactive dashboard** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/ |
-| **Full academic paper** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/paper.html |
-| **Full thesis (PDF)** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/thesis.pdf |
+| **Dashboard** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/ |
+| **Full Paper** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/paper.html |
+| **Full Thesis (PDF)** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/thesis.pdf |
 | **Policy Brief (VI/EN)** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/policy_brief.html |
 | **Author** | Trương Nhật Duy — Fulbright School of Public Policy and Management (FSPPM) & University of Economics Ho Chi Minh City (UEH) |
 | **Advisor** | Dr. Huỳnh Nhật Nam |
-| **Status** | Completed Master's Thesis & Research Portal (2015–2024). Estimates represent conditional associations rather than causal effects. |
+| **Status** | Completed Master's Thesis & Research Portal (2015–2024). All web pages include a **VI / EN** language toggle. Estimates represent conditional associations rather than causal effects. |
 
 ---
 
@@ -118,9 +120,11 @@ vn_competitiveness_atlas/
 │   ├── raw_public/             # Cached public Harvard Atlas & World Bank WDI/WGI pulls
 │   └── processed/              # Anonymised regional aggregates, econometrics, ML & extension CSVs
 ├── scripts/                    # Numbered reproducible R/Python/PowerShell pipeline (01 -> 09)
-├── web/                        # Static GitHub Pages portal (dashboard + academic paper)
+├── web/                        # Static GitHub Pages portal (dashboard, paper, policy brief & thesis PDF)
 │   ├── index.html              # Interactive bilingual (VI/EN) dashboard with ECharts & Leaflet GIS
-│   ├── paper.html              # Full bilingual working paper
+│   ├── paper.html              # Full bilingual (VI/EN) working paper
+│   ├── policy_brief.html       # Bilingual (VI/EN) policy brief
+│   ├── thesis.pdf              # Full compiled Master's thesis (PDF)
 │   ├── data/                   # Bundled JSON & GeoJSON layers
 │   └── assets/figures/         # Exported charts and thesis figures
 ├── numbers_registry.csv        # Traceability ledger linking reported metrics to CSV outputs
