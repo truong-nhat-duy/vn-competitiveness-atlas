@@ -65,3 +65,36 @@ normalizedPci         0.0149
       ln_prod         0.0006
 max_lq_region        -0.0007
 2026-12-14 10:55:45,538 [INFO] Done.
+2026-12-25 19:49:05,530 [INFO] n=6826, pos=0.0511, products=1068, years=[np.int64(2015), np.int64(2016), np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021)]
+2026-12-25 19:49:05,549 [INFO] Positive rate | RCA>=0.7: 0.2829 (n=463) ; RCA<0.7: 0.0343 (n=6363)
+2026-12-25 19:49:17,660 [INFO] Stratified (cũ, rò rỉ)   GB: toàn bộ                          AUC=0.8383 PR=0.2719 Brier=0.0428
+2026-12-25 19:49:40,312 [INFO] Stratified (cũ, rò rỉ)   GB: bỏ exportRca                     AUC=0.8295 PR=0.2419 Brier=0.0437
+2026-12-25 19:49:54,592 [INFO] Stratified (cũ, rò rỉ)   GB: chỉ cấu trúc (density,cog,PCI)   AUC=0.6768 PR=0.1000 Brier=0.0482
+2026-12-25 19:49:54,764 [INFO] Stratified (cũ, rò rỉ)   LR: chỉ exportRca                    AUC=0.8173 PR=0.2436 Brier=0.1667
+2026-12-25 19:49:55,047 [INFO] Stratified (cũ, rò rỉ)   LR: toàn bộ                          AUC=0.8213 PR=0.2439 Brier=0.1693
+2026-12-25 19:50:20,786 [INFO] GroupKFold theo HS4      GB: toàn bộ                          AUC=0.8175 PR=0.2289 Brier=0.0445
+2026-12-25 19:50:43,349 [INFO] GroupKFold theo HS4      GB: bỏ exportRca                     AUC=0.8125 PR=0.2227 Brier=0.0444
+2026-12-25 19:50:54,340 [INFO] GroupKFold theo HS4      GB: chỉ cấu trúc (density,cog,PCI)   AUC=0.6448 PR=0.0834 Brier=0.0499
+2026-12-25 19:50:54,387 [INFO] GroupKFold theo HS4      LR: chỉ exportRca                    AUC=0.8145 PR=0.2392 Brier=0.1669
+2026-12-25 19:50:54,514 [INFO] GroupKFold theo HS4      LR: toàn bộ                          AUC=0.8156 PR=0.2329 Brier=0.1704
+2026-12-25 19:51:04,267 [INFO] Temporal expanding       GB: toàn bộ                          AUC=0.8155 PR=0.2193 Brier=0.0467
+2026-12-25 19:51:11,514 [INFO] Temporal expanding       GB: bỏ exportRca                     AUC=0.8030 PR=0.2135 Brier=0.0484
+2026-12-25 19:51:15,887 [INFO] Temporal expanding       GB: chỉ cấu trúc (density,cog,PCI)   AUC=0.6279 PR=0.0860 Brier=0.0493
+2026-12-25 19:51:15,934 [INFO] Temporal expanding       LR: chỉ exportRca                    AUC=0.8329 PR=0.2568 Brier=0.1785
+2026-12-25 19:51:16,013 [INFO] Temporal expanding       LR: toàn bộ                          AUC=0.8167 PR=0.2255 Brier=0.1737
+2026-12-25 19:51:17,994 [INFO] Cluster-bootstrap 95% CI (GroupKFold GB full):
+ metric   lo95   hi95
+roc_auc 0.7880 0.8433
+ pr_auc 0.1858 0.2817
+2026-12-25 19:51:38,750 [INFO] Permutation importance:
+      feature  perm_auc_drop
+    exportRca         0.2526
+   log_export         0.0208
+normalizedPci         0.0149
+      density         0.0145
+      log_gms         0.0083
+          cog         0.0030
+    fdi_share         0.0016
+      ln_prod         0.0006
+max_lq_region        -0.0007
+2026-12-25 19:51:41,277 [INFO] Done.

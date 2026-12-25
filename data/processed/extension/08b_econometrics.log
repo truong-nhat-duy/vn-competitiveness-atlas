@@ -1,7 +1,22 @@
-Run started: 2026-12-14 13:57:29 
+Run started: 2026-12-25 19:51:47 
 Full RCA<1: N=6826 | Matched VES: N=3203 (46.9%)
 
 === A. Selection: matched vs unmatched (density+PCI only) ===
+                           mA_full            mA_base
+                       Full N=6826        VES-matched
+Dependent Var.:     gain_rca_lead3     gain_rca_lead3
+                                                     
+density          1.068*** (0.1801)  1.293*** (0.2990)
+normalizedPci   0.0322*** (0.0079) 0.0403*** (0.0096)
+Fixed-Effects:  ------------------ ------------------
+hs2                            Yes                Yes
+year                           Yes                Yes
+_______________ __________________ __________________
+S.E.: Clustered            by: hs2            by: hs2
+Observations                 6,826              3,203
+Within R2                  0.01547            0.02323
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
    matched     n   pos_rate mean_density    mean_pci  mean_rca
     <lgcl> <int>      <num>        <num>       <num>     <num>
 1:    TRUE  3203 0.04932875    0.1918778  0.30890774 0.2127721
@@ -96,6 +111,24 @@ I(I(exportRca^2))  0.383517   0.091475  4.192606 6.2346e-05 ***
 Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
 RMSE: 0.200675     Adj. R2: 0.157079
                  Within R2: 0.100701
+                                 mD3               mD3b
+                                Full        VES-matched
+Dependent Var.:       gain_rca_lead3     gain_rca_lead3
+                                                       
+density             0.4275* (0.1664)   0.6804* (0.2932)
+normalizedPci      0.0238** (0.0075)  0.0296** (0.0096)
+exportRca           -0.0215 (0.0625)  -0.1672* (0.0676)
+I(I(exportRca^2)) 0.3835*** (0.0915) 0.5598*** (0.1206)
+Fixed-Effects:    ------------------ ------------------
+hs2                              Yes                Yes
+year                             Yes                Yes
+_________________ __________________ __________________
+S.E.: Clustered              by: hs2            by: hs2
+Observations                   6,826              3,203
+R2                           0.16992            0.18343
+Within R2                    0.10070            0.11982
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
 
 === Mô hình có kiểm soát RCA trên mẫu khớp VES ===
 OLS estimation, Dep. Var.: gain_rca_lead3
@@ -125,4 +158,4 @@ VIF:
 Số HS2 cluster: 40 | số năm: 6 (2022-24 không có lead3; 2020 loại do VES trùng)
 Fitted LPM ngoài [0,1]: 587 / 3203 
 Breusch-Pagan-like: cor(r^2, fit) = 0.255  => cluster SE cần thiết
-Run finished: 2026-12-14 13:57:41 
+Run finished: 2026-12-25 19:51:59 
