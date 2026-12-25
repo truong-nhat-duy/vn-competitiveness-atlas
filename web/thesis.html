@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Toàn văn Luận văn (VI/EN) | Vietnam Competitiveness Atlas</title>
+  <meta name="description" content="Toàn văn Luận văn Thạc sĩ song ngữ Việt–Anh: Định vị Năng lực Cạnh tranh Ngành, Sản phẩm và Vùng Kinh tế của Việt Nam (2015–2024).">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <div id="prog"></div>
+  <header class="top">
+    <div class="wrap">
+      <nav>
+        <a href="index.html">← <span class="vi-only">Dashboard</span><span class="en-only">Dashboard</span></a>
+        <a href="paper.html"><span class="vi-only">Bài báo</span><span class="en-only">Paper</span></a>
+        <a href="policy_brief.html"><span class="vi-only">Policy Brief</span><span class="en-only">Policy Brief</span></a>
+        <a href="#ch1"><span class="vi-only">Ch.1</span><span class="en-only">Ch.1</span></a>
+        <a href="#ch2"><span class="vi-only">Ch.2</span><span class="en-only">Ch.2</span></a>
+        <a href="#ch3"><span class="vi-only">Ch.3</span><span class="en-only">Ch.3</span></a>
+        <a href="#ch4"><span class="vi-only">Ch.4</span><span class="en-only">Ch.4</span></a>
+        <a href="#ch5"><span class="vi-only">Ch.5</span><span class="en-only">Ch.5</span></a>
+        <a href="#appendix"><span class="vi-only">Phụ lục</span><span class="en-only">Appendix</span></a>
+        <a href="#refs"><span class="vi-only">Tài liệu</span><span class="en-only">References</span></a>
+      </nav>
+      <div class="ctrl">
+        <button id="bvi" class="on" type="button">VI</button>
+        <button id="ben" type="button">EN</button>
+        <button id="bimg" class="on" type="button" aria-label="Toggle images" title="Ẩn/Hiện hình ảnh">&#9635;</button>
+        <button id="bth" type="button" aria-label="theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap reader">
+    <article>
+      <div class="banner">
+        <strong class="vi-only">TOÀN VĂN LUẬN VĂN THẠC SĨ · ẤN BẢN HTML SONG NGỮ (VI/EN)</strong>
+        <strong class="en-only">MASTER'S THESIS · BILINGUAL HTML EDITION (VI/EN)</strong>
+        <span class="vi-only">Mọi số liệu đều truy ngược về tệp kết quả qua <code>numbers_registry.csv</code>. Các hệ số hồi quy phản ánh <em>liên hệ có điều kiện</em> (conditional associations), không phải tác động nhân quả thuần túy.</span>
+        <span class="en-only">All reported figures trace to verified pipeline outputs via <code>numbers_registry.csv</code>. Econometric coefficients represent <em>conditional associations</em> rather than causal treatment effects.</span>
+      </div>
+
+      <h1 class="vi-only">Định vị Năng lực Cạnh tranh Ngành, Sản phẩm và Vùng Kinh tế của Việt Nam (2015–2024): Không gian Sản phẩm, Nền tảng Doanh nghiệp và Nâng cấp Chuỗi Giá trị</h1>
+      <h1 class="en-only">Positioning Vietnam's Sectoral, Product, and Regional Competitiveness (2015–2024): Product Space, Enterprise Foundations, and Global Value Chain Upgrading</h1>
+
+      <p class="sub">
+        Trương Nhật Duy · FSPPM &amp; UEH · <span class="vi-only">GVHD: TS. Huỳnh Nhật Nam</span><span class="en-only">Advisor: Dr. Huỳnh Nhật Nam</span> ·
+        <a href="thesis.pdf" target="_blank" rel="noopener">📑 <span class="vi-only">Tải bản PDF gốc</span><span class="en-only">Download Original PDF</span></a> ·
+        <a href="paper.html">📄 <span class="vi-only">Tóm tắt Bài báo</span><span class="en-only">Research Paper</span></a> ·
+        <a href="policy_brief.html">📋 <span class="vi-only">Policy Brief</span><span class="en-only">Policy Brief</span></a>
+      </p>
+
+      <!-- ABSTRACT -->
+      <section id="abstract">
+        <h2><span class="vi-only">Tóm tắt Luận văn</span><span class="en-only">Thesis Abstract</span></h2>
+        <p class="vi-only">Luận văn nghiên cứu quá trình chuyển dịch cơ cấu xuất khẩu và nâng cấp năng lực cạnh tranh của Việt Nam giai đoạn 2015–2024 thông qua kiến trúc dữ liệu đa tầng kết hợp: (i) <strong>161.531</strong> quan sát thương mại song phương cấp HS4 của 13 nền kinh tế đối chiếu từ Harvard Growth Lab Atlas; (ii) <strong>5.481.198</strong> quan sát doanh nghiệp–năm (từ <strong>1.076.926</strong> doanh nghiệp duy nhất) thuộc Điều tra Doanh nghiệp Việt Nam (VES 2015–2024, loại trừ năm 2020 do trùng lặp 99,9996% mã số thuế với năm 2015) được tổng hợp ẩn danh thành <strong>4.059</strong> ô ngành VSIC-2 × 6 vùng × năm; và (iii) dữ liệu báo cáo tài chính của <strong>1.970</strong> doanh nghiệp niêm yết trên nền tảng Vietfin ghép nối trực tiếp qua mã số thuế (đạt tỷ lệ khớp 97,83% trong nhóm có MST 10 chữ số hợp lệ). Bằng việc kết hợp phân cụm không giám sát (Factor Analysis → DBSCAN → BIRCH → GMM <em>k</em>=3 → SHAP), kinh tế lượng hiệu ứng cố định hai chiều (TWFE) và học máy kiểm định ngoài mẫu không rò rỉ (GroupKFold &amp; Temporal CV), luận văn chứng minh rằng xác suất một sản phẩm chưa có lợi thế so sánh bứt phá vượt ngưỡng <code>RCA ≥ 1</code> sau ba năm gắn kết bền vững với <strong>mật độ năng lực liên quan</strong> (<code>+1,2849</code>, <code>p = 0,0001</code>), <strong>độ phức tạp sản phẩm</strong> (<code>+0,0397</code>, <code>p = 0,0002</code>) và <strong>kết tụ cụm ngành vùng</strong> (<code>+0,0474</code>, <code>p = 0,0049</code>). Ngược lại, tỷ trọng doanh nghiệp FDI không có ý nghĩa ở cấp sản phẩm (<code>−0,4478</code>, <code>p = 0,2867</code>) nhưng tương quan dương mạnh với năng suất lao động ở cấp vùng–ngành (<code>+2,4183</code>, <code>p = 0,0014</code>). Kênh tài chính của doanh nghiệp niêm yết chưa cho thấy bằng chứng tác động trực tiếp (Wald <code>p = 0,910</code>, MDE ROA = 1,92). Trên phương diện dự báo, quán tính cận ngưỡng (<code>RCA ∈ [0,7; 1,0)</code> đạt tỷ lệ bứt phá 28,29% so với 3,43% ở nhóm dưới 0,7) chi phối hiệu năng ngoài mẫu, nhưng việc áp đặt bộ lọc <code>COG &gt; 0</code> cho phép sàng lọc chính xác các ngành cơ khí – điện tử chiến lược (<code>HS 9029</code>, <code>9028</code>, <code>8536</code>, <code>8512</code>, <code>8507</code>) phục vụ quy hoạch công nghiệp theo địa bàn 34 tỉnh mới theo Nghị quyết <code>202/2025/QH15</code>.</p>
+
+        <p class="en-only">This thesis investigates Vietnam's export structural transformation and industrial upgrading over 2015–2024 using a synchronized multi-level dataset integrating: (i) <strong>161,531</strong> HS4 bilateral trade observations across 13 comparator economies from the Harvard Growth Lab Atlas; (ii) <strong>5,481,198</strong> firm-year observations (covering <strong>1,076,926</strong> unique enterprises) from the Vietnam Enterprise Survey (VES 2015–2024, excluding 2020 due to a 99.9996% tax-ID duplication with 2015), anonymised into <strong>4,059</strong> VSIC-2 × 6-region × year cells; and (iii) financial statements of <strong>1,970</strong> listed enterprises from the Vietfin platform linked via 10-digit tax identifiers (97.83% match rate among valid tax IDs). Combining unsupervised discovery (Factor Analysis → DBSCAN → BIRCH → GMM <em>k</em>=3 → SHAP), two-way fixed effects (TWFE) econometrics, and leakage-free out-of-sample machine learning (HS4 GroupKFold &amp; Temporal CV), the study demonstrates that the three-year probability of crossing <code>RCA ≥ 1</code> is robustly associated with <strong>relatedness density</strong> (<code>+1.2849</code>, <code>p = 0.0001</code>), <strong>product complexity</strong> (<code>+0.0397</code>, <code>p = 0.0002</code>), and <strong>regional agglomeration</strong> (<code>+0.0474</code>, <code>p = 0.0049</code>). By contrast, FDI firm share is statistically insignificant at the product level (<code>−0.4478</code>, <code>p = 0.2867</code>) yet strongly correlated with labour productivity within region–industry cells (<code>+2.4183</code>, <code>p = 0.0014</code>). Listed-firm financial ratios show no detectable direct upgrading channel (joint Wald <code>p = 0.910</code>, low-power MDE ROA = 1.92). While near-threshold inertia dominates pure forecasting (<code>28.29%</code> entry rate for <code>RCA ∈ [0.7, 1.0)</code> vs. <code>3.43%</code> below 0.7), applying a positive Complexity Outlook Gain filter (<code>COG &gt; 0</code>) isolates high-spillover engineering and electrical targets (<code>HS 9029</code>, <code>9028</code>, <code>8536</code>, <code>8512</code>, <code>8507</code>) aligned with Vietnam's 34 consolidated provinces under Resolution <code>202/2025/QH15</code>.</p>
+      </section>
+
+      <!-- CHAPTER 1 -->
+      <section id="ch1">
+        <h2><span class="vi-only">Chương 1. Giới thiệu và Bối cảnh Nghiên cứu</span><span class="en-only">Chapter 1. Introduction and Research Context</span></h2>
+
+        <h3><span class="vi-only">1.1. Đặt vấn đề</span><span class="en-only">1.1. Research Motivation</span></h3>
+        <p class="vi-only">Trong thập kỷ 2015–2024, Việt Nam nằm trong nhóm nền kinh tế có tốc độ mở rộng xuất khẩu nhanh nhất châu Á. Theo chuỗi dữ liệu thương mại quốc tế từ Harvard Growth Lab Atlas, tổng kim ngạch xuất khẩu hàng hóa của Việt Nam tăng gấp 2,46 lần, từ <strong>180,64 tỷ USD</strong> năm 2015 lên <strong>445,17 tỷ USD</strong> năm 2024, vượt qua Malaysia (415,92 tỷ USD) và Thái Lan (370,69 tỷ USD) để vươn lên vị trí thứ 9 trong nhóm 13 nền kinh tế đối chuẩn. Cùng giai đoạn, dữ liệu World Bank WDI ghi nhận GDP bình quân đầu người (giá cố định 2015) tăng từ 2.577,57 USD lên 4.012,51 USD, độ mở thương mại đạt 173,89% GDP và tỷ trọng công nghiệp chế biến, chế tạo tăng từ 20,96% lên 24,33% GDP.</p>
+        <p class="en-only">Between 2015 and 2024, Vietnam ranked among Asia's fastest-growing exporters. According to Harvard Growth Lab Atlas trade records, merchandise exports expanded 2.46-fold from <strong>USD 180.64 billion</strong> in 2015 to <strong>USD 445.17 billion</strong> in 2024, overtaking Malaysia (USD 415.92B) and Thailand (USD 370.69B) to place 9th among 13 comparator economies. Over the same decade, World Bank WDI data show real GDP per capita (constant 2015 USD) rising from USD 2,577.57 to USD 4,012.51, trade openness reaching 173.89% of GDP, and manufacturing value added expanding from 20.96% to 24.33% of GDP.</p>
+
+        <p class="vi-only">Tuy nhiên, quy mô xuất khẩu tăng nhanh chưa đi kèm mức độ đa dạng hóa tương xứng của năng lực sản xuất. Số mặt hàng đạt lợi thế so sánh biểu lộ (<code>RCA ≥ 1</code>) giảm nhẹ từ 258 mặt hàng năm 2015 xuống 239 mặt hàng năm 2024 trên tổng số 1.161 mặt hàng xuất khẩu, phản ánh sự tập trung ngày càng cao vào một số nhóm hàng lắp ráp điện tử chủ lực có giá trị gia tăng nội địa còn mỏng. Ở cấp độ vi mô, dữ liệu Điều tra Doanh nghiệp Việt Nam (VES) giai đoạn 2015–2024 cho thấy sự phân hóa không gian rõ nét: năm 2024, vùng Đông Nam Bộ (258.882 doanh nghiệp) và Đồng bằng sông Hồng (208.696 doanh nghiệp) chiếm tới 70,5% tổng số doanh nghiệp cả nước và đạt năng suất lao động bình quân lần lượt 2.273,39 triệu đồng và 2.289,68 triệu đồng/lao động, trong khi Trung du và miền núi phía Bắc tuy chỉ có 30.840 doanh nghiệp lại ghi nhận tỷ trọng doanh nghiệp FDI cao nhất cả nước (5,16%) nhờ các tổ hợp sản xuất vệ tinh.</p>
+        <p class="en-only">Yet rapid volume growth has not translated into broad-based productive diversification. The number of products with Revealed Comparative Advantage (<code>RCA ≥ 1</code>) edged down from 258 in 2015 to 239 in 2024 out of 1,161 exported HS4 lines, reflecting rising concentration in electronics assembly with thin domestic value added. At the micro level, the Vietnam Enterprise Survey (VES) reveals stark spatial stratification: in 2024, the Southeast (258,882 firms) and Red River Delta (208,696 firms) accounted for 70.5% of all enterprises and led in average labour productivity (VND 2,273.39 million and VND 2,289.68 million per worker, respectively), while the Northern Midlands and Mountains recorded the highest FDI firm share (5.16%) despite hosting only 30,840 firms.</p>
+
+        <h3><span class="vi-only">1.2. Bối cảnh thể chế, pháp lý và địa chính trị</span><span class="en-only">1.2. Institutional, Legal, and Geopolitical Context</span></h3>
+        <p class="vi-only">Khả năng nâng cấp công nghiệp của Việt Nam chịu chi phối đồng thời bởi cải cách thể chế trong nước và các cú sốc địa kinh tế toàn cầu. Trong nước, <strong>Nghị quyết 202/2025/QH15</strong> (hiệu lực 12/06/2025) sắp xếp 63 tỉnh/thành còn <strong>34 đơn vị hành chính cấp tỉnh</strong>, mở rộng quy mô thị trường nội vùng và tái định hình quy hoạch hạ tầng cho bốn Vùng Kinh tế Trọng điểm. Song hành là định hướng công nghiệp hóa theo <strong>Nghị quyết 29-NQ/TW</strong> (2022), Chiến lược bán dẫn theo <strong>Quyết định 1018/QĐ-TTg</strong> (2024), khung hỗ trợ doanh nghiệp nhỏ và vừa theo <strong>Luật 04/2017/QH14</strong>, và chuyển dịch năng lượng xanh theo <strong>Quy hoạch điện VIII (QĐ 500/QĐ-TTg)</strong> gắn với cơ chế JETP và DPPA. Ở bình diện quốc tế, làn sóng <em>China+1</em> thúc đẩy xuất khẩu điện tử nhưng kéo theo rủi ro điều tra lẩn tránh thuế từ Hoa Kỳ (Tran, 2025; Tung, 2026), trong khi Cơ chế Điều chỉnh Biên giới Carbon của EU (<strong>EU CBAM</strong>) tác động trực tiếp tới thép và nhôm (Chu et al., 2024; Manguera, 2025; Damborg et al., 2026), còn các FTA thế hệ mới (CPTPP, EVFTA, RCEP) đặt ra ràng buộc nghiêm ngặt về Quy tắc xuất xứ (ROO).</p>
+        <p class="en-only">Vietnam's upgrading trajectory is shaped by concurrent domestic institutional reforms and global geoeconomic pressures. Domestically, National Assembly <strong>Resolution 202/2025/QH15</strong> (effective 12 June 2025) consolidates 63 provinces into <strong>34 provincial administrative units</strong>, expanding regional market scale for the four Key Economic Zones (KEZs). This aligns with industrialization guidelines under <strong>Resolution 29-NQ/TW</strong> (2022), the Semiconductor Strategy under <strong>Decision 1018/QĐ-TTg</strong> (2024), SME support under <strong>Law 04/2017/QH14</strong>, and clean-energy transition under <strong>PDP8 (Decision 500/QĐ-TTg)</strong> and JETP/DPPA. Internationally, the <em>China+1</em> realignment accelerates electronics assembly exports while elevating US trade-remedy scrutiny (Tran, 2025; Tung, 2026); the EU Carbon Border Adjustment Mechanism (<strong>CBAM</strong>) imposes carbon costs on steel and aluminium (Chu et al., 2024; Manguera, 2025; Damborg et al., 2026); and mega-FTAs (CPTPP, EVFTA, RCEP) tighten Rules of Origin (ROO) requirements.</p>
+
+        <h3><span class="vi-only">1.3. Câu hỏi và bốn giả thuyết nghiên cứu</span><span class="en-only">1.3. Research Questions and Four Hypotheses</span></h3>
+        <ul class="vi-only">
+          <li><strong>H1 (Năng lực liên quan &amp; Độ phức tạp):</strong> Các sản phẩm chưa có lợi thế (<code>RCA &lt; 1</code>) nhưng có mật độ năng lực liên quan (<code>Density</code>) và độ phức tạp (<code>PCI</code>) cao hơn có xác suất đạt <code>RCA ≥ 1</code> sau 3 năm cao hơn (<code>β₁ &gt; 0</code>, <code>β₂ &gt; 0</code>).</li>
+          <li><strong>H2 (Kết tụ vùng &amp; Đa dạng hóa):</strong> Mức độ tập trung cụm ngành tại vùng có ưu thế nhất (<code>LQ^max</code>) có liên hệ dương với xác suất chuyển hóa lợi thế so sánh quốc tế (<code>β₅ &gt; 0</code>).</li>
+          <li><strong>H3 (Lan tỏa năng suất vùng):</strong> Tỷ trọng FDI và mật độ kết tụ cụm ngành (<code>ln LQ</code>) có liên hệ dương với năng suất lao động cấp vùng–ngành (<code>γ₁ &gt; 0</code>, <code>γ₂ &gt; 0</code>).</li>
+          <li><strong>H4 (Giá trị thông tin dự báo ngoài mẫu):</strong> Dưới thiết kế không rò rỉ (GroupKFold theo HS4 và Temporal CV), Gradient Boosting sử dụng thêm <code>Density</code>, <code>COG</code> và <code>PCI</code> có đạt ROC-AUC cao hơn mô hình đối chứng chỉ dùng <code>RCA</code> hiện tại hay không.</li>
+        </ul>
+        <ul class="en-only">
+          <li><strong>H1 (Relatedness &amp; Complexity):</strong> Non-advantaged products (<code>RCA &lt; 1</code>) with higher relatedness <code>Density</code> and product complexity (<code>PCI</code>) exhibit a higher 3-year probability of crossing <code>RCA ≥ 1</code> (<code>β₁ &gt; 0</code>, <code>β₂ &gt; 0</code>).</li>
+          <li><strong>H2 (Regional Agglomeration):</strong> Industrial cluster concentration in the leading region (<code>LQ^max</code>) positively associates with international export upgrading (<code>β₅ &gt; 0</code>).</li>
+          <li><strong>H3 (Regional Productivity Spillovers):</strong> FDI firm share and cluster agglomeration (<code>ln LQ</code>) positively associate with region–industry labour productivity (<code>γ₁ &gt; 0</code>, <code>γ₂ &gt; 0</code>).</li>
+          <li><strong>H4 (Out-of-Sample Predictive Value-Added):</strong> Under leakage-free validation (HS4 GroupKFold and Temporal CV), does Gradient Boosting augmented with <code>Density</code>, <code>COG</code>, and <code>PCI</code> outperform a univariate benchmark using current <code>RCA</code> alone?</li>
+        </ul>
+      </section>
+
+      <!-- CHAPTER 2 -->
+      <section id="ch2">
+        <h2><span class="vi-only">Chương 2. Tổng quan Tài liệu và Khung Phân tích</span><span class="en-only">Chapter 2. Literature Review and Analytical Framework</span></h2>
+
+        <h3><span class="vi-only">2.1. Năm trụ cột lý thuyết nền tảng</span><span class="en-only">2.1. Five Foundational Theoretical Pillars</span></h3>
+        <p class="vi-only">Mỗi trụ cột lý thuyết dưới đây được ánh xạ trực tiếp thành một biến đo lường và giả thuyết kiểm định cụ thể, bảo đảm sự liên thông chặt chẽ giữa lý thuyết kinh tế và đặc tả kinh tế lượng:</p>
+        <p class="en-only">Each theoretical pillar is mapped directly to an operational variable and testable hypothesis, ensuring tight coherence between economic theory and econometric specification:</p>
+
+        <ol class="vi-only">
+          <li><strong>Năng lực cạnh tranh vi mô &amp; Cụm ngành (Porter, 1990, 1998, 2008; Vũ Thành Tự Anh, 2013):</strong> Năng lực cạnh tranh địa phương được định nghĩa là năng suất, được khuếch đại thông qua mật độ cụm ngành. Đo lường qua hệ số định vị <code>ln LQ</code> trong Mô hình 2 (<code>γ₂ = +0,6647</code>, <code>p = 0,0027</code>).</li>
+          <li><strong>Không gian sản phẩm &amp; Độ phức tạp kinh tế (Balassa, 1965; Hausmann &amp; Klinger, 2006; Hidalgo et al., 2007; Hausmann &amp; Hidalgo, 2011; Bahar et al., 2014; Hidalgo, 2021):</strong> Các quốc gia đa dạng hóa theo quỹ đạo phụ thuộc đường đi (path-dependent), dịch chuyển tới các sản phẩm gần rổ năng lực sẵn có (<code>Density = 1 − Distance</code>, <code>PCI</code>, <code>COG</code>). Kiểm định trong Mô hình 1 (<code>β₁ = +1,2849</code>, giảm còn <code>0,43–0,68</code> khi kiểm soát <code>RCA</code> và <code>RCA²</code>).</li>
+          <li><strong>Chuỗi giá trị toàn cầu &amp; Lan tỏa FDI (Gereffi et al., 2005; Aitken &amp; Harrison, 1999; Javorcik, 2004; Newman et al., 2015; Huỳnh &amp; Trần, 2026; World Bank, 2020):</strong> Phân biệt giữa ốc đảo lắp ráp (assembly enclave) và nâng cấp chức năng qua liên kết ngược. Mô hình 2 ghi nhận tương quan dương ở cấp vùng–ngành (<code>+2,4183</code>), nhưng Mô hình 1 không thấy tác động trực tiếp ở cấp sản phẩm (<code>−0,4478</code>, không có ý nghĩa).</li>
+          <li><strong>Kinh tế học không gian &amp; Chuyên môn hóa thông minh (Frenken et al., 2007; World Bank, 2009; Boschma &amp; Frenken, 2011; Neffke et al., 2011; Boschma et al., 2012; Boschma, 2015; Content &amp; Frenken, 2016):</strong> Đa dạng hóa liên quan (related variety) tạo nhánh tăng trưởng mới hiệu quả hơn đa dạng hóa không liên quan. Đo lường qua <code>LQ^max</code> (<code>+0,0474</code>) và đối chiếu độ co giãn tích tụ <code>0,6647</code> với chuẩn meta-analysis <code>0,02–0,06</code> của Melo et al. (2009).</li>
+          <li><strong>Chẩn đoán tăng trưởng &amp; Ràng buộc tài chính (Hausmann, Rodrik &amp; Velasco, 2005; Manova, 2013; World Bank, 2024):</strong> Xác định nút thắt ràng buộc nhất thay vì cải cách dàn trải. Mô hình 3 kiểm định kênh tín dụng qua trung vị ngành–năm của doanh nghiệp niêm yết (Wald <code>p = 0,910</code>, công suất kiểm định thấp với MDE ROA = 1,92).</li>
+        </ol>
+
+        <ol class="en-only">
+          <li><strong>Microeconomic Competitiveness &amp; Clusters (Porter, 1990, 1998, 2008; Vũ Thành Tự Anh, 2013):</strong> Regional competitiveness is rooted in productivity amplified by cluster concentration, operationalised via <code>ln LQ</code> in Model 2 (<code>γ₂ = +0.6647</code>, <code>p = 0.0027</code>).</li>
+          <li><strong>Product Space &amp; Economic Complexity (Balassa, 1965; Hausmann &amp; Klinger, 2006; Hidalgo et al., 2007; Hausmann &amp; Hidalgo, 2011; Bahar et al., 2014; Hidalgo, 2021):</strong> Diversification is path-dependent, moving toward capabilities adjacent to the existing export basket (<code>Density</code>, <code>PCI</code>, <code>COG</code>). Tested in Model 1 (<code>β₁ = +1.2849</code>; attenuated to <code>0.43–0.68</code> with <code>RCA</code>/<code>RCA²</code> controls).</li>
+          <li><strong>Global Value Chains &amp; FDI Spillovers (Gereffi et al., 2005; Aitken &amp; Harrison, 1999; Javorcik, 2004; Newman et al., 2015; Huỳnh &amp; Trần, 2026; World Bank, 2020):</strong> Distinguishes assembly enclaves from functional upgrading via backward linkages. Model 2 finds regional productivity association (<code>+2.4183</code>), whereas Model 1 yields null product-level effects (<code>−0.4478</code>).</li>
+          <li><strong>Spatial Economics &amp; Smart Specialisation (Frenken et al., 2007; World Bank, 2009; Boschma &amp; Frenken, 2011; Neffke et al., 2011; Boschma et al., 2012; Boschma, 2015; Content &amp; Frenken, 2016):</strong> Related variety drives regional branching. Measured via <code>LQ^max</code> (<code>+0.0474</code>) and benchmarked against Melo et al.'s (2009) <code>0.02–0.06</code> agglomeration elasticity meta-range.</li>
+          <li><strong>Growth Diagnostics &amp; Credit Constraints (Hausmann, Rodrik &amp; Velasco, 2005; Manova, 2013; World Bank, 2024):</strong> Targets the most binding constraint rather than broad reform. Model 3 tests financial capacity on listed-firm industry medians (Wald <code>p = 0.910</code>; underpowered with MDE ROA = 1.92).</li>
+        </ol>
+
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><span class="vi-only">Trụ cột lý thuyết</span><span class="en-only">Theoretical Pillar</span></th>
+                <th><span class="vi-only">Biến đo lường</span><span class="en-only">Operational Variable</span></th>
+                <th><span class="vi-only">Giả thuyết</span><span class="en-only">Hypothesis</span></th>
+                <th><span class="vi-only">Kết quả (Liên hệ có điều kiện)</span><span class="en-only">Result (Conditional Association)</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="vi-only">1. Cụm ngành vi mô</span><span class="en-only">1. Micro Clusters</span></td>
+                <td><code>ln LQ_{r,i,t}</code> (Model 2)</td>
+                <td>H3</td>
+                <td><code>+0.6647</code> (<code>p = 0.0027</code>); <span class="vi-only">cùng dấu, cao hơn chuẩn Melo et al. (2009)</span><span class="en-only">same sign, above Melo et al. (2009)</span></td>
+              </tr>
+              <tr>
+                <td><span class="vi-only">2. Không gian sản phẩm</span><span class="en-only">2. Product Space</span></td>
+                <td><code>density</code>, <code>normalizedPci</code> (Model 1)</td>
+                <td>H1</td>
+                <td><code>+1.2849</code>, <code>+0.0397</code>; <span class="vi-only">giảm còn 0,43–0,68 khi kiểm soát RCA</span><span class="en-only">0.43–0.68 with RCA controls</span></td>
+              </tr>
+              <tr>
+                <td><span class="vi-only">3. Chuỗi giá trị &amp; FDI</span><span class="en-only">3. GVC &amp; FDI Spillovers</span></td>
+                <td><code>fdi_share</code>, <code>fdi_firm_share</code></td>
+                <td>H3</td>
+                <td><span class="vi-only">Dương cấp vùng (+2,4183); không ý nghĩa cấp HS4</span><span class="en-only">Positive regionally (+2.4183); null at HS4</span></td>
+              </tr>
+              <tr>
+                <td><span class="vi-only">4. Kinh tế học không gian</span><span class="en-only">4. Spatial Economics</span></td>
+                <td><code>max_lq_region</code> (Model 1)</td>
+                <td>H2</td>
+                <td><code>+0.0474</code> (<code>p = 0.0049</code>); <span class="vi-only">mất ý nghĩa ở mẫu Vietfin</span><span class="en-only">insignificant in Vietfin sample</span></td>
+              </tr>
+              <tr>
+                <td><span class="vi-only">5. Chẩn đoán tài chính</span><span class="en-only">5. Financial Diagnostics</span></td>
+                <td><code>ROA</code>, <code>GM</code>, <code>D/E</code> (Model 3)</td>
+                <td>—</td>
+                <td><span class="vi-only">Không phát hiện (Wald p = 0,910; MDE ROA = 1,92)</span><span class="en-only">No evidence (Wald p = 0.910; MDE ROA = 1.92)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3><span class="vi-only">2.2. Bốn khoảng trống nghiên cứu</span><span class="en-only">2.2. Four Research Gaps</span></h3>
+        <p class="vi-only">Nghiên cứu giải quyết bốn khoảng trống học thuật: (1) <em>phạm vi đo lường Density</em> (tính từ tổng xuất khẩu chưa tách riêng FDI và nội địa); (2) <em>trộn lẫn lan tỏa FDI với hiệu ứng thành phần</em> ở dữ liệu tổng hợp vùng–ngành; (3) <em>độ phân giải ghép nối tài chính</em> từ trung vị doanh nghiệp niêm yết thay vì vi mô SME; và (4) <em>thiếu chuẩn đối chứng đơn giản (univariate RCA)</em> trong dự báo học máy ngoài mẫu (so với Albora et al., 2023).</p>
+        <p class="en-only">The study addresses four literature gaps: (1) <em>Density scope</em> (computed from total exports without separating domestic vs. FDI capacity); (2) <em>confounding spillovers with composition effects</em> in regional aggregates; (3) <em>financial linkage granularity</em> using listed-firm industry medians rather than SME microdata; and (4) <em>missing naive benchmarks (univariate RCA)</em> in out-of-sample ML evaluation relative to Albora et al. (2023).</p>
+      </section>
+
+      <!-- CHAPTER 3 -->
+      <section id="ch3">
+        <h2><span class="vi-only">Chương 3. Dữ liệu và Phương pháp Nghiên cứu</span><span class="en-only">Chapter 3. Data and Methodology</span></h2>
+
+        <h3><span class="vi-only">3.1. Kiến trúc dữ liệu hợp nhất và kiểm toán (2015–2024)</span><span class="en-only">3.1. Synchronized Data Architecture and Audit (2015–2024)</span></h3>
+        <p class="vi-only">Bốn nguồn dữ liệu được đồng bộ trên chuỗi 2015–2024: (1) <strong>Harvard Growth Lab Atlas</strong> (161.531 dòng HS4 của 13 nền kinh tế); (2) <strong>World Bank WDI/WGI</strong> (777 quan sát vĩ mô); (3) <strong>VES</strong> (5.481.198 quan sát doanh nghiệp–năm; loại hoàn toàn năm 2020 do phát hiện trùng lặp 99,9996% mã số thuế với năm 2015; giảm phát CPI về giá 2018 và tổng hợp ẩn danh 4.059 ô VSIC-2 × 6 vùng × năm); và (4) <strong>Vietfin</strong> (1.970 doanh nghiệp niêm yết trên HOSE, HNX, UPCOM; khớp 1.491/1.970 qua MST, đạt 97,83% trong nhóm MST 10 chữ số hợp lệ; tổng hợp ẩn danh <code>k ≥ 3</code> thành 396 ô ngành–năm). Hạn chế đối chiếu ngành <code>HS2 ↔ VSIC-2</code> để lại <code>42,16%</code> dòng HS4 chưa khớp.</p>
+        <p class="en-only">Four sources are synchronized over 2015–2024: (1) <strong>Harvard Growth Lab Atlas</strong> (161,531 HS4 rows across 13 economies); (2) <strong>World Bank WDI/WGI</strong> (777 macro rows); (3) <strong>VES</strong> (5,481,198 firm-years; 2020 dropped due to 99.9996% tax-ID duplication with 2015; CPI-deflated to 2018 prices; aggregated into 4,059 VSIC-2 × 6-region × year cells); and (4) <strong>Vietfin</strong> (1,970 listed firms across HOSE, HNX, UPCOM; 1,491 matched via tax ID, or 97.83% of valid 10-digit tax IDs; <code>k ≥ 3</code> anonymised into 396 industry–year cells). The two-digit <code>HS2 ↔ VSIC-2</code> concordance leaves <code>42.16%</code> of HS4 rows unmatched.</p>
+
+        <h3><span class="vi-only">3.2. Ba đặc tả kinh tế lượng TWFE (fixest)</span><span class="en-only">3.2. Three Two-Way Fixed Effects Specifications (fixest)</span></h3>
+        <p class="vi-only"><strong>Mô hình 1 (Đa dạng hóa cấp sản phẩm HS4, <code>N = 3.203</code>, 40 cụm HS2):</strong></p>
+        <p class="en-only"><strong>Model 1 (HS4 Product Diversification, <code>N = 3,203</code>, 40 HS2 Clusters):</strong></p>
+        <p>$$\Pr(\text{RCA}_{p,t+3} \ge 1) = \alpha_0 + \beta_1 \text{Density}_{p,t} + \beta_2 \text{PCI}_{p,t} + \beta_3 \text{FDI\_Share}_{p,t} + \beta_4 \ln(\text{Prod}_{p,t}) + \beta_5 \text{LQ}^{\max}_{r,p,t} + \mu_{hs2} + \lambda_t + \varepsilon_{p,t}$$</p>
+
+        <p class="vi-only"><strong>Mô hình 2 (Lan tỏa năng suất cấp vùng–ngành, <code>N = 4.054</code>, 502 cụm vùng × ngành):</strong></p>
+        <p class="en-only"><strong>Model 2 (Regional–Industry Productivity Spillovers, <code>N = 4,054</code>, 502 Region × Industry Clusters):</strong></p>
+        <p>$$\ln(\text{Prod}_{r,i,t}) = \gamma_1 \text{FDI\_Share}_{r,i,t} + \gamma_2 \ln(\text{LQ}_{r,i,t}) + \gamma_3 \text{SOE\_Share}_{r,i,t} + \theta_{r,i} + \tau_t + u_{r,i,t}$$</p>
+
+        <p class="vi-only"><strong>Mô hình 3 (Mở rộng tỷ số tài chính doanh nghiệp niêm yết Vietfin, <code>N = 1.488</code>, 32 cụm HS2):</strong></p>
+        <p class="en-only"><strong>Model 3 (Vietfin Listed-Firm Financial Extension, <code>N = 1,488</code>, 32 HS2 Clusters):</strong></p>
+        <p>$$\Pr(\text{RCA}_{p,t+3} \ge 1) = \alpha_0 + \beta_1 \text{Density} + \beta_2 \text{PCI} + \beta_3 \text{FDI\_Share} + \beta_4 \ln(\text{Prod}) + \beta_5 \text{LQ}^{\max} + \delta_1 \text{ROA}_{\text{med}} + \delta_2 \text{GM}_{\text{med}} + \delta_3 \text{D/E}_{\text{med}} + \mu_{hs2} + \lambda_t + \eta_{p,t}$$</p>
+
+        <h3><span class="vi-only">3.3. Nhận diện mối đe dọa &amp; Chiến lược Học máy</span><span class="en-only">3.3. Identification Threats &amp; Machine Learning Strategy</span></h3>
+        <p class="vi-only">Luận văn đối diện bốn mối đe dọa nhận dạng: (i) nội sinh lựa chọn địa điểm của FDI; (ii) sai số suy giảm (attenuation bias) từ bảng ghép HS2–VSIC2; (iii) cú sốc COVID-19 (xử lý bằng mẫu loại trừ COVID); và (iv) thu hẹp cấu trúc mẫu ở Vietfin (2018–2021, xử lý bằng cột đối chứng cùng mẫu). Ở tầng học máy, 1.160 sản phẩm năm 2024 được phân cụm qua <code>FA → DBSCAN (3,4% outliers) → BIRCH (128) → GMM (k=3, BIC=8.074,57) → SHAP</code>; mô hình dự báo (<code>N = 6.826</code>, tỷ lệ dương 5,11%) được kiểm định qua Stratified CV, GroupKFold theo HS4 và Temporal expanding window kèm 300 lần bootstrap cụm.</p>
+        <p class="en-only">Four identification threats are explicitly addressed: (i) endogenous FDI location selection; (ii) classical attenuation bias from the 2-digit HS2–VSIC2 crosswalk; (iii) COVID-19 shocks (tested via COVID-excluded subsamples); and (iv) sample composition shifts in the Vietfin subsample (2018–2021, controlled via matched-sample baseline). In the ML pipeline, 1,160 products (2024) are clustered via <code>FA → DBSCAN (3.4% outliers) → BIRCH (128) → GMM (k=3, BIC=8,074.57) → SHAP</code>, while supervised classifiers (<code>N = 6,826</code>, 5.11% positive rate) are validated via Stratified CV, HS4 GroupKFold, and Temporal expanding windows with 300 cluster-bootstrap iterations.</p>
+      </section>
+
+      <!-- CHAPTER 4 -->
+      <section id="ch4">
+        <h2><span class="vi-only">Chương 4. Kết quả Thực nghiệm và Thảo luận</span><span class="en-only">Chapter 4. Empirical Results and Discussion</span></h2>
+
+        <h3><span class="vi-only">4.1. Định vị Quốc tế, Cấu trúc 6 Vùng &amp; Phân cụm Không giám sát</span><span class="en-only">4.1. International Positioning, 6-Region Structure &amp; Unsupervised Clusters</span></h3>
+        <p class="vi-only">Giai đoạn 2015–2024, Việt Nam mở rộng xuất khẩu lên 445,17 tỷ USD nhưng số dòng sản phẩm đạt <code>RCA ≥ 1</code> giảm nhẹ từ 258 xuống 239. Phân cụm GMM (<code>k = 3</code>, <code>BIC = 8.074,57</code>) chia 1.160 mặt hàng thành: <strong>Nhóm A</strong> (319 thế mạnh, 358,7 tỷ USD, 80,6% kim ngạch), <strong>Nhóm C</strong> (464 mục tiêu công nghiệp phức tạp cao, <code>PCI = +0,67</code>, <code>COG = +0,27</code>, 48,9 tỷ USD) và <strong>Nhóm B</strong> (377 sản phẩm ngoại vi, 12,5 tỷ USD). SHAP xác định <code>COG</code> (<code>0,1633</code>) là biến phân tách cụm mạnh nhất.</p>
+        <p class="en-only">Over 2015–2024, Vietnam scaled exports to USD 445.17B while <code>RCA ≥ 1</code> product counts edged down from 258 to 239. GMM clustering (<code>k = 3</code>, <code>BIC = 8,074.57</code>) partitions 1,160 products into: <strong>Cluster A</strong> (319 core strengths, USD 358.7B, 80.6% of exports), <strong>Cluster C</strong> (464 high-complexity targets, <code>PCI = +0.67</code>, <code>COG = +0.27</code>, USD 48.9B), and <strong>Cluster B</strong> (377 peripheral products, USD 12.5B). SHAP identifies <code>COG</code> (<code>0.1633</code>) as the top cluster discriminator.</p>
+
+        <div class="gallery-grid">
+          <figure><img src="assets/figures/fig1_intl_positioning.png" alt="Định vị quốc tế" loading="lazy"><figcaption><strong>Hình 4.1.</strong> <span class="vi-only">Định vị cạnh tranh quốc tế (13 nền kinh tế, 2015–2024).</span><span class="en-only">International positioning across 13 comparator economies (2015–2024).</span></figcaption></figure>
+          <figure><img src="assets/figures/fig5_ves_regions.png" alt="Cấu trúc 6 vùng VES" loading="lazy"><figcaption><strong>Hình 4.2.</strong> <span class="vi-only">Phân bố doanh nghiệp, năng suất và FDI tại 6 vùng VES.</span><span class="en-only">Enterprise, productivity, and FDI distribution across 6 VES regions.</span></figcaption></figure>
+          <figure><img src="assets/figures/fig2_gmm_bic_silhouette.png" alt="Quét cụm GMM" loading="lazy"><figcaption><strong>Hình 4.3.</strong> <span class="vi-only">Lựa chọn số cụm GMM: BIC cực tiểu tại k = 3 (8.074,57); Silhouette cực đại tại k = 4 (0,3382).</span><span class="en-only">GMM cluster scan: BIC minimum at k = 3 (8,074.57); Silhouette peak at k = 4 (0.3382).</span></figcaption></figure>
+          <figure><img src="assets/figures/fig3_shap_ml_importance.png" alt="SHAP và ML feature importance" loading="lazy"><figcaption><strong>Hình 4.4.</strong> <span class="vi-only">Phân tách cụm qua SHAP và tầm quan trọng biến Gradient Boosting.</span><span class="en-only">SHAP cluster attribution and Gradient Boosting feature importance.</span></figcaption></figure>
+        </div>
+
+        <h3><span class="vi-only">4.2. Kết quả Kinh tế lượng TWFE (Mô hình 1, 2 &amp; 3) và Kiểm định Độ bền</span><span class="en-only">4.2. TWFE Econometric Results (Models 1, 2 &amp; 3) and Robustness</span></h3>
+        <p class="vi-only">Ở <strong>Mô hình 1</strong> (<code>N = 3.203</code>), <code>density</code> (<code>+1,2849***</code>, <code>p = 0,0001</code>), <code>normalizedPci</code> (<code>+0,0397***</code>, <code>p = 0,0002</code>) và <code>max_lq_region</code> (<code>+0,0474**</code>, <code>p = 0,0049</code>) giữ vững dấu dương qua cả 5 đặc tả độ bền và toàn bộ 40 lượt Jackknife loại từng chương HS2. Khi kiểm soát phi tuyến <code>RCA</code> và <code>RCA²</code>, hệ số <code>density</code> giảm còn <code>+0,4275</code> (toàn mẫu) đến <code>+0,6804</code> (mẫu VES) nhưng vẫn có ý nghĩa thống kê. Ở <strong>Mô hình 2</strong> (<code>N = 4.054</code>), <code>fdi_firm_share</code> (<code>+2,4183**</code>), <code>ln_lq</code> (<code>+0,6647**</code>) và <code>soe_firm_share</code> (<code>+2,6369*</code>) tương quan dương với năng suất lao động vùng (<code>Adj. R² = 0,5955</code>, <code>Within R² = 0,0688</code>). Ở <strong>Mô hình 3</strong> (<code>N = 1.488</code>), ba tỷ số tài chính Vietfin không đạt ý nghĩa đồng thời (Wald <code>F(3, 1446) = 0,180</code>, <code>p = 0,910</code>; MDE ROA = 1,92).</p>
+        <p class="en-only">In <strong>Model 1</strong> (<code>N = 3,203</code>), <code>density</code> (<code>+1.2849***</code>, <code>p = 0.0001</code>), <code>normalizedPci</code> (<code>+0.0397***</code>, <code>p = 0.0002</code>), and <code>max_lq_region</code> (<code>+0.0474**</code>, <code>p = 0.0049</code>) remain robust across all five specifications and all 40 leave-one-HS2-out jackknife iterations. Adding nonlinear <code>RCA</code> and <code>RCA²</code> controls attenuates <code>density</code> to <code>+0.4275</code> (full) and <code>+0.6804</code> (VES-matched) while preserving significance. In <strong>Model 2</strong> (<code>N = 4,054</code>), <code>fdi_firm_share</code> (<code>+2.4183**</code>), <code>ln_lq</code> (<code>+0.6647**</code>), and <code>soe_firm_share</code> (<code>+2.6369*</code>) correlate positively with regional labour productivity (<code>Adj. R² = 0.5955</code>, <code>Within R² = 0.0688</code>). In <strong>Model 3</strong> (<code>N = 1,488</code>), Vietfin financial ratios fail the joint Wald test (<code>F(3, 1446) = 0.180</code>, <code>p = 0.910</code>; MDE ROA = 1.92).</p>
+
+        <div class="gallery-grid">
+          <figure><img src="assets/figures/fig4_twfe_coefplot.png" alt="Hệ số TWFE Mô hình 1" loading="lazy"><figcaption><strong>Hình 4.5.</strong> <span class="vi-only">Hệ số TWFE Mô hình 1 (N = 3.203, cluster HS2).</span><span class="en-only">Model 1 TWFE coefficients (N = 3,203, HS2-clustered SE).</span></figcaption></figure>
+          <figure><img src="assets/figures/fig_coef_hs2_vs_vietfin.png" alt="Mô hình 3 Vietfin" loading="lazy"><figcaption><strong>Hình 4.6.</strong> <span class="vi-only">So sánh Mô hình 1 và Mô hình 3 (mẫu Vietfin, N = 1.488).</span><span class="en-only">Model 1 vs. Model 3 Vietfin subsample (N = 1,488).</span></figcaption></figure>
+          <figure><img src="assets/figures/fig_regional_spillover_coef.png" alt="Mô hình 2 Lan tỏa vùng" loading="lazy"><figcaption><strong>Hình 4.7.</strong> <span class="vi-only">Lan tỏa năng suất cấp vùng–ngành (Mô hình 2, N = 4.054).</span><span class="en-only">Regional–industry productivity spillovers (Model 2, N = 4,054).</span></figcaption></figure>
+          <figure><img src="assets/figures/e6_jackknife.png" alt="Jackknife HS2" loading="lazy"><figcaption><strong>Hình 4.8.</strong> <span class="vi-only">Kiểm định Jackknife loại lần lượt từng chương trong 40 chương HS2.</span><span class="en-only">Leave-one-HS2-out jackknife across all 40 HS2 chapters.</span></figcaption></figure>
+          <figure><img src="assets/figures/e9_coef_rca_control_range.png" alt="Kiểm soát RCA và RCA2" loading="lazy"><figcaption><strong>Hình 4.9.</strong> <span class="vi-only">Độ nhạy hệ số Density khi kiểm soát phi tuyến RCA và RCA².</span><span class="en-only">Density sensitivity under nonlinear RCA and RCA² controls.</span></figcaption></figure>
+          <figure><img src="assets/figures/e11_lpm_vs_logit_ame.png" alt="LPM vs Logit AME" loading="lazy"><figcaption><strong>Hình 4.10.</strong> <span class="vi-only">So sánh LPM và Logit FE (Average Marginal Effects).</span><span class="en-only">LPM vs. Logit FE Average Marginal Effects (AME).</span></figcaption></figure>
+        </div>
+
+        <h3><span class="vi-only">4.3. Dự báo Học máy Ngoài mẫu, Rò rỉ Dữ liệu &amp; Ứng viên COG &gt; 0</span><span class="en-only">4.3. Out-of-Sample ML Forecasting, Leakage Audit &amp; COG &gt; 0 Shortlist</span></h3>
+        <p class="vi-only">Khi loại bỏ rò rỉ dữ liệu, ROC-AUC của Gradient Boosting giảm nhẹ từ <code>0,8383</code> (Stratified) xuống <code>0,8175</code> (HS4 GroupKFold, 95% CI: <code>[0,7880; 0,8433]</code>) và <code>0,8155</code> (Temporal CV). Hồi quy Logistic chỉ dùng <code>exportRca</code> đạt <code>0,8145</code> (GroupKFold) và <code>0,8329</code> (Temporal), khẳng định lực dự báo bắt nguồn từ quán tính cận ngưỡng (tỷ lệ bứt phá <code>28,29%</code> cho <code>RCA ∈ [0,7; 1,0)</code> so với <code>3,43%</code> cho <code>RCA &lt; 0,7</code>). Giả thuyết H4 vì thế không được ủng hộ ở khía cạnh dự báo thuần túy. Lọc danh sách dự báo theo <code>COG &gt; 0</code> xác định năm ứng viên Nhóm C hàng đầu: <code>9029</code> (96,57%), <code>9028</code> (91,27%), <code>8536</code> (82,94%, XK 1,92 tỷ USD), <code>8512</code> (80,74%) và <code>8507</code> (79,2%).</p>
+        <p class="en-only">Removing product-level leakage reduces Gradient Boosting ROC-AUC from <code>0.8383</code> (Stratified) to <code>0.8175</code> (HS4 GroupKFold, 95% CI: <code>[0.7880, 0.8433]</code>) and <code>0.8155</code> (Temporal CV). Univariate Logistic Regression on <code>exportRca</code> alone reaches <code>0.8145</code> (GroupKFold) and <code>0.8329</code> (Temporal), confirming that predictive power stems from near-threshold inertia (<code>28.29%</code> transition rate for <code>RCA ∈ [0.7, 1.0)</code> vs. <code>3.43%</code> below 0.7). Hypothesis H4 is therefore rejected for pure prediction. Filtering predictions by <code>COG &gt; 0</code> isolates five priority Cluster C targets: <code>9029</code> (96.57%), <code>9028</code> (91.27%), <code>8536</code> (82.94%, USD 1.92B exports), <code>8512</code> (80.74%), and <code>8507</code> (79.2%).</p>
+
+        <div class="gallery-grid">
+          <figure><img src="assets/figures/e1_auc_by_scheme.png" alt="AUC theo cơ chế CV" loading="lazy"><figcaption><strong>Hình 4.11.</strong> <span class="vi-only">So sánh ROC-AUC và PR-AUC qua Stratified, GroupKFold và Temporal CV.</span><span class="en-only">ROC-AUC and PR-AUC across Stratified, GroupKFold, and Temporal CV.</span></figcaption></figure>
+          <figure><img src="assets/figures/e2_roc_pr_calibration.png" alt="ROC PR Calibration" loading="lazy"><figcaption><strong>Hình 4.12.</strong> <span class="vi-only">Đường cong ROC, Precision-Recall và hiệu chỉnh xác suất (Brier = 0,0428).</span><span class="en-only">ROC, Precision-Recall, and calibration curves (Brier = 0.0428).</span></figcaption></figure>
+          <figure><img src="assets/figures/e3_permutation_importance.png" alt="Permutation Importance" loading="lazy"><figcaption><strong>Hình 4.13.</strong> <span class="vi-only">Permutation Importance ngoài mẫu (exportRca giảm AUC 0,2526).</span><span class="en-only">Out-of-sample permutation importance (exportRca AUC drop = 0.2526).</span></figcaption></figure>
+          <figure><img src="assets/figures/e4_transition_by_rca_bin.png" alt="Chuyển dịch theo dải RCA" loading="lazy"><figcaption><strong>Hình 4.14.</strong> <span class="vi-only">Tỷ lệ bứt phá đạt RCA ≥ 1 theo dải RCA ban đầu (28,29% vs. 3,43%).</span><span class="en-only">3-year transition rate by initial RCA bin (28.29% vs. 3.43%).</span></figcaption></figure>
+          <figure><img src="assets/figures/e10_auc_by_model_group.png" alt="AUC theo nhóm biến" loading="lazy"><figcaption><strong>Hình 4.15.</strong> <span class="vi-only">ROC-AUC ngoài mẫu theo bốn nhóm đặc trưng.</span><span class="en-only">Out-of-sample ROC-AUC across four feature groups.</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- CHAPTER 5 -->
+      <section id="ch5">
+        <h2><span class="vi-only">Chương 5. Hàm ý Chính sách, Hạn chế và Kết luận</span><span class="en-only">Chapter 5. Policy Implications, Limitations, and Conclusion</span></h2>
+        <p class="vi-only">Trên không gian hành chính mới gồm <strong>34 tỉnh/thành phố</strong> theo Nghị quyết <code>202/2025/QH15</code>, luận văn kiến nghị ba trụ cột chính sách: (1) chuyển ưu đãi từ thu hút FDI lắp ráp đại trà sang hỗ trợ nâng cấp năng lực liên quan cho nhóm sản phẩm <code>COG &gt; 0</code> (thiết bị đo lường <code>9028–9029</code>, đóng ngắt điện <code>8536</code>, pin/ắc quy <code>8507</code>); (2) quy hoạch cụm ngành liên tỉnh gắn với 4 Vùng Kinh tế Trọng điểm (ĐBSH: điện tử &amp; đo lường chính xác; Đông Nam Bộ: cơ khí chính xác &amp; tự động hóa; Miền Trung: cảng biển nước sâu &amp; vật liệu thích ứng CBAM; ĐBSCL &amp; Tây Nguyên: chế biến sâu nông–thủy sản xanh); và (3) tập trung hỗ trợ DNNVV nội địa qua chứng nhận ISO, kiểm kê khí nhà kính (EU CBAM), mua bán điện trực tiếp (DPPA theo QĐ <code>500/QĐ-TTg</code>) và kết nối chuỗi cung ứng đáp ứng ROO.</p>
+        <p class="en-only">Aligned with Vietnam's <strong>34 consolidated provinces</strong> under Resolution <code>202/2025/QH15</code>, the thesis proposes three policy pillars: (1) shifting incentives from broad assembly FDI toward capability-adjacent upgrading in <code>COG &gt; 0</code> industries (precision meters <code>9028–9029</code>, switchgear <code>8536</code>, batteries <code>8507</code>); (2) inter-provincial cluster planning across the four KEZs (Red River Delta: electronics &amp; precision instrumentation; Southeast: precision machinery &amp; automation; Central Coast: deep-sea logistics &amp; CBAM-resilient materials; Mekong &amp; Central Highlands: green agro-aquaculture processing); and (3) supporting domestic SMEs through ISO certification, greenhouse-gas accounting (EU CBAM), DPPA clean power access (Decision <code>500/QĐ-TTg</code>), and ROO-compliant supplier linkages.</p>
+      </section>
+
+      <!-- APPENDIX -->
+      <section id="appendix">
+        <h2><span class="vi-only">Phụ lục: Bảng Kiểm định Bổ sung &amp; Độ bền (Bảng A.1)</span><span class="en-only">Appendix: Supplementary Robustness &amp; Diagnostic Checks (Table A.1)</span></h2>
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><span class="vi-only">Kiểm định</span><span class="en-only">Check</span></th>
+                <th><span class="vi-only">Điểm ước lượng</span><span class="en-only">Point Estimate</span></th>
+                <th><span class="vi-only">Sai số / Khoảng</span><span class="en-only">SE / Range</span></th>
+                <th><span class="vi-only">p-value / Kết luận</span><span class="en-only">p-value / Verdict</span></th>
+                <th>N</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="vi-only">(A) Chọn mẫu ghép VES (FE năm, cluster HS2)</span><span class="en-only">(A) VES Match Selection Indicator</span></td>
+                <td><code>−0.0022</code></td>
+                <td><code>0.0122</code></td>
+                <td><code>p = 0.859</code> (<span class="vi-only">không chênh lệch tỷ lệ chuyển đổi</span><span class="en-only">no transition-rate gap</span>)</td>
+                <td>6,826</td>
+              </tr>
+              <tr>
+                <td><span class="vi-only">(B) LPM vs. Logit FE (AME) — Density</span><span class="en-only">(B) LPM vs. Logit FE (AME) — Density</span></td>
+                <td><code>1.2849</code> / <code>AME 1.5447</code></td>
+                <td><code>0.2977</code></td>
+                <td><code>p &lt; 0.001</code> (<span class="vi-only">nhất quán dấu &amp; độ lớn</span><span class="en-only">consistent sign &amp; scale</span>)</td>
+                <td>3,203 / 2,546</td>
+              </tr>
+              <tr>
+                <td><span class="vi-only">(C) Jackknife 40 chương HS2 — Density</span><span class="en-only">(C) 40-HS2 Jackknife — Density</span></td>
+                <td><code>+1.1445</code> to <code>+1.4109</code></td>
+                <td>—</td>
+                <td><code>p &lt; 0.05</code> <span class="vi-only">ở 40/40 lượt (100%)</span><span class="en-only">in 40/40 runs (100%)</span></td>
+                <td>40</td>
+              </tr>
+              <tr>
+                <td><span class="vi-only">(D) Kiểm soát RCA &amp; RCA² (Toàn mẫu / VES)</span><span class="en-only">(D) Nonlinear RCA &amp; RCA² Controls (Full / VES)</span></td>
+                <td><code>0.4275</code> / <code>0.6804</code></td>
+                <td><code>0.1664</code> / <code>0.2932</code></td>
+                <td><code>p = 0.0118</code> / <code>p = 0.0256</code></td>
+                <td>6,826 / 3,203</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- REFERENCES -->
+      <section id="refs">
+        <h2><span class="vi-only">Tài liệu tham khảo (Đầy đủ theo Luận văn)</span><span class="en-only">References (Complete Thesis Bibliography)</span></h2>
+        <ol class="refs">
+          <li>Aitken, B. J., &amp; Harrison, A. E. (1999). Do domestic firms benefit from direct foreign investment? Evidence from Venezuela. <em>American Economic Review</em>, 89(3), 605–618. <a href="https://doi.org/10.1257/aer.89.3.605" target="_blank" rel="noopener">doi:10.1257/aer.89.3.605</a></li>
+          <li>Albora, G., Pietronero, L., Tacchella, A., &amp; Zaccaria, A. (2023). Product progression: a machine learning approach to forecasting industrial upgrading. <em>Scientific Reports</em>, 13(1), 1481. <a href="https://doi.org/10.1038/s41598-023-28179-x" target="_blank" rel="noopener">doi:10.1038/s41598-023-28179-x</a></li>
+          <li>Asian Development Bank (2026). <em>Advancing Viet Nam's Enterprises in Regional and Global Value Chains: A Country Diagnostic Study</em>. ADB.</li>
+          <li>Bahar, D., Hausmann, R., &amp; Hidalgo, C. A. (2014). Neighbors and the evolution of the comparative advantage of nations. <em>Journal of International Economics</em>, 92(1), 111–123. <a href="https://doi.org/10.1016/j.jinteco.2013.11.001" target="_blank" rel="noopener">doi:10.1016/j.jinteco.2013.11.001</a></li>
+          <li>Balassa, B. (1965). Trade liberalisation and “revealed” comparative advantage. <em>The Manchester School</em>, 33(2), 99–123. <a href="https://doi.org/10.1111/j.1467-9957.1965.tb00050.x" target="_blank" rel="noopener">doi:10.1111/j.1467-9957.1965.tb00050.x</a></li>
+          <li>Bergé, L. (2018). Efficient estimation of maximum likelihood models with multiple fixed-effects: the R package <code>FENmlm</code>. <em>CREA Discussion Papers</em>, 13.</li>
+          <li>Boschma, R., &amp; Frenken, K. (2011). Technological relatedness and regional branching. In <em>Beyond Territory</em> (pp. 64–81). Routledge.</li>
+          <li>Boschma, R., Minondo, A., &amp; Navarro, M. (2012). Related variety and regional growth in Spain. <em>Papers in Regional Science</em>, 91(2), 241–256. <a href="https://doi.org/10.1111/j.1435-5957.2011.00387.x" target="_blank" rel="noopener">doi:10.1111/j.1435-5957.2011.00387.x</a></li>
+          <li>Boschma, R. (2015). Towards an evolutionary perspective on regional resilience. <em>Regional Studies</em>, 49(5), 733–751. <a href="https://doi.org/10.1080/00343404.2014.959481" target="_blank" rel="noopener">doi:10.1080/00343404.2014.959481</a></li>
+          <li>Chu, L., Do, T. N., Le, T. H. L., Ho, Q. A., &amp; Dang, K. (2024). Carbon border adjustment mechanism, carbon pricing, and within-sector shifts: Vietnam's steel sector. <em>Energy Policy</em>, 193, 114293. <a href="https://doi.org/10.1016/j.enpol.2024.114293" target="_blank" rel="noopener">doi:10.1016/j.enpol.2024.114293</a></li>
+          <li>Content, J., &amp; Frenken, K. (2016). Related variety and economic development: a literature review. <em>European Planning Studies</em>, 24(12), 2097–2112. <a href="https://doi.org/10.1080/09654313.2016.1246517" target="_blank" rel="noopener">doi:10.1080/09654313.2016.1246517</a></li>
+          <li>Damborg, J., Nasiritousi, N., Linnér, B.-O., &amp; Neset, T.-S. (2026). The EU CBAM and the Global South: economic and geopolitical implications. <em>Environmental Research Letters</em>, 21(2), 023001. <a href="https://doi.org/10.1088/1748-9326/ae2eea" target="_blank" rel="noopener">doi:10.1088/1748-9326/ae2eea</a></li>
+          <li>Frenken, K., Van Oort, F., &amp; Verburg, T. (2007). Related variety, unrelated variety and regional economic growth. <em>Regional Studies</em>, 41(5), 685–697. <a href="https://doi.org/10.1080/00343400601120296" target="_blank" rel="noopener">doi:10.1080/00343400601120296</a></li>
+          <li>Gereffi, G., Humphrey, J., &amp; Sturgeon, T. (2005). The governance of global value chains. <em>Review of International Political Economy</em>, 12(1), 78–104. <a href="https://doi.org/10.1080/09692290500049805" target="_blank" rel="noopener">doi:10.1080/09692290500049805</a></li>
+          <li>Hausmann, R., &amp; Hidalgo, C. A. (2011). The network structure of economic output. <em>Journal of Economic Growth</em>, 16(4), 309–342. <a href="https://doi.org/10.1007/s10887-011-9071-4" target="_blank" rel="noopener">doi:10.1007/s10887-011-9071-4</a></li>
+          <li>Hausmann, R., Hwang, J., &amp; Rodrik, D. (2007). What you export matters. <em>Journal of Economic Growth</em>, 12(1), 1–25. <a href="https://doi.org/10.1007/s10887-006-9009-4" target="_blank" rel="noopener">doi:10.1007/s10887-006-9009-4</a></li>
+          <li>Hausmann, R., &amp; Klinger, B. (2006). Structural transformation and patterns of comparative advantage in the product space. <em>SSRN Working Paper</em>. <a href="https://doi.org/10.2139/ssrn.939646" target="_blank" rel="noopener">doi:10.2139/ssrn.939646</a></li>
+          <li>Hausmann, R., Rodrik, D., &amp; Velasco, A. (2005). <em>Growth Diagnostics</em>. Harvard Kennedy School.</li>
+          <li>Hidalgo, C. A. (2021). Economic complexity theory and applications. <em>Nature Reviews Physics</em>, 3, 92–113. <a href="https://doi.org/10.1038/s42254-020-00275-1" target="_blank" rel="noopener">doi:10.1038/s42254-020-00275-1</a></li>
+          <li>Hidalgo, C. A., Klinger, B., Barabási, A.-L., &amp; Hausmann, R. (2007). The product space conditions the development of nations. <em>Science</em>, 317(5837), 482–487. <a href="https://doi.org/10.1126/science.1144581" target="_blank" rel="noopener">doi:10.1126/science.1144581</a></li>
+          <li>Huynh, V. Q., &amp; Tran, N. P. (2026). Foreign direct investment origin and productivity spillovers in Viet Nam. <em>Asian Development Review</em>, 43(2), 197–229. <a href="https://doi.org/10.1142/S011611052650006X" target="_blank" rel="noopener">doi:10.1142/S011611052650006X</a></li>
+          <li>Javorcik, B. S. (2004). Does foreign direct investment increase the productivity of domestic firms? <em>American Economic Review</em>, 94(3), 605–627. <a href="https://doi.org/10.1257/0002828041464605" target="_blank" rel="noopener">doi:10.1257/0002828041464605</a></li>
+          <li>Lundberg, S. M., &amp; Lee, S.-I. (2017). A unified approach to interpreting model predictions. <em>NeurIPS</em>, 30, 4765–4774.</li>
+          <li>Manguera, M. C. R. (2025). The effects of European Union's Carbon Border Adjustment Mechanism on ASEAN-6 exports. <em>Journal of Southeast Asian Economies</em>, 42(3), 303–321. <a href="https://doi.org/10.1355/ae42-3d" target="_blank" rel="noopener">doi:10.1355/ae42-3d</a></li>
+          <li>Manova, K. (2013). Credit constraints, heterogeneous firms, and international trade. <em>Review of Economic Studies</em>, 80(2), 711–744. <a href="https://doi.org/10.1093/restud/rds036" target="_blank" rel="noopener">doi:10.1093/restud/rds036</a></li>
+          <li>Melo, P. C., Graham, D. J., &amp; Noland, R. B. (2009). A meta-analysis of estimates of urban agglomeration economies. <em>Regional Science and Urban Economics</em>, 39(3), 332–342. <a href="https://doi.org/10.1016/j.regsciurbeco.2008.12.002" target="_blank" rel="noopener">doi:10.1016/j.regsciurbeco.2008.12.002</a></li>
+          <li>Neffke, F., Henning, M., &amp; Boschma, R. (2011). How do regions diversify over time? <em>Economic Geography</em>, 87(3), 237–265. <a href="https://doi.org/10.1111/j.1944-8287.2011.01121.x" target="_blank" rel="noopener">doi:10.1111/j.1944-8287.2011.01121.x</a></li>
+          <li>Newman, C., Rand, J., Talbot, T., &amp; Tarp, F. (2015). Technology transfers, foreign investment and productivity spillovers. <em>European Economic Review</em>, 76, 168–187. <a href="https://doi.org/10.1016/j.euroecorev.2015.02.005" target="_blank" rel="noopener">doi:10.1016/j.euroecorev.2015.02.005</a></li>
+          <li>Peng, S., Wu, L., Zhou, S., Xu, J., &amp; Gao, B. (2026). Quantifying the global value chain and welfare effects of RCEP. <em>China Economic Review</em>, 99. <a href="https://doi.org/10.1016/j.chieco.2026.102743" target="_blank" rel="noopener">doi:10.1016/j.chieco.2026.102743</a></li>
+          <li>Perkins, D. H., &amp; Vũ Thành Tự Anh (2010/2014). <em>Vietnam's Industrial Policy: Designing Policies for Sustainable Development</em> / Xây dựng nền tảng cho một nền kinh tế thu nhập cao tại Việt Nam (Báo cáo Việt Nam 2035).</li>
+          <li>Porter, M. E. (1990, 1998, 2008). <em>The Competitive Advantage of Nations</em>; Clusters and the new economics of competition (<em>HBR</em>, 76(6), 77–90); <em>On Competition</em>.</li>
+          <li>Tran, T. M. T. (2025). Vietnam in the China Plus One strategy. <em>Jurnal Ilmiah Hubungan Internasional</em>, 21(2), 168–188. <a href="https://doi.org/10.26593/jihi.v21i2.9437.168-188" target="_blank" rel="noopener">doi:10.26593/jihi.v21i2.9437.168-188</a></li>
+          <li>Trương Nhật Duy (2026). <em>Đánh giá tác động của chính sách giảm thuế GTGT đến doanh nghiệp giai đoạn hậu Covid-19: Bằng chứng thực nghiệm từ dữ liệu VES tại Việt Nam</em>. <a href="https://truong-nhat-duy.github.io/vat-reduction-impact-post-covid19-vietnam-web/" target="_blank" rel="noopener">Web Portal</a>.</li>
+          <li>Tung, B. T. (2026). US-China tariffs, trade diversion, and Vietnam's export diversification. <em>Journal of Economic Integration</em>. <a href="https://doi.org/10.11130/jei.2026007" target="_blank" rel="noopener">doi:10.11130/jei.2026007</a></li>
+          <li>Vũ Thành Tự Anh (2013). <em>Khung phân tích năng lực cạnh tranh địa phương</em>. Chương trình Giảng dạy Kinh tế Fulbright (FETP/FSPPM).</li>
+          <li>World Bank (2009, 2020, 2021, 2024). <em>WDR 2009</em> (<a href="https://doi.org/10.1596/978-0-8213-7607-2" target="_blank" rel="noopener">doi:10.1596/978-0-8213-7607-2</a>); <em>WDR 2020</em> (<a href="https://doi.org/10.1596/978-1-4648-1457-0" target="_blank" rel="noopener">doi:10.1596/978-1-4648-1457-0</a>); <em>WPS 9645</em>; <em>Viet Nam 2045</em> (<a href="https://hdl.handle.net/10986/42505" target="_blank" rel="noopener">hdl:10986/42505</a>).</li>
+          <li><strong>Văn bản Chính sách Việt Nam:</strong> Quốc hội (2017), <em>Luật 04/2017/QH14</em>; BCH Trung ương (2022), <em>Nghị quyết 29-NQ/TW</em>; Thủ tướng Chính phủ (2023), <em>Quyết định 500/QĐ-TTg</em>; Thủ tướng Chính phủ (2024), <em>Quyết định 1018/QĐ-TTg</em>; Quốc hội (2025), <em>Nghị quyết 202/2025/QH15</em>.</li>
+          <li><strong>Nguồn dữ liệu:</strong> <a href="https://atlas.hks.harvard.edu" target="_blank" rel="noopener">Harvard Growth Lab Atlas</a> · <a href="https://databank.worldbank.org/source/world-development-indicators" target="_blank" rel="noopener">World Bank WDI/WGI</a> · <a href="https://www.nso.gov.vn" target="_blank" rel="noopener">GSO/NSO VES</a> · <a href="https://github.com/truong-nhat-duy/vietfin-analytics" target="_blank" rel="noopener">Vietfin Analytics</a>.</li>
+        </ol>
+      </section>
+    </article>
+  </div>
+
+  <footer>
+    <div class="wrap">Vietnam Competitiveness Atlas · Full Thesis (VI/EN) · Trương Nhật Duy · FSPPM &amp; UEH</div>
+  </footer>
+
+  <button id="btt" type="button" aria-label="Back to top">↑</button>
+  <dialog id="img-dlg"><img id="dlg-img" alt="Zoomed figure"><form method="dialog" style="text-align:right;margin-top:8px"><button>Đóng / Close</button></form></dialog>
+
+  <script src="app.js"></script>
+  <script>
+    window.addEventListener("load", function () {
+      if (window.renderMathInElement) {
+        renderMathInElement(document.body, {
+          delimiters: [
+            { left: "$$", right: "$$", display: true },
+            { left: "\\(", right: "\\)", display: false }
+          ],
+          throwOnError: false
+        });
+      }
+    });
+  </script>
+</body>
+</html>

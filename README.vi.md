@@ -10,6 +10,7 @@
 |---|---|
 | **Dashboard** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/ |
 | **Full Paper (Bài báo)** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/paper.html |
+| **Full Thesis (HTML, VI/EN)** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/thesis.html |
 | **Full Thesis (PDF Luận văn)** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/thesis.pdf |
 | **Policy Brief (VI/EN)** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/policy_brief.html |
 | **Tác giả** | Trương Nhật Duy — Trường Chính sách công và Quản lý Fulbright (FSPPM) & Đại học Kinh tế TP. Hồ Chí Minh (UEH) |
