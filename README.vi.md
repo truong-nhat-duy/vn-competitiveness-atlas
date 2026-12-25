@@ -14,7 +14,6 @@
 | **Full Thesis (PDF Luận văn)** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/thesis.pdf |
 | **Policy Brief (VI/EN)** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/policy_brief.html |
 | **Tác giả** | Trương Nhật Duy — Trường Chính sách công và Quản lý Fulbright (FSPPM) & Đại học Kinh tế TP. Hồ Chí Minh (UEH) |
-| **Giảng viên hướng dẫn** | TS. Huỳnh Nhật Nam |
 | **Trạng thái** | Luận văn Thạc sĩ & Cổng nghiên cứu hoàn thiện (2015–2024). Các trang web đều tích hợp nút chuyển đổi **VI / EN**. Các ước lượng phản ánh *liên hệ có điều kiện*, không phải tác động nhân quả. |
 
 ---

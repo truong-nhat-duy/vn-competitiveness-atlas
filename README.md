@@ -14,7 +14,6 @@
 | **Full Thesis (PDF)** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/thesis.pdf |
 | **Policy Brief (VI/EN)** | https://truong-nhat-duy.github.io/vn-competitiveness-atlas/policy_brief.html |
 | **Author** | Trương Nhật Duy — Fulbright School of Public Policy and Management (FSPPM) & University of Economics Ho Chi Minh City (UEH) |
-| **Advisor** | Dr. Huỳnh Nhật Nam |
 | **Status** | Completed Master's Thesis & Research Portal (2015–2024). All web pages include a **VI / EN** language toggle. Estimates represent conditional associations rather than causal effects. |
 
 ---
